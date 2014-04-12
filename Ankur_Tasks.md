@@ -1,0 +1,3 @@
+-Git Repo created
+-Using the inbuilt git-wiki for project related updates
+-Went through the tutorials of Raspberry Pi
