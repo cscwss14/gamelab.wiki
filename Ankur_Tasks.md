@@ -4,3 +4,5 @@
 [Video1](https://www.youtube.com/watch?v=kf2WNVrerck)
 [Video2](https://www.youtube.com/watch?v=-T-BHX3sFqA)
 [Video3](https://www.youtube.com/watch?v=U8FI1pRfekw)
+4. This is the library we need to use to control LPD8806 LEDs
+https://github.com/adammhaile/RPi-LPD8806
