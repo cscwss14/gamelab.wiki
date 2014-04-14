@@ -6,3 +6,4 @@
 [Video3](https://www.youtube.com/watch?v=U8FI1pRfekw)
 4. This is the library we need to use to control LPD8806 LEDs
 https://github.com/adammhaile/RPi-LPD8806
+5. Links to connect Raspberry Pi with LPD8806 :[Link1](https://learn.adafruit.com/light-painting-with-raspberry-pi/hardware)[Link2](https://github.com/tvdzwan/hyperion/wiki/hardware)
