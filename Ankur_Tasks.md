@@ -8,3 +8,4 @@
 https://github.com/adammhaile/RPi-LPD8806
 5. Links to connect Raspberry Pi with LPD8806 :[Link1](https://learn.adafruit.com/light-painting-with-raspberry-pi/hardware)[Link2](https://github.com/tvdzwan/hyperion/wiki/hardware)
 6. Another interesting link we might need next time : [Click here](http://community.spiceworks.com/how_to/show/39338-how-to-use-a-raspberry-pi-to-light-up-your-server-room-based-on-number-of-tickets-closed)
+7. We program the GPIO pins like this : [GPIO pin coding](http://makezine.com/projects/tutorial-raspberry-pi-gpio-pins-and-python/)
