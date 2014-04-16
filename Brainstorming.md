@@ -1,0 +1,1 @@
+In the brainstorming session , we had different ideas from which, we selected the snake game.![](http://i58.tinypic.com/jgmv40.jpg)
