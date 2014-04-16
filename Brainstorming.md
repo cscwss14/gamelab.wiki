@@ -1,1 +1,3 @@
-In the brainstorming session, we had many different ideas for the project such as snake, pac-man, tetris, tic tac toe , word or image puzzle & connect four. From these ideas, the snake got the most votes, so we decided to implement snake multiplayer..![](http://i58.tinypic.com/jgmv40.jpg)
+**In the brainstorming session, we had many different ideas for the project such as snake, pac-man, tetris, tic tac toe , word or image puzzle & connect four. From these ideas, the snake got the most votes, so we decided to start a multiplayer implementation of snake .**
+**we aim to bring both fun and challenge for players during the game.**
+![brainstorming session](http://i58.tinypic.com/jgmv40.jpg)
