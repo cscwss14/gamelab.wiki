@@ -2,9 +2,9 @@
 
 Here's my task list:
 
-Implement the DIA cycle with design team.
-Doing interview and analyze the result.
-Create prototypes.
-Blog updating, documentation and preparing presentation with design team.
-Help link the hardware.
-Help do some program.
+1.Implement the DIA cycle with design team.
+2.Doing interview and analyze the result.
+3.Create prototypes.
+4.Blog updating, documentation and preparing presentation with design team.
+5.Help link the hardware.
+6.Help do some program.
