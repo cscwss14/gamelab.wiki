@@ -4,10 +4,10 @@
 **I have decided to work in the design team as well as to have some hands on the technical part.**
  
 **My tasks will be :**
-*** Doing the DIA cycle(Design, Implement, Analyze) with design team.**
-*** Creating storyboard with help of design team.**
-*** Doing interviews with help of design team.**
-*** Create documentation and updating the blog with help of design team.**
-*** Searching about technical parts such as raspberry pi board and learn more about technical parts.**
-*** Learning python.**
-*** Trying to organise the team with other guys.**
+* Doing the DIA cycle(Design, Implement, Analyze) with design team.
+* Creating storyboard with help of design team.
+* Doing interviews with help of design team.
+* Create documentation and updating the blog with help of design team.
+* Searching about technical parts such as raspberry pi board and learn more about technical parts.
+* Learning python.
+* Trying to organise the team with other guys.
