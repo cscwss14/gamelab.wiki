@@ -3,11 +3,7 @@
 Here's my task list: 
 
 1. Implement the DIA cycle with design team.
-
 2. Doing interview and get feedback from potentials users.
-
 3. Blog updating, documentation and preparing presentation with design team.
-
 4. Learning rough knowledge about the software and technologies used in project.
-
 5. Learning python and support programming part if needed.
