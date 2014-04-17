@@ -9,4 +9,5 @@ https://github.com/adammhaile/RPi-LPD8806
 5. Links to connect Raspberry Pi with LPD8806 :[Link1](https://learn.adafruit.com/light-painting-with-raspberry-pi/hardware)[Link2](https://github.com/tvdzwan/hyperion/wiki/hardware)
 6. Another interesting link we might need next time : [Click here](http://community.spiceworks.com/how_to/show/39338-how-to-use-a-raspberry-pi-to-light-up-your-server-room-based-on-number-of-tickets-closed)
 7. We program the GPIO pins like this : [GPIO pin coding](http://makezine.com/projects/tutorial-raspberry-pi-gpio-pins-and-python/)
-8. Taking inputs from the keyboard and giving an instruction to the GPIO.  [Keyboard input to GPIO output](https://www.dropbox.com/s/h3gjgld1uq2r0nc/test.py)   [To take inputs from a keyboard](http://raspberrypi.stackexchange.com/questions/5165/how-to-check-for-keyboard-input-while-waiting-for-switch-input)
+8. Taking inputs from the keyboard and giving an instruction to the GPIO.  [Keyboard input to GPIO output](https://www.dropbox.com/s/h3gjgld1uq2r0nc/test.py)   |
+[To take inputs from a keyboard](http://raspberrypi.stackexchange.com/questions/5165/how-to-check-for-keyboard-input-while-waiting-for-switch-input)
