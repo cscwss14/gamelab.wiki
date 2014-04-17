@@ -6,3 +6,10 @@ Here's my task list:
 
 2.Doing interview and analyze the result.
 
+3.Create prototypes.
+
+4.Blog updating, documentation and preparing presentation with design team.
+
+5.Help link the hardware.
+
+6.Help do some program.
