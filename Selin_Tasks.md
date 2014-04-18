@@ -40,6 +40,7 @@ Other useful links:
 
 
 **Summary:**
+
 **Negative Sides for Kinect:**
 * Kinect for using it directly on the Raspberry or Beagle is challenging and there aren't so many reliable documents that describes all the problems that we can encounter. 
 * And also there is a possibility that it won't track the skeleton like we expect it to track even if we manage to do it. 
