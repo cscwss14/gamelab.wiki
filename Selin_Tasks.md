@@ -6,11 +6,13 @@ So now for first option, what we know is:
 -We must find a way to use the skeleton tracking and also configure that.
 
 There is another way to use Kinect in our project:
--If we can make a connection between a Windows machine and RaspberryPi/BeagleBoard; we can simply use Kinect Windows libraries to track skeleton and send the directions that user choose to our RaspberryPi/BeagleBoard. This can be done by XML-RPC.
-----------------------------------
+* If we can make a connection between a Windows machine and RaspberryPi/BeagleBoard; we can simply use Kinect Windows libraries to track skeleton and send the directions that user choose to our RaspberryPi/BeagleBoard. This can be done by XML-RPC.
+
+
 I googled about the first option and found some websites that gives information about how to set up Kinect in RaspberryPi/BeagleBoard. Also I found in some of them that it is possible to use OpenNI and there are also instructions to use that. 
 
 Here is what I found:
+
 1-[A tutorial for making Kinect work with Raspberry Pi. (without skeleton tracking)](http://www.raspihub.com/go/ea15a223216ecd325587d9fb4a26f6472ae71d078a779f470d89d2c210a63b43)
 
 2-[A tutorial about configuring Kinect and OpenNI on Beagle Board](http://www.kinecthesia.com/2011/04/getting-kinect-to-play-nice-with.html?m=1)
