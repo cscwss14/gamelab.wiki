@@ -1,4 +1,4 @@
-This is the summary of the responses to our questionnaire:
+This is the summary of responses to our questionnaire:
 
 The gender :
 * female	13	43%
