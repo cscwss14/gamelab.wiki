@@ -39,15 +39,15 @@ Other useful links:
 [A tutorial for skeleton tracking using OpenNI.](http://learning.codasign.com/index.php?title=Skeleton_Tracking_with_the_Kinect)
 
 
-**Summary:**
+**Summary:** (Edited)
 
 **Negative Sides for Kinect:**
-* Kinect for using it directly on the Raspberry or Beagle is challenging and there aren't so many reliable documents that describes all the problems that we can encounter. 
-* And also there is a possibility that it won't track the skeleton like we expect it to track even if we manage to do it. 
-
+*For Kinect on the Raspberry there aren't any reliable documents.
+*There is no proof that it works with skeleton tracking on Linux; even it works, not reliable.
 
 **Positive Sides for Kinect**
-* We know that Kinect can be connected on Raspberry and Beagle and to connect it and make it work is not a problem since there are many tutorials. Skeleton tracking might be very challenging but we can use more simple data that we receive from Kinect and simply use that. For example in one of the tutorials they obtain the depth information of the middle of the camera. We can come up with a physical game to alter that data and change the direction of the snake like that. 
-* Kinect is a new technology and it would be good for all of us to work on it to discover more and it would improve us very well.
+*Easy to connect and there are tutorials for that.
+*It is an interesting input method.
 
-My opinion: The best solution would be to connect a Windows Pc to Raspberry Pi with a simple XML-RPC connection between a Phyton and a C#(for kinect) program and transfer the directions that user choose with simple integers if we choose to have Kinect as an input method.
+
+My opinion: The best solution would be to connect a Windows Pc to Raspberry Pi with a simple XML-RPC connection between a Phyton and a C#(for kinect) program and transfer the directions that user choose with simple integers if we choose to have Kinect as an input method.But having an extra computer is no good for a coffee room game.
