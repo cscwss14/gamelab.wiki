@@ -8,3 +8,13 @@
 8. Understanding the working of the GPIO pins and LPD8806 .
 9. Coming with a design idea of connecting and positioning the LED lights for the game.
 
+My views and findings:
+
+1. A sample demo explaining how LED lights can be controlled over the WiFi network using the Smartphone
+   https://www.youtube.com/watch?v=n6u-H1sza-w
+
+2. Enabling and reading values from a gyroscope and an accelerometer
+http://ozzmaker.com/2013/04/29/guide-to-interfacing-a-gyro-and-accelerometer-with-a-raspberry-pi/
+
+The link i have shared is a sample implementation to show that a gyroscope and an accelerometer can be implemented even without using a smartphone but by using specialized chips meant to be used for gyroscopes and accelerometers.
+They have used a MinIMU-9 v2 Gyro, Accelerometer, and Compass which uses a L3GD20 3-axis gyroscope and a LSM303DLHC 3-axis accelerometer and 3-axis magnetometer.
