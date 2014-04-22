@@ -31,4 +31,7 @@ https://www.youtube.com/watch?v=a6_O2T5SPBQ
 But it requires a servo controller board which is a specialized device.
 http://electronics.chroma.se/rpisb.php
 
-5.
+5.There is an android app called PhoneGap which sends gyroscope data to Raspberry Pi through websocket.
+Node.js with socket.io module
+
+6. 
