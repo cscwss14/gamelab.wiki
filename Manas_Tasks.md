@@ -28,4 +28,6 @@ http://ozzmaker.com/2013/04/18/success-with-a-balancing-robot-using-a-raspberry-
 The raspberry_pi os mounted on the car with the access point connected to the USB port which can be configured very easily and another computer where a python code executes can be connected using this wifi source.
 https://www.youtube.com/watch?v=a6_O2T5SPBQ
 
+But it requires a servo controller board which is a specialized device.
+http://electronics.chroma.se/rpisb.php
 5.
