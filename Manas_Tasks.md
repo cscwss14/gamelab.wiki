@@ -24,4 +24,8 @@ They have used a MinIMU-9 v2 Gyro, Accelerometer, and Compass which uses a L3GD2
 
 http://ozzmaker.com/2013/04/18/success-with-a-balancing-robot-using-a-raspberry-pi/
 
-4.
+4. The below video shows a robot car that can be controlled by the gyroscope and the accelerometer of an iphone and made to connect via a pendrive sized access point (Tp-link) in this case.
+The raspberry_pi os mounted on the car with the access point connected to the USB port which can be configured very easily and another computer where a python code executes can be connected using this wifi source.
+https://www.youtube.com/watch?v=a6_O2T5SPBQ
+
+5.
