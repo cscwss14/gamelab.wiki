@@ -18,3 +18,10 @@ http://ozzmaker.com/2013/04/29/guide-to-interfacing-a-gyro-and-accelerometer-wit
 
 The link i have shared is a sample implementation to show that a gyroscope and an accelerometer can be implemented even without using a smartphone but by using specialized chips meant to be used for gyroscopes and accelerometers.
 They have used a MinIMU-9 v2 Gyro, Accelerometer, and Compass which uses a L3GD20 3-axis gyroscope and a LSM303DLHC 3-axis accelerometer and 3-axis magnetometer.
+
+3. Another example of using a gyroscope and accelerometer but with specialized sensors.
+ (MinIMU-9 v2 Gyro, Accelerometer, and Compass (L3GD20 and LSM303DLHC))
+
+http://ozzmaker.com/2013/04/18/success-with-a-balancing-robot-using-a-raspberry-pi/
+
+4.
