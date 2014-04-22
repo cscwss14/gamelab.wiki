@@ -42,12 +42,14 @@ Other useful links:
 **Summary:** (Edited)
 
 **Negative Sides for Kinect:**
-*For Kinect on the Raspberry there aren't any reliable documents.
-*There is no proof that it works with skeleton tracking on Linux; even it works, not reliable.
+
+* For Kinect on the Raspberry there aren't any reliable documents.
+* There is no proof that it works with skeleton tracking on Linux; even it works, not reliable.
 
 **Positive Sides for Kinect**
-*Easy to connect and there are tutorials for that.
-*It is an interesting input method.
+
+* Easy to connect and there are tutorials for that.
+* It is an interesting input method.
 
 
 My opinion: The best solution would be to connect a Windows Pc to Raspberry Pi with a simple XML-RPC connection between a Phyton and a C#(for kinect) program and transfer the directions that user choose with simple integers if we choose to have Kinect as an input method.But having an extra computer is no good for a coffee room game.
