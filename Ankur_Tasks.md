@@ -11,3 +11,5 @@ https://github.com/adammhaile/RPi-LPD8806
 7. We program the GPIO pins like this : [GPIO pin coding](http://makezine.com/projects/tutorial-raspberry-pi-gpio-pins-and-python/)
 8. Taking inputs from the keyboard and giving an instruction to the GPIO.  [Keyboard input to GPIO output](https://www.dropbox.com/s/h3gjgld1uq2r0nc/test.py)   |
 [To take inputs from a keyboard](http://raspberrypi.stackexchange.com/questions/5165/how-to-check-for-keyboard-input-while-waiting-for-switch-input)
+9. Using and setting up a X-Box controller [Set up here](https://github.com/petrockblog/RetroPie-Setup/wiki/Setting-up-the-XBox360-controller)
+10. Reading inputs from a USB gamepad, sample code : [Read from USB gamepad](http://winkleink.blogspot.co.uk/2013/04/raspberry-pi-unipolar-stepper-motors.html)
