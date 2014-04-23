@@ -13,7 +13,7 @@ https://github.com/adammhaile/RPi-LPD8806
 [To take inputs from a keyboard](http://raspberrypi.stackexchange.com/questions/5165/how-to-check-for-keyboard-input-while-waiting-for-switch-input)
 9. Using and setting up a X-Box controller [Set up here](https://github.com/petrockblog/RetroPie-Setup/wiki/Setting-up-the-XBox360-controller)
 10. Reading inputs from a USB gamepad, sample code : [Read from USB gamepad](http://winkleink.blogspot.co.uk/2013/04/raspberry-pi-unipolar-stepper-motors.html)
-11. Pygame module to handle keyboard, joystick and mouse : [Click here](http://www.pygame.org/docs/ref/joystick.html)
+11. Pygame module to handle keyboard, joystick and mouse : [Click here](http://www.pygame.org/docs/ref/joystick.html) [Video link here](https://www.youtube.com/watch?v=h4jgpsB8EbQ)
 
 **Advantages with Keyboard/Gamepads:**
  
