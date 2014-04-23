@@ -10,44 +10,44 @@
 
 ## My views and findings:
 
-1.  A sample demo explaining how LED lights can be controlled over the WiFi network using the Smartphone
+* 1.  A sample demo explaining how LED lights can be controlled over the WiFi network using the Smartphone
    https://www.youtube.com/watch?v=n6u-H1sza-w
 
-2. Enabling and reading values from a gyroscope and an accelerometer
+* 2. Enabling and reading values from a gyroscope and an accelerometer
 http://ozzmaker.com/2013/04/29/guide-to-interfacing-a-gyro-and-accelerometer-with-a-raspberry-pi/
 
 The link i have shared is a sample implementation to show that a gyroscope and an accelerometer can be implemented even without using a smartphone but by using specialized chips meant to be used for gyroscopes and accelerometers.
 They have used a MinIMU-9 v2 Gyro, Accelerometer, and Compass which uses a L3GD20 3-axis gyroscope and a LSM303DLHC 3-axis accelerometer and 3-axis magnetometer.
 
-3. Another example of using a gyroscope and accelerometer but with specialized sensors.
+* 3. Another example of using a gyroscope and accelerometer but with specialized sensors.
  (MinIMU-9 v2 Gyro, Accelerometer, and Compass (L3GD20 and LSM303DLHC))
 
 http://ozzmaker.com/2013/04/18/success-with-a-balancing-robot-using-a-raspberry-pi/
 
-4. The below video shows a robot car that can be controlled by the gyroscope and the accelerometer of an iphone and made to connect via a pendrive sized access point (Tp-link) in this case.
+* 4. The below video shows a robot car that can be controlled by the gyroscope and the accelerometer of an iphone and made to connect via a pendrive sized access point (Tp-link) in this case.
 The raspberry_pi is mounted on the car with the access point connected to the USB port which can be configured very easily and another computer where a python code executes can be connected using this wifi source.
 https://www.youtube.com/watch?v=a6_O2T5SPBQ
 
 But it requires a servo controller board which is a specialized device.
 http://electronics.chroma.se/rpisb.php
 
-5.There is an android app called PhoneGap which sends gyroscope data to Raspberry Pi through websocket.
+* 5.There is an android app called PhoneGap which sends gyroscope data to Raspberry Pi through websocket.
 Node.js with socket.io module
 
-6. For the prebuilt modules of raspberry_pi, XBMC supports a remote control feature that can be controlled using an android phone. The XBMC module needs to be installed on the Raspberry_pi and the corresponding app on the smartphone and then the media can be controlled using the smartphone.
+* 6. For the prebuilt modules of raspberry_pi, XBMC supports a remote control feature that can be controlled using an android phone. The XBMC module needs to be installed on the Raspberry_pi and the corresponding app on the smartphone and then the media can be controlled using the smartphone.
 Similarly, here we can just use this remote control feature to control the LEDs.
 https://www.youtube.com/watch?v=WrACZN6qoDw
 
-7. There are other options available where Python and an application needs to be installed on the phone to use the data from the gyroscope and accelerometer sensors of the Android phone.
+* 7. There are other options available where Python and an application needs to be installed on the phone to use the data from the gyroscope and accelerometer sensors of the Android phone.
 
 http://raspberrypi.stackexchange.com/questions/7838/using-android-phones-sensors-on-raspberry-pi
 
-8. Another option is to use NetIo which lets users to make custom remote controls .
+* 8. Another option is to use NetIo which lets users to make custom remote controls .
 http://netio.davideickhoff.de/
 
 But this again requires the application to be installed on the phone!!!.
 
-9. Another way is to access the Android phone using HTML 5
+* 9. Another way is to access the Android phone using HTML 5
 http://martinsant.net/?page_id=479
 http://www.pololu.com/blog/98/raspberry-pi-real-time-control-via-android-html5
 But this requires accessing the raspberry_pi interface via the web browser on the phone and connecting to a website. 
