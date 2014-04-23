@@ -8,9 +8,9 @@
 8. Understanding the working of the GPIO pins and LPD8806 .
 9. Coming with a design idea of connecting and positioning the LED lights for the game.
 
-My views and findings:
+## My views and findings:
 
-1. A sample demo explaining how LED lights can be controlled over the WiFi network using the Smartphone
+1.  A sample demo explaining how LED lights can be controlled over the WiFi network using the Smartphone
    https://www.youtube.com/watch?v=n6u-H1sza-w
 
 2. Enabling and reading values from a gyroscope and an accelerometer
