@@ -38,4 +38,16 @@ Node.js with socket.io module
 Similarly, here we can just use this remote control feature to control the LEDs.
 https://www.youtube.com/watch?v=WrACZN6qoDw
 
-7.
+7. There are other options available where Python and an application needs to be installed on the phone to use the data from the gyroscope and accelerometer sensors of the Android phone.
+
+http://raspberrypi.stackexchange.com/questions/7838/using-android-phones-sensors-on-raspberry-pi
+
+8. Another option is to use NetIo which lets users to make custom remote controls .
+http://netio.davideickhoff.de/
+
+But this again requires the application to be installed on the phone!!!.
+
+9. Another way is to access the Android phone using HTML 5
+http://martinsant.net/?page_id=479
+http://www.pololu.com/blog/98/raspberry-pi-real-time-control-via-android-html5
+But this requires accessing the raspberry_pi interface via the web browser on the phone and connecting to a website. 
