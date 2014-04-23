@@ -34,7 +34,7 @@ http://electronics.chroma.se/rpisb.php
 5.There is an android app called PhoneGap which sends gyroscope data to Raspberry Pi through websocket.
 Node.js with socket.io module
 
-6. for the prebuilt modules of raspberry_pi, XBMC supports a remote control feature that can be controlled using an android phone. The XBMC module needs to be installed on the Raspberry_pi and the corresponding app on the smartphone and then the media can be controlled using the smartphone.
+6. For the prebuilt modules of raspberry_pi, XBMC supports a remote control feature that can be controlled using an android phone. The XBMC module needs to be installed on the Raspberry_pi and the corresponding app on the smartphone and then the media can be controlled using the smartphone.
 Similarly, here we can just use this remote control feature to control the LEDs.
 https://www.youtube.com/watch?v=WrACZN6qoDw
 
