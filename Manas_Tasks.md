@@ -52,12 +52,12 @@ http://martinsant.net/?page_id=479
 http://www.pololu.com/blog/98/raspberry-pi-real-time-control-via-android-html5
 But this requires accessing the raspberry_pi interface via the web browser on the phone and connecting to a website. 
 
-Conclusion: 
-Advantages:
+## Conclusion: 
+### Advantages:
 1. Everyone nowadays has a smartphone and is well acquainted with it. So, using it as an input device won´t pose much of a problem to the users.
 2. The Gyroscope and the accelerometer can be easily used and adds to the fun factor while playing multiplayer snake games.
 
-Disadvantages:
+### Disadvantages:
 1. On searching the internet, most developers have been using separate Chips and IC boards which are specially made for their purpose like for controlling robots and thus an additional hardware would be required to be mounted on Raspberry_pi to be used in such way.
 2. A separate WiFi network needs to be created for accessing the Raspberry_pi device with a smartphone which means setting up a WiFi access point on the Raspberry_pi along with a webserver running on the Raspberry_pi module.
 3. For using the smartphone as a remote control, either the users have to access a webpage via web address after connecting to the Wifi or they have to install a dedicated application (to be downloaded from Play Store) which again needs to be configured.
