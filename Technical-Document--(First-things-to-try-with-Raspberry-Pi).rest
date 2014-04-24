@@ -1,6 +1,29 @@
-1) Connecting LPD8806 to Raspberry Pi and make the LED glow using a simple python program.
+1) Connecting LPD8806 to Raspberry Pi and make the LED Strip glow using a simple python program.
    
-    http://www.rpiblog.com/2012/09/using-gpio-of-raspberry-pi-to-blink-led.html
+    Installation instructions to start working with LPD8806:  https://github.com/adammhaile/RPi-LPD8806  
+    
+    Then we need to test this :
+        
+        -git clone https://github.com/adammhaile/RPi-LPD8806.git
+        
+        cd RPi-LPD8806
+        
+        python setup.py install
+        
+        python example.py
+
+    You should see your LED strip run through a number of animations.
+
+    Here is a basic program that will fill the entire strip red
+
+        -from raspledstrip.ledstrip import *
+        led = LEDStrip(32)
+
+        led.fillRGB(255,0,0)
+
+        led.update()     
+
+     Here is a simple program to lit a LED: http://www.rpiblog.com/2012/09/using-gpio-of-raspberry-pi-to-blink-led.html
 
 2) Connecting a USB Joystick to Raspberry Pi and reading the button events using a simple python program.
 
@@ -24,24 +47,4 @@
 
                  http://elinux.org/images/f/f9/Trinity_RPi_Specification.pdf 
 
-         -Once we are done with the above setup, we run the python program at https://github.com/cscwss14/gamelab/blob/master/Joystick.py and see if the joystick events are captured
-   
-3) Installation instructions to start working with LPD8806:  https://github.com/adammhaile/RPi-LPD8806  
-4) Then we need to test this :
-        -git clone https://github.com/adammhaile/RPi-LPD8806.git
-        
-        cd RPi-LPD8806
-        
-        python setup.py install
-        
-        python example.py
-You should see your LED strip run through a number of animations.
-
-Here is a basic program that will fill the entire strip red
-
-        -from raspledstrip.ledstrip import *
-        led = LEDStrip(32)
-
-        led.fillRGB(255,0,0)
-
-        led.update()     
+         -Once we are done with the above setup, we run the python program at https://github.com/cscwss14/gamelab/blob/master/Joystick.py and see if the joystick events are captured.
