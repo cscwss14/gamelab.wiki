@@ -1,5 +1,6 @@
 1) Connecting LPD8806 to Raspberry Pi and make the LED glow using a simple python program.
-            (TBD)
+   
+    http://www.rpiblog.com/2012/09/using-gpio-of-raspberry-pi-to-blink-led.html
 
 2) Connecting a USB Joystick to Raspberry Pi and reading the button events using a simple python program.
 
