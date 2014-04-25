@@ -63,3 +63,5 @@ But this requires accessing the raspberry_pi interface via the web browser on th
 3. For using the smartphone as a remote control, either the users have to access a webpage via web address after connecting to the Wifi or they have to install a dedicated application (to be downloaded from Play Store) which again needs to be configured.
 4. There is an implementation of HTML 5 available on the internet for using the smartphone as a remote but it is limited to accessing buttons on a webpage. There is no specific implementation for using it with other apps and functionalities of sensors of the phone.
 5. Many people would hesitate playing the game after going through  a hassle. Also for naive users it would be a challenge to connect to WiFi , install dedicated apps or connect to a webserver.
+
+https://www.dropbox.com/s/8fufk1yo54jspot/pygame.zip
