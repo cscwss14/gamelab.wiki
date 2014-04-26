@@ -1,7 +1,7 @@
 # Kinect
 My summerized tasks:
 * Reading about kinect's compatibility with raspberry pi and beaglebone
-* Finding out if skeleton tracking is possivle and efficient with raspberry.
+* Finding out if skeleton tracking is possible and efficient with raspberry.
 * Thinking of another way to make use for kinect and coming up with xml-rpc connection between a linux and a windows machine 
 * Trying a sample program for xml-rpc connection between a netbook which has ubuntu and a windows pc. Because of some network problems could not manage to make it perfect but at least succeed to see it can be made very easily.
 * Deciding for the opinion that having an xml-rpc connection for the use of kinect input causes the system to have an extra hardware (a pc) and that makes things complicated in the coffee room.
