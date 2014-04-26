@@ -1,4 +1,15 @@
 # Kinect
+My summerized tasks:
+* Reading about kinect's compatibility with raspberry pi and beaglebone
+* Finding out if skeleton tracking is possivle and efficient with raspberry.
+* Thinking of another way to make use for kinect and coming up with xml-rpc connection between a linux and a windows machine 
+* Trying a sample program for xml-rpc connection between a netbook which has ubuntu and a windows pc. Because of some network problems could not manage to make it perfect but at least succeed to see it can be made very easily.
+* Deciding for the opinion that having an xml-rpc connection for the use of kinect input causes the system to have an extra hardware (a pc) and that makes things complicated in the coffee room.
+* Thinking about how to prepare a high fidelity prototype and coming up with unity 3d to design it.
+
+
+
+
 My task for this week was to write if it is possible to use Kinect as an input method with Raspberry Pi and/or Beagle Board. Kinect is a motion sensing input device that we can use in our project to create a direct interaction between user and the game. Our idea that we discussed was to track the skeleton of the users and to detect some special movements of them to interact with the game. Kinect tracks skeleton by capturing scene's depth information. This means that Kinect can detect the scene 3D. That is a very positive side of Kinect to be chosen for our project. To track skeleton in Windows is easy because there is a library for it to use. For linux that library cannot be used but there are other ways to make kinect work and also do skeleton tracking. But it is more challenging because first, it is necessary for us to make Kinect work in Linux and second, we need to make a configuration for using a library for skeleton tracking. One of these libraries to track skeleton is OpenNI.[Skeleton Tracking Tutorial with OpenNI](http://learning.codasign.com/index.php?title=Skeleton_Tracking_with_the_Kinect)
 
 So now for first option, what we know is:
