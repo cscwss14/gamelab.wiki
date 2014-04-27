@@ -10,6 +10,4 @@ Here's my task list:
 
 4.Blog updating, documentation and preparing presentation with design team.
 
-5.Help link the hardware.
-
-6.Help do some program.
+5.Learn python
