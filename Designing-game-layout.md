@@ -6,7 +6,7 @@ We have designed several game layouts and after consulting with our technical te
 * [Fourth Layout](https://github.com/cscwss14/gamelab/wiki/Fourth-Layout)
 * [Fifth Layout](https://github.com/cscwss14/gamelab/wiki/Fifth-Layout)
 * [Sixth Layout](https://github.com/cscwss14/gamelab/wiki/Sixth-Layout)
-* ![Seventh Layout](https://github.com/cscwss14/gamelab/wiki/Seventh-Layout)
+* [Seventh Layout](https://github.com/cscwss14/gamelab/wiki/Seventh-Layout)
 
 Unity Layouts : 
  
