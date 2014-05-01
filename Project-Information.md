@@ -1,1 +1,1 @@
-Team
+* [Team](https://github.com/cscwss14/gamelab/wiki/Team)
