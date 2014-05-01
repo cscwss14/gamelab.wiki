@@ -1,1 +1,1 @@
-We have designed several game layouts and we will decide which one to use .
+We have designed several game layouts and after consulting with our technical team , we will decide which one to use .
