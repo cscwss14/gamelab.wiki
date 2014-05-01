@@ -1,3 +1,12 @@
+In our brainstorming, we decided to implement the snake game but then we realized that there are some challenged regarding implementing this game by using  LED strips .
+
+First , this game will become boring after playing  for a while on the LED strips.
+
+Second, we noticed that as the game goes on, the snake length will increase so we need to turn on many more leds at the same time which may not be possible on raspberry pi according to its power supply.
+
+Third,according to our equipment and the number of leds,this game will not be exciting as much as PacMan.
+
+So according to above problems , we decided to implement the PacMan game which is more exciting. 
 ![PacMan](http://i61.tinypic.com/m572p.jpg)
 
 Project Title : 
