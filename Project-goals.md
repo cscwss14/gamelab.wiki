@@ -1,4 +1,4 @@
-In our brainstorming, we decided to implement the snake game but then we realized that there are some challenged regarding implementing this game by using  LED strips .
+In our brainstorming, we decided to implement the snake game but then we realized that there are some challenges regarding implementing this game by using  LED strips .
 
 First , this game will become boring after playing  for a while on the LED strips.
 
