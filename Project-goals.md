@@ -17,7 +17,6 @@ Our main goals are :
 
 3. Implementing the game logic.
 
-Personal Goals:
 
 Our personal goals are:
 
@@ -28,7 +27,8 @@ Our personal goals are:
 3. Learning about the Iterative design which is based on the process of brainstorming, prototyping, testing and analyzing.
 
 Two important questions before designing a game :
-1.Who are the users?
+
+1. Who are the users?
 
 Users with age Group between 5 years old to 70 years old.
 
