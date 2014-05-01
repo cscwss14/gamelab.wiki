@@ -1,3 +1,4 @@
+ ![sahar pk](http://i61.tinypic.com/2q1xshk.jpg)                                                       
 **I am sahar pourkarimi koukaneh , studying master of media informatics in the RWTH Aachen University.**
 **This semseter, I have got the cscw lab which I think will be a great experience for me. In this project I will be working with two great supervisors and 10 other guys in a team to implement a multiplayer snake game using leds, raspberry pi board & python.**
 **We have decided to split the works and create two groups one for technology( programming )part and one for designing part such as storyboard,interviews & so on.**
