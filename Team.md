@@ -3,7 +3,7 @@ Our team consists of nine members :
 * Eliza 
 * Manas 
 * Raj
-* Sahar
+* [Sahar ](https://github.com/cscwss14/gamelab/wiki/Sahar-Tasks)
 * Selin
 * Sunny
 * Vignesh
