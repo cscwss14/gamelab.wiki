@@ -6,7 +6,7 @@ Main Goals :
 
 Our main goal is designing PacMan which is fun and challenging. We want our users to have fun during their free times.
 
-We want our users to play with this game while having break or visiting fraunhofer, so we decided to place the game in the cafeteria. We think that directing the PacMan to right, left, up and down by joystick and with leds will be fun for our user groups.
+We want our users to play with this game while having break or visiting fraunhofer, so we decided to place the game in the cafeteria. We think that directing the PacMan to right, left, up and down by joystick on leds will be fun for our user groups.
 
 
 Our main goals are :
