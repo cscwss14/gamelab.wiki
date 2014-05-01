@@ -8,7 +8,7 @@ Team Members:
 
 4. [Raj Tasks](https://github.com/cscwss14/gamelab/wiki/Raj_Tasks)
 
-5. [Sahar Tasks](https://github.com/cscwss14/gamelab/wiki/Sahar-Tasks)
+5. [Sahar Tasks](https://github.com/cscwss14/gamelab/wiki/Sahar-Tasks-(-First-Week-))
 
 6. [Selin Tasks](https://github.com/cscwss14/gamelab/wiki/Selin_Tasks)
 
