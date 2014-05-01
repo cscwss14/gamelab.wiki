@@ -7,6 +7,6 @@ We have designed several game layouts and after consulting with our technical te
 
 Unity Layouts : 
  
-* [First Unity Layout](https://github.com/cscwss14/gamelab/wiki/First-Unity-Layout)
-* [Second Unity Layout](https://github.com/cscwss14/gamelab/wiki/Second-Unity-Layout)
+* [First Layout](https://github.com/cscwss14/gamelab/wiki/First-Unity-Layout)
+* [Second Layout](https://github.com/cscwss14/gamelab/wiki/Second-Unity-Layout)
 * Third Layout
