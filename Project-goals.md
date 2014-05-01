@@ -28,10 +28,10 @@ Our personal goals are:
 
 Two important questions before designing a game :
 
-1. Who are the users?
+Who are the users?
 
 Users with age Group between 5 years old to 70 years old.
 
-2. what are they going to do with the system?
+what are they going to do with the system?
 
 Users are going to have fun and challenge.
