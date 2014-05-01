@@ -1,4 +1,4 @@
-Welcome to the gamelab wiki!
+Welcome to the  2014 CSCW Wiki!
 
 [Weekly Reports](https://github.com/cscwss14/gamelab/wiki/Weekly-Reports)
 
