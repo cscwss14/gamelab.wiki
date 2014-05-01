@@ -12,5 +12,5 @@ The winning condition for PacMan player will be collecting all Pac-dots and avoi
 
 The winning condition for Ghost will be catching PacMan before collecting all Pac-dots.
 
-We have also decided to have some specific blinking color (blue) to show some specific locations where ghost can use to get disappeared and ro get appeared again in the other blinking leds.
+We have also decided to have a specific blinking color (blue) to show some specific locations where ghost can use to get disappeared and to get appeared again in the other blinking leds.
 
