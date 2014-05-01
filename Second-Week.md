@@ -5,5 +5,7 @@ Second Week Reports:
 * [Eliza Tasks](https://github.com/cscwss14/gamelab/wiki/Eliza_-Tasks-%28week-2%29) 
 
 * [Raj Tasks](https://github.com/cscwss14/gamelab/wiki/Raj_Tasks-(Week-2))
+
 * [Sahar Tasks](https://github.com/cscwss14/gamelab/wiki/Sahar-Tasks-(-Second-Week-))
+
 * [Selin Tasks](https://github.com/cscwss14/gamelab/wiki/Selin-Tasks)
