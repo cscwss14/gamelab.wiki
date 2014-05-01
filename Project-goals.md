@@ -15,7 +15,7 @@ Our main goals are :
 
 1. Implementing a game which is simple to understand.
 
-2. Designing a fun and exciting game, by using leds(which are pac-dots also called pellets). Whenever PacMan collects the pac-dots,the corresponding leds will be deactivated. 
+2. Designing a fun and exciting game, by using leds(which are pac-dots also called pellets). whenever PacMan collects the pac-dots, the corresponding leds will be deactivated. 
 
 3. Implementing the game logic.
 
@@ -32,7 +32,7 @@ Two important questions before designing a game :
 
 Who are the users?
 
-Users with age Group between 5 years old to 70 years old.
+Users with age Group between 5 to 70 years old.
 
 what are they going to do with the system?
 
