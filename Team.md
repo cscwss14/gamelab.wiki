@@ -5,6 +5,6 @@ Our team consists of nine members :
 * Raj
 * [Sahar ](https://github.com/cscwss14/gamelab/wiki/Sahar-Tasks)
 * Selin
-* Sunny
+* [Sunny](https://github.com/cscwss14/gamelab/wiki/Sunny_Tasks)
 * Vignesh
 * [Yibin](https://github.com/cscwss14/gamelab/wiki/Yibin_Tasks)
