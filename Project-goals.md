@@ -9,7 +9,7 @@ Third, according to our equipment and the number of leds,this game will not be e
 So according to above problems , we decided to implement the PacMan game which is more exciting. 
 
 
-![http://i57.tinypic.com/2danhv4.jpg](PacMan)
+![PacMan](http://i57.tinypic.com/2danhv4.jpg)
 
 Project Title : 
    
