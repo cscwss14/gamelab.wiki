@@ -7,4 +7,4 @@ Our team consists of nine members :
 * Selin
 * Sunny
 * Vignesh
-* Yibin
+* [Yibin](https://github.com/cscwss14/gamelab/wiki/Yibin_Tasks)
