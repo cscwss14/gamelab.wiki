@@ -1,10 +1,11 @@
-Project Title :    
+* Project Title :    
 Implementing the PacMan game by using LED light strips, Raspberry Pi & Python.
-Main Goals :
 
-Our main goal is designing PacMan which is fun and challenging. We want our users to have fun during their free times.
+* Main Goals :
 
-We want our users to play with this game while having break or visiting fraunhofer, so we decided to place the game in the cafeteria. We think that directing the PacMan to right, left, up and down by joystick and with leds will be fun for our user groups.
+* Our main goal is designing PacMan which is fun and challenging. We want our users to have fun during their free times.
+
+* We want our users to play with this game while having break or visiting fraunhofer, so we decided to place the game in the cafeteria. We think that directing the PacMan to right, left, up and down by joystick and with leds will be fun for our user groups.
 
 
 Our main goals are :
@@ -26,7 +27,7 @@ Our personal goals are:
 3. Learning about the Iterative design which is based on the process of brainstorming, prototyping, testing and analyzing.
 
 Two important questions before designing a game :
-1. Who are the users?
-Users with age Group between 5 years old to 70 years old.
+1.Who are the users?
+* Users with age Group between 5 years old to 70 years old.
 2. what are they going to do with the system?
-Users are going to have fun and challenge.
+* Users are going to have fun and challenge.
