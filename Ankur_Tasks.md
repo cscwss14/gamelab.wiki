@@ -1,4 +1,4 @@
-![Ankur](https://www.dropbox.com/s/cdrb19kbci2a1b4/download.jpg)
+
 
 1. Git Repo created
 2. Using the inbuilt git-wiki for project related updates
