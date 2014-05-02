@@ -13,3 +13,5 @@ Second Week Reports:
 * [Manas Tasks](https://github.com/cscwss14/gamelab/wiki/Manas-Tasks)
 
 * [Vignesh Tasks](https://github.com/cscwss14/gamelab/wiki/Vignesh's-Task-(Week-2))
+
+* [Yibin Tasks](https://github.com/cscwss14/gamelab/wiki/Yibin-Tasks-(second-week))
