@@ -9,3 +9,5 @@ Second Week Reports:
 * [Sahar Tasks](https://github.com/cscwss14/gamelab/wiki/Sahar-Tasks-(-Second-Week-))
 
 * [Selin Tasks](https://github.com/cscwss14/gamelab/wiki/Selin-Tasks)
+
+* [Manas Tasks](https://github.com/cscwss14/gamelab/wiki/Manas-Tasks)
