@@ -1,4 +1,5 @@
-![](http://imgur.com/yYhi1vL)
+[IMG]http://i57.tinypic.com/2jfkpdz.jpg[/IMG]
+![]([IMG]http://i57.tinypic.com/2jfkpdz.jpg[/IMG])
 1. Git Repo created
 2. Using the inbuilt git-wiki for project related updates
 3. Few video tutorial to handle the LEDs using Raspberry-pi
