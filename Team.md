@@ -1,5 +1,5 @@
 Our team consists of nine members :
-* Ankur 
+* [Ankur](https://github.com/cscwss14/gamelab/wiki/Ankur_Tasks)
 * [Eliza](https://github.com/cscwss14/gamelab/wiki/Eliza_-Tasks) 
 * Manas 
 * Raj
