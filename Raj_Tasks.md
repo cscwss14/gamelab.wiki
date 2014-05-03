@@ -1,3 +1,5 @@
+![](http://i59.tinypic.com/o0p2ko.jpg)
+
 My Tasks for first two weeks:
 
 (a) Identified various input devices for the game.
