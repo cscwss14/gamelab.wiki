@@ -15,6 +15,7 @@ Identifying the power issue of LED
 > To determine the required Wattage, apply this formula: W = V x A, which gives us 5v * 9.6 Amps = 48 Watts
 
 Supported URL:
+* DataSheet LPD8806 LED:[https://app.box.com/s/yl02h4brvhqt935e0usg](https://app.box.com/s/yl02h4brvhqt935e0usg)
 * The adafruit tutorial of powering the LED- https://learn.adafruit.com/digital-led-strip/powering
 * Canonical LED Power Consumption- http://forums.adafruit.com/viewtopic.php?f=47&t=24275&start=0
 * More: http://www.knutsel.org/tag/lpd8806/
