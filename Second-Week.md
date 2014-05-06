@@ -147,9 +147,7 @@ ul
   strips. Starts flickering after that.</span></li></ul>
 <ul type=disc>  
 <li class=MsoNormal style='color:#333333;line-height:19.15pt;background:
-       white'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>The tech-team also implemented the programs to access the LED
-  sequentially or based on the index. Works very well until 2 complete LED
-  strips. Starts flickering after that.</span></li></ul>
+       white'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>https://github.com/BillTompkins/pi-spiexpansion/wiki/Python-spidev-setup</span></li></ul>
   <ul type=disc>  
 <li class=MsoNormal style='color:#333333;line-height:19.15pt;background:
        white'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>Brainstormed on deciding the data structure to use.</span></li></ul>
