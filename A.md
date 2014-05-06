@@ -1,1 +1,1 @@
-https://www.dropbox.com/s/pzevjaitz4zf7y6/pygame.rar
+https://www.dropbox.com/s/vgd5iz5x7zdg0oy/pygame.zip
