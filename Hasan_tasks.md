@@ -2,12 +2,9 @@
 ________________________________________________________________________________________
 Identifying the power issue of LED
 
-* A full Meter LED use nearly 2Amps
-32 LED / meter
-So, 5V 2 Amp Power Source is enough for 1 meter LED.
+* A full Meter LED use nearly 2Amps, There are 32 LED / meter.So, 5V 2 Amp Power Source is enough for 1 meter LED.
 
-* In a single roll We have 5 meter LED
-So, We need 5V 10Amp power source for only 1 roll of 5 meter LEDs(160 pixels total)
+* In a single roll We have 5 meter LED.So, We need 5V 10Amp power source for only 1 roll of 5 meter LEDs(160 pixels total)
 
 **Based on the specifications of the RGB LED strip, we have: 
 
