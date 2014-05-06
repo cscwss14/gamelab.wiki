@@ -22,9 +22,9 @@ Supported URL:
 ____________________________________________________________________________________________________________
 
 ## Second Week:
+* Speed up the RGB Strip software by modifying the ledstip.py. We can change the SPI speed up to 32 MHz. But at 32MHz the LED behave kinda abnormally. So we change the SPI speed to 16MHz.
+* Setup Python spidev.([https://github.com/BillTompkins/pi-spiexpansion/wiki/Python-spidev-setup](https://github.com/BillTompkins/pi-spiexpansion/wiki/Python-spidev-setup))
 * Explored various API's in Adamhaile Library. (https://github.com/adammhaile/RPi-LPD8806.git) 
-* Implemented a simple program for navigation of light using Joystick.
-* We created a program where hitting the left on axis button in the joystick will move the light (PacMan) to left and hitting the right button will move the light (PacMan) to right. (https://github.com/cscwss14/gamelab/blob/raj_game/Joystick_led.py)
-* Analyzed the speed of accessing a random LED in the entire strip.
+
 
  
