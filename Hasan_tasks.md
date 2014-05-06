@@ -1,5 +1,7 @@
 ## Third Week:
 ________________________________________________________________________________________
+Identifying the power issue of LED
+
 * A full Meter LED use nearly 2Amps
 32 LED / meter
 So, 5V 2 Amp Power Source is enough for 1 meter LED.
@@ -16,9 +18,9 @@ So, We need 5V 10Amp power source for only 1 roll of 5 meter LEDs(160 pixels tot
 > To determine the required Wattage, apply this formula: W = V x A, which gives us 5v * 9.6 Amps = 48 Watts
 
 Supported URL:
-1. The adafruit tutorial of powering the LED- https://learn.adafruit.com/digital-led-strip/powering
-2. Canonical LED Power Consumption- http://forums.adafruit.com/viewtopic.php?f=47&t=24275&start=0
-3. More: http://www.knutsel.org/tag/lpd8806/
+* The adafruit tutorial of powering the LED- https://learn.adafruit.com/digital-led-strip/powering
+* Canonical LED Power Consumption- http://forums.adafruit.com/viewtopic.php?f=47&t=24275&start=0
+* More: http://www.knutsel.org/tag/lpd8806/
 ____________________________________________________________________________________________________________
 
 ## Second Week:
