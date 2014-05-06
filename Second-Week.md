@@ -532,44 +532,11 @@ ul
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'><b><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>Hasan</span></b></p>
   </td>
-  <td width=906 valign=top style='width:679.85pt;border-top:none;border-left:
-  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  padding:0in 5.4pt 0in 5.4pt'>
-  <ul type=disc>  
-<li class=MsoNormal style='color:#333333;line-height:19.15pt;background:
-       white'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>
-  </span></span><span dir=LTR></span><span style='color:#333333'>Explored
-  various API's in Adamhaile Library. (</span><a
-  href="https://github.com/adammhaile/RPi-LPD8806.git"><span style='color:#4183C4;
-  text-decoration:none'>https://github.com/adammhaile/RPi-LPD8806.git</span></a><span
-  style='color:#333333'>)</span></li></ul>
-  <ul type=disc>  
-<li class=MsoNormal style='color:#333333;line-height:19.15pt;background:
-       white'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'><span
-  style='font-family:Symbol;color:#333333'><span style='font:7.0pt "Times New Roman"'>
-  </span></span><span dir=LTR></span><span style='color:#333333'>Implemented a
-  simple program for navigation of light using Joystick.</span></li></ul>
-  <ul type=disc>  
-<li class=MsoNormal style='color:#333333;line-height:19.15pt;background:
-       white'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'><span
-  style='font-family:Symbol;color:#333333'><span style='font:7.0pt "Times New Roman"'>
-  </span></span><span dir=LTR></span><span style='color:#333333'>We created a
-  program where hitting the left on axis button in the joystick will move the
-  light (PacMan) to left and hitting the right button will move the light
-  (PacMan) to right. (</span><a
-  href="https://github.com/cscwss14/gamelab/blob/raj_game/Joystick_led.py"><span
-  style='color:#4183C4;text-decoration:none'>https://github.com/cscwss14/gamelab/blob/raj_game/Joystick_led.py</span></a><span
-  style='color:#333333'>)</span></li></ul>
-  <ul type=disc>  
-<li class=MsoNormal style='color:#333333;line-height:19.15pt;background:
-       white'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'><span
-  style='font-family:Symbol;color:#333333'><span style='font:7.0pt "Times New Roman"'>
-  </span></span><span dir=LTR></span><span style='color:#333333'>Analyzed the
-  speed of accessing a random LED in the entire strip.</span></li></ul>
-  <p class=MsoNormal style='margin-left:.5in;line-height:19.15pt;background:
-  white'><span style='font-size:12.0pt;font-family:"Times New Roman","serif";
-  color:black'>&nbsp;</span></p>
-  </td>
+  
+    Speed up the RGB Strip software by modifying the ledstip.py. We can change the SPI speed up to 32 MHz. But at 32MHz the LED behave kinda abnormally. So we change the SPI speed to 16MHz.
+    Setup Python spidev.(https://github.com/BillTompkins/pi-spiexpansion/wiki/Python-spidev-setup)
+    Explored various API's in Adamhaile Library. (https://github.com/adammhaile/RPi-LPD8806.git)
+
  </tr>
 </table>
 
