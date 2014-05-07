@@ -2,3 +2,5 @@
 
 ~ 290 Leds
 
+~ 18 connecting points
+
