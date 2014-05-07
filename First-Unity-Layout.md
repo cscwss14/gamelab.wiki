@@ -1,12 +1,12 @@
-~ 315 Leds
+* ~ 315 Leds
 
-~ 60 connecting points.
+* ~ 60 connecting points.
 
-good point: close to the classical pacman layout, challenging.
+* _good point_: close to the classical pacman layout, challenging.
 
-bad point: many connection points.
+* _bad point_: many connection points.
 
-status:  pending, might be accepted after some improvements. 
+* _status_:  pending, might be accepted after some improvements. 
 
 
 ![First Unity Layout](http://i57.tinypic.com/6ensx5.jpg)
