@@ -1,11 +1,11 @@
-~ 440 Leds 
+* ~ 440 Leds 
  
-~ 90 connecting points
+* ~ 90 connecting points
 
-good point: game might become very challenging and interesting
+_* good point:_ game might become very challenging and interesting
 
-bad point:  too much connections. 
+* _bad point:_  too much connections. 
 
-status: not accepted
+* _status:_ not accepted
 
 ![First Layout](http://i59.tinypic.com/8yg6yw.jpg)
