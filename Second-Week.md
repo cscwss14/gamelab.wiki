@@ -219,25 +219,13 @@ ul
 <ul type=disc>  
 <li class=MsoNormal style='color:#333333;line-height:19.15pt;background:
        white'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>
-  </span></span><span dir=LTR></span><span style='color:#333333'>Explored
-  various API's in Adamhaile Library. (</span><a
-  href="https://github.com/adammhaile/RPi-LPD8806.git"><span style='color:#4183C4;
-  text-decoration:none'>https://github.com/adammhaile/RPi-LPD8806.git</span></a><span
-  style='color:#333333'>)</span></li></ul>
-  <ul type=disc>  
+  </span></span><span dir=LTR></span><span style='color:#333333'>Explored the  Adamhaile Library for the possible libraries and example codes provided. </li></ul>
+ <ul type=disc>  
 <li class=MsoNormal style='color:#333333;line-height:19.15pt;background:
        white'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'><span
   style='font-family:Symbol;color:#333333'><span style='font:7.0pt "Times New Roman"'>
-  </span></span><span dir=LTR></span><span style='color:#333333'>Implemented a
-  simple program for navigation of light using Joystick.</span></li></ul>
-  <ul type=disc>  
-<li class=MsoNormal style='color:#333333;line-height:19.15pt;background:
-       white'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'><span
-  style='font-family:Symbol;color:#333333'><span style='font:7.0pt "Times New Roman"'>
-  </span></span><span dir=LTR></span><span style='color:#333333'>We created a
-  program where hitting the left on axis button in the joystick will move the
-  light (PacMan) to left and hitting the right button will move the light
-  (PacMan) to right. (</span><a
+  </span></span><span dir=LTR></span><span style='color:#333333'>We created a program where hitting the left  button in the joystick will move the illuminated LED position to the left and hitting 
+the right button will move the illuminated LED position to right. (</span><a
   href="https://github.com/cscwss14/gamelab/blob/raj_game/Joystick_led.py"><span
   style='color:#4183C4;text-decoration:none'>https://github.com/cscwss14/gamelab/blob/raj_game/Joystick_led.py</span></a><span
   style='color:#333333'>)</span></li></ul>
@@ -245,8 +233,7 @@ ul
 <li class=MsoNormal style='color:#333333;line-height:19.15pt;background:
        white'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'><span
   style='font-family:Symbol;color:#333333'><span style='font:7.0pt "Times New Roman"'>
-  </span></span><span dir=LTR></span><span style='color:#333333'>Analyzed the
-  speed of accessing a random LED in the entire strip.</span></li></ul>
+  </span></span><span dir=LTR></span><span style='color:#333333'>We implemented a code to see the access properties of the LEDs(how fast is the individual access of LEDs) as a single array through the joystick events.</span></li></ul>
  <p class=MsoNormal style='color:#333333;line-height:19.15pt;background:
        white'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'><span
   style='color:#333333'>&nbsp;&nbsp;&nbsp;Observations:</span></p>
@@ -254,23 +241,13 @@ ul
 <li class=MsoNormal style='color:#333333;line-height:19.15pt;background:
        white'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'><span
   style='font-family:Symbol;color:#333333'><span style='font:7.0pt "Times New Roman"'>
-  </span></span><span dir=LTR></span><span style='color:#333333'>Accessing a
-  random LED (say 100th for an example) did not take much time.</span></li></ul>
+  </span></span><span dir=LTR></span><span style='color:#333333'>Accessing a random LEDs at any point on the Strip was very fast.</span></li></ul>
  <ul type=disc>  
-<li class=MsoNormal style='color:#333333;line-height:19.15pt;background:
-       white'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'><span
-  style='font-family:Symbol;color:#333333'><span style='font:7.0pt "Times New Roman"'>
-  </span></span><span dir=LTR></span><span style='color:#333333'>Although the
-  signal traverses sequentially (in the above mentioned program) , we did not
-  observe any delay in moving the light (PacMan). (ie) Movement was smooth.</span></li></ul>
-  <ul type=disc>  
 <li class=MsoNormal style='color:#333333;line-height:19.15pt;background:
        white'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'><span
   style='font-size:11.5pt;font-family:Symbol;color:#333333'><span
   style='font:7.0pt "Times New Roman"'>
-  </span></span><span dir=LTR></span><span style='color:#333333'>Brainstormed
-  for the latest grid design i.e. actual hardware implementation for the
-  positioning of the LEDs.</span></li></ul>
+  </span></span><span dir=LTR></span><span style='color:#333333'> Brainstormed for the latest grid design i.e. actual hardware implementation for the positioning of the LEDs.</span></li></ul>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'>&nbsp;</p>
   </td>
