@@ -1,12 +1,12 @@
-~ 260 Leds
+* ~ 260 Leds
 
-~ 34 connection points
+* ~ 34 connection points
 
-good point: less connection points and leds.
+* _good point_: less connection points and leds.
 
-bad point: simple layout with long lines. Chances of ghost to win is very high. Not fair to pacman.
+* _bad point_: simple layout with long lines. Chances of ghost to win is very high. Not fair to pacman.
 
-status: not accepted.
+* _status_: not accepted.
 
 
 ![Second Unity Layout](http://i59.tinypic.com/sv2f0k.jpg)
