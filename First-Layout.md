@@ -2,7 +2,7 @@
  
 * ~ 90 connecting points
 
-_* good point:_ game might become very challenging and interesting
+* _good point_: game might become very challenging and interesting
 
 * _bad point:_  too much connections. 
 
