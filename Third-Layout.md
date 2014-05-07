@@ -2,7 +2,7 @@
 
 * ~ 44 connections
 
- * _good point_: large pieces of Led stripes, no need to cut to many small pieces, number of connection points is good.
+* _good point_: large pieces of Led stripes, no need to cut to many small pieces, number of connection points is good.
 
 * _bad point_: layout is not close to standart pacman layout.
 
