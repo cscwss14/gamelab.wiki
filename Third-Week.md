@@ -518,12 +518,12 @@ the right button will move the illuminated LED position to right. (</span><a
   </span></span><span dir=LTR></span><span style='color:#333333'>Speed up the RGB Strip software by modifying the ledstip.py. We can change the SPI speed up to 32 MHz. But at 32MHz the LED behave kinda abnormally. So we change the SPI speed to 16MHz.<span
   style='color:#333333'>)</span></li></ul>
   <ul type=disc>  
-<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+<li class=MsoNormal style='color:#333333;line-height:19.15pt;background:
        white'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'><span
   style='font-family:Symbol;color:#333333'><span style='font:7.0pt "Times New Roman"'>
   </span></span><span dir=LTR></span><span style='color:#333333'>Setup Python spidev.(https://github.com/BillTompkins/pi-spiexpansion/wiki/Python-spidev-setup)</span></li></ul>
   <ul type=disc>  
-<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+<li  class=MsoNormal style='color:#333333;line-height:19.15pt;background:
        white'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'><span
   style='font-family:Symbol;color:#333333'><span style='font:7.0pt "Times New Roman"'>
   </span></span><span dir=LTR></span><span style='color:#333333'>Explored various API's in Adamhaile Library. (https://github.com/adammhaile/RPi-LPD8806.git) </span></a><span
