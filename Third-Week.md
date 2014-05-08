@@ -126,7 +126,7 @@ ul
   none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <ul type=disc>
-  <li class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+  <li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
        white'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>Implemented programs using pygame to receive inputs from the
   gamepad. Committed the program in these branches &quot;raj_game&quot; and
   &quot;branch_ankur&quot; and merged it to the master.</span><a
@@ -140,7 +140,7 @@ ul
   style='font-size:12.0pt;font-family:"Times New Roman","serif";color:#4183C4'>Click
   here</span></a></li></ul>
 <ul type=disc>  
-<li class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
        white'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>The tech-team also implemented the programs to access the LED
   sequentially or based on the index. Works very well until 2 complete LED
   strips. Starts flickering after that.</span></li></ul>
@@ -381,14 +381,14 @@ the right button will move the illuminated LED position to right. (</span><a
   color:black'><span style='font:7.0pt "Times New Roman"'>&nbsp;
   </span></span><span dir=LTR></span><span style='font-size:12.0pt;font-family:
   "Times New Roman","serif";color:black'>Implementing the game design in unity.</span></p>
-  <p class=MsoNormal style='margin-top:11.25pt;margin-right:0in;margin-bottom:
+  <p align="justify" class=MsoNormal style='margin-top:11.25pt;margin-right:0in;margin-bottom:
   11.25pt;margin-left:0in;line-height:19.15pt;background:white'><span
   style='font-size:12.0pt;font-family:"Times New Roman","serif";color:black'>Unity
   is a game engine and it has an editor to easily create a game. We decided to
   create our design in there so my duty was to create a unity project that is
   flexible for showing and trying many game designs. And for high fidelity
   prototyping we will use Unity more.</span></p>
-  <p class=MsoNormal style='margin-top:11.25pt;margin-right:0in;margin-bottom:
+  <p align="justify" class=MsoNormal style='margin-top:11.25pt;margin-right:0in;margin-bottom:
   11.25pt;margin-left:0in;line-height:19.15pt;background:white'><span
   style='font-size:12.0pt;font-family:"Times New Roman","serif";color:black'>Below
   are the game designs of Yibin, Eliza, Sahar and Sunny implemented in Unity
@@ -446,19 +446,19 @@ the right button will move the illuminated LED position to right. (</span><a
   none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <ul type=disc>  
-<li class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
        white'><span
   style='font-family:Symbol;color:black'><span style='font:7.0pt "Times New Roman"'>&nbsp;
   </span></span><span dir=LTR></span><span style='color:black'>Learned the
   possibilities of using 2 or more Raspberry pis parallely.</span></li></ul>
   <ul type=disc>  
-<li class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
        white'><span
   style='font-family:Symbol;color:black'><span style='font:7.0pt "Times New Roman"'>&nbsp;
   </span></span><span dir=LTR></span><span style='color:black'>Learning about
   Message Passing Interface(MPI) to communicate between the Pis.</span></li></ul>
  <ul type=disc>  
-<li class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
        white'><span
   style='font-family:Symbol;color:#333333'><span style='font:7.0pt "Times New Roman"'>&nbsp;
   </span></span><span dir=LTR></span><span style='color:black'>Can use 2 or
