@@ -1,4 +1,4 @@
-## Third Week:
+## Fourth Week:
 ________________________________________________________________________________________
 Identifying the power issue of LED
 
@@ -21,10 +21,17 @@ Supported URL:
 * More: http://www.knutsel.org/tag/lpd8806/
 ____________________________________________________________________________________________________________
 
-## Second Week:
+## Third Week:
+________________________________________________________________________________________
 * Speed up the RGB Strip software by modifying the ledstrip.py. We can change the SPI speed up to 32 MHz. But at 32MHz the LED behave kinda abnormally. So we change the SPI speed to 16MHz.
 * Setup Python spidev.([https://github.com/BillTompkins/pi-spiexpansion/wiki/Python-spidev-setup](https://github.com/BillTompkins/pi-spiexpansion/wiki/Python-spidev-setup))
 * Explored various API's in Adamhaile Library. (https://github.com/adammhaile/RPi-LPD8806.git) 
 
-
+## First & Second Week:
+________________________________________________________________________________________
+* Learned about the capabilities of Raspberry Pi and LPD8806 LED Strips.
+* Explore the fundamentals of Raspberry Pi (http://www.raspberrypi.org/)
+* Getting Familiar with the DigitalLEDStrip (http://www.ladyada.net/wiki/tutorials/products/digitalrgbledstrip/index.html)
+* Learn about the capabilities of BeagleBoard (http://beagleboard.org/Products/BeagleBone+Black)
+* Learning Python using Pygame (http://www.pygame.org/tags/pygame)
  
