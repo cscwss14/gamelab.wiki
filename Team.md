@@ -337,9 +337,9 @@ ul
   <td width=906 valign=top style='width:679.85pt;border-top:none;border-left:
   none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
-  <p style='margin-top:11.25pt;margin-right:0in;margin-bottom:11.25pt;
-  margin-left:.5in;line-height:19.15pt;background:white'><span
-  style='color:black'>&nbsp;</span></p>
+<a href="http://tinypic.com?ref=2e0uskl" target="_blank"><img src="http://i60.tinypic.com/2e0uskl.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
+  <p align="justify" class=MsoNormal style='margin-left:17.1pt;text-align:justify;line-height:
+  19.15pt;background:white'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>I am Hasan Mahmud and I am studying master of media informatics in the RWTH Aachen University. I have moderate understanding in python. In this project currently I am in Technical Team and have the responsibility to code the game logic in python. Besides I am learning about the behaviuor of LEDstrips.</span></p>
   </td>
  </tr>
 </table>
