@@ -101,13 +101,13 @@ ul
   <td width=85 valign=top style='width:63.9pt;border:solid windowtext 1.0pt;
   background:#A6A6A6;padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><b><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>Team Members</span></b></p>
+  normal'><b><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>&nbsp;&nbsp;Team Members</span></b></p>
   </td>
   <td width=906 valign=top style='width:679.85pt;border:solid windowtext 1.0pt;
   border-left:none;background:#A6A6A6;padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal align=center style='margin-bottom:0in;margin-bottom:.0001pt;
   text-align:center;line-height:normal'><b><span style='font-size:12.0pt;
-  font-family:"Times New Roman","serif"'>Second Week Tasks</span></b></p>
+  font-family:"Times New Roman","serif"'>Third Week Tasks</span></b></p>
   </td>
  </tr>
  <tr>
