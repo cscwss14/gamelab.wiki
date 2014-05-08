@@ -1,4 +1,4 @@
-[First Two Weeks](https://github.com/cscwss14/gamelab/wiki/First-Two-Weeks-Tasks)
+[First & Second Weeks](https://github.com/cscwss14/gamelab/wiki/First-&-Second-Weeks-Tasks)
 
 [Third Week](https://github.com/cscwss14/gamelab/wiki/Third-Week)
 
