@@ -2,7 +2,7 @@
 
 <head>
 <meta http-equiv=Content-Type content="text/html; charset=windows-1252">
-<meta name=Generator content="Microsoft Word 12 (filtered)">
+<meta name=Generator content="MW1 (filtered)">
 <style>
 <!--
  /* Font Definitions */
@@ -124,7 +124,7 @@ ul
 
 <body lang=EN-US link=blue vlink=purple>
 
-<div class=WordSection1>
+<div class=1>
 
 <table class=MsoNormalTable border=1 cellspacing=0 cellpadding=0
  style='border-collapse:collapse;border:none'>
@@ -132,14 +132,14 @@ ul
   <td width=103 valign=top style='width:77.4pt;border:solid windowtext 1.0pt;
   background:#A6A6A6;padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><b><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>Team
+  normal'><b><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>&nbsp;&nbsp;Team
   Members</span></b></p>
   </td>
   <td width=906 valign=top style='width:679.85pt;border:solid windowtext 1.0pt;
   border-left:none;background:#A6A6A6;padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal align=center style='margin-bottom:0in;margin-bottom:.0001pt;
   text-align:center;line-height:normal'><b><span style='font-size:12.0pt;
-  font-family:"Times New Roman","serif"'>First Week Tasks</span></b></p>
+  font-family:"Times New Roman","serif"'>First Two Weeks Tasks</span></b></p>
   </td>
  </tr>
  <tr>
@@ -263,13 +263,13 @@ ul
   word-spacing:0px'><strong style='box-sizing: border-box'><span
   style='color:#333333'>Advantages with Keyboard/Gamepads:</span></strong></p>
   <ul type=disc>
-   <li class=MsoNormal style='color:#333333;text-align:justify;line-height:
+   <li align="justify" class=MsoNormal style='color:#333333;text-align:justify;line-height:
        19.15pt;background:white;box-sizing: border-box'><span style='font-size:
        12.0pt;font-family:"Times New Roman","serif"'>It is really obvious to
        use a Keyboard or a Gamepad with raspberry pi to <br>play a game. Easy to
        handle, intuitive and doing exactly the same thing<br> which it is meant
        for.</span></li>
-   <li class=MsoNormal style='color:#333333;text-align:justify;line-height:
+   <li align="justify" class=MsoNormal style='color:#333333;text-align:justify;line-height:
        19.15pt;background:white;box-sizing: border-box'><span style='font-size:
        12.0pt;font-family:"Times New Roman","serif"'>In our DIS course we
        learnt the concept of &quot;Baroque Phase&quot;.To use <br>anything other
@@ -342,13 +342,13 @@ ul
   various input devices for the game.</span></li></ul>
   <p style='margin-top:11.25pt;margin-right:0in;margin-bottom:11.25pt;
   margin-left:0in;line-height:19.15pt;background:white'><span style='color:
-  black'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Keyboard</span></p>
+  black'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Keyboard</span></p>
   <p style='margin-top:11.25pt;margin-right:0in;margin-bottom:11.25pt;
   margin-left:0in;line-height:19.15pt;background:white'><span style='color:
-  black'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;USB Joystick</span></p>
+  black'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;USB Joystick</span></p>
   <p style='margin-top:11.25pt;margin-right:0in;margin-bottom:11.25pt;
   margin-left:0in;line-height:19.15pt;background:white'><span style='color:
-  black'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Wireless Controller</span></p>
+  black'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Wireless Controller</span></p>
   <ul type=disc>
    <li class=MsoNormal style='color:#333333;line-height:19.15pt;background:
        white'><span style='font-size:10.0pt;
@@ -380,41 +380,13 @@ ul
   </span></span><span dir=LTR></span><span style='color:black'>Advantages of Joysticks as an input device:</span></li></ul>
 <p style='margin-top:11.25pt;margin-right:0in;margin-bottom:11.25pt;
   margin-left:0in;line-height:19.15pt;background:white'><span style='color:
-  black'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;( i ) For a game like Snake, Joystick is very much intuitive<br> and any other input device would complicate the interaction and takes away<br> the fun of this classic game.</span></p>
-  <div style='border:solid #DDDDDD 1.0pt;padding:5.0pt 8.0pt 5.0pt 8.0pt;
-  background:#F8F8F8'><pre style='line-height:14.25pt;background:#F8F8F8;
-  border:none;padding:0in'><code><span style='font-family:"Times New Roman","serif";
-  color:#333333'>(i) Connecting Joystick and reading button events in a python program using PyGame Module. [Here](http://www.pygame.org/docs/ref/joystick.html)</span></code></pre><pre
-  style='line-height:14.25pt;background:#F8F8F8;border:none;padding:0in'><code><span
-  style='font-family:"Times New Roman","serif";color:#333333'>&nbsp;</span></code></pre><pre
-  style='line-height:14.25pt;background:#F8F8F8;border:none;padding:0in'><code><span
-  style='font-family:"Times New Roman","serif";color:#333333'>(ii) Working with GPIO, Raspberry Pi &amp; Python ([here](http://openmicros.org/index.php/articles/94-ciseco-product-documentation/raspberry-pi/217-getting-started-with-raspberry-pi-gpio-and-python))</span></code></pre></div>
-  <p style='margin-top:11.25pt;margin-right:0in;margin-bottom:11.25pt;
-  margin-left:.5in;text-indent:-.25in;line-height:19.15pt;background:white'><span
-  style='font-size:10.0pt;font-family:Symbol;color:black'>·<span
-  style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  </span></span><span dir=LTR></span><span style='color:black'>Understand the
-  working of raspberry Pi, LPD8806 and GPIO.</span></p>
-  <p style='margin-top:11.25pt;margin-right:0in;margin-bottom:11.25pt;
-  margin-left:.5in;text-indent:-.25in;line-height:19.15pt;background:white;
-  box-sizing: border-box;orphans: auto;text-align:start;widows: auto;
-  -webkit-text-stroke-width: 0px;word-spacing:0px'><span style='font-size:10.0pt;
-  font-family:Symbol;color:black'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  </span></span><span dir=LTR></span><span style='color:black'>Advantages of
-  Joysticks as an input device:</span></p>
-  <div style='border:solid #DDDDDD 1.0pt;padding:5.0pt 8.0pt 5.0pt 8.0pt;
-  background:#F8F8F8'><pre style='line-height:14.25pt;background:#F8F8F8;
-  border:none;padding:0in'><code><span style='font-family:"Times New Roman","serif";
-  color:#333333'>(i) For a game like Snake, Joystick is very much intuitive and any other input device would complicate the interaction and takes away the fun of this classic game.</span></code></pre><pre
-  style='line-height:14.25pt;background:#F8F8F8;border:none;padding:0in'><code><span
-  style='font-family:"Times New Roman","serif";color:#333333'>&nbsp;</span></code></pre><pre
-  style='line-height:14.25pt;background:#F8F8F8;border:none;padding:0in'><code><span
-  style='font-family:"Times New Roman","serif";color:#333333'>   (ii) Readily available python modules for easy interaction between joysticks and Raspberry Pi.</span></code></pre><pre
-  style='line-height:14.25pt;background:#F8F8F8;border:none;padding:0in'><code><span
-  style='font-family:"Times New Roman","serif";color:#333333'>&nbsp;</span></code></pre><pre
-  style='line-height:14.25pt;background:#F8F8F8;border:none;padding:0in'><code><span
-  style='font-family:"Times New Roman","serif";color:#333333'>   (iii) Easy connectivity through USB. (Wireless Controllers can be used using Wifi/Bluetooth)</span></code></pre></div>
-  <p class=MsoListParagraph style='line-height:19.15pt;background:white'>&nbsp;</p>
+  black'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;( i ) For a game like Snake, Joystick is very much intuitive and any other<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;input device would complicate the interaction and takes away the fun of<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;this classic game.</span></p>
+<p style='margin-top:11.25pt;margin-right:0in;margin-bottom:11.25pt;
+  margin-left:0in;line-height:19.15pt;background:white'><span style='color:
+  black'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;( ii ) Readily available python modules for easy interaction between<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; joysticks and Raspberry Pi.</span></p>
+<p style='margin-top:11.25pt;margin-right:0in;margin-bottom:11.25pt;
+  margin-left:0in;line-height:19.15pt;background:white'><span style='color:
+  black'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;( iii ) Easy connectivity through USB.(Wireless Controllers can be used<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; using Wifi/Bluetooth).</span></p>
   </td>
 </tr>
  <tr>
@@ -425,21 +397,12 @@ ul
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'><b><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>&nbsp;</span></b></p>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><b><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>&nbsp;</span></b></p>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><b><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>&nbsp;</span></b></p>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><b><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>&nbsp;</span></b></p>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'><b><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>Sahar</span></b></p>
   </td>
   <td width=888 valign=top style='width:666.35pt;border-top:none;border-left:
   none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal style='margin-bottom:11.25pt;line-height:19.15pt;
-  background:white'><b><span style='font-size:12.0pt;font-family:"Times New Roman","serif";
-  color:black'>My tasks will be :</span></b></p>
-  <ul type=disc>
+ <ul type=disc>
    <li class=MsoNormal style='color:black;line-height:19.15pt;background:white'><span
        style='font-size:12.0pt;font-family:"Times New Roman","serif"'>Creating
        storyboard.</span></li>
@@ -492,11 +455,7 @@ ul
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-top:11.25pt;margin-right:0in;margin-bottom:
   11.25pt;margin-left:0in;line-height:19.15pt;background:white'><b><span
-  style='font-size:12.0pt;font-family:"Times New Roman","serif";color:black'>Kinect</span></b></p>
-  <p class=MsoNormal style='margin-top:11.25pt;margin-right:0in;margin-bottom:
-  11.25pt;margin-left:.05in;line-height:19.15pt;background:white'><b><span
-  style='font-size:12.0pt;font-family:"Times New Roman","serif";color:black'>My
-  summarized tasks:</span></b></p>
+  style='font-size:12.0pt;font-family:"Times New Roman","serif";color:black'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kinect</span></b></p>
   <ul type=disc>
    <li class=MsoNormal style='color:black;line-height:19.15pt;background:white'><span
        style='font-size:12.0pt;font-family:"Times New Roman","serif"'>Reading
@@ -523,7 +482,7 @@ ul
        about how to prepare a high fidelity prototype and coming up with unity
        3d to design it.</span></li>
   </ul>
-  <p style='margin-top:11.25pt;margin-right:0in;margin-bottom:11.25pt;
+  <p align="justify" style='margin-top:11.25pt;margin-right:0in;margin-bottom:11.25pt;
   margin-left:0in;text-align:justify;line-height:19.15pt;background:white'><span
   style='color:black'>My task for this week was to write if it is possible to
   use Kinect as an input method with Raspberry Pi and/or Beagle Board. Kinect
@@ -542,7 +501,7 @@ ul
   href="http://learning.codasign.com/index.php?title=Skeleton_Tracking_with_the_Kinect"
   style='box-sizing: border-box'><span style='color:#4183C4;text-decoration:
   none'>Skeleton Tracking Tutorial with OpenNI</span></a></span></p>
-  <p style='margin-top:11.25pt;margin-right:0in;margin-bottom:11.25pt;
+  <p align="justify" style='margin-top:11.25pt;margin-right:0in;margin-bottom:11.25pt;
   margin-left:0in;line-height:19.15pt;background:white;box-sizing: border-box;
   orphans: auto;text-align:start;widows: auto;-webkit-text-stroke-width: 0px;
   word-spacing:0px'><span style='color:black'>So now for first option, what we
@@ -554,14 +513,14 @@ ul
   word-spacing:0px'><span style='color:black'>There is another way to use
   Kinect in our project:</span></p>
   <ul type=disc>
-   <li class=MsoNormal style='color:black;line-height:19.15pt;background:white'><span
+   <li align="justify" class=MsoNormal style='color:black;line-height:19.15pt;background:white'><span
        style='font-size:12.0pt;font-family:"Times New Roman","serif"'>If we can
        make a connection between a Windows machine and RaspberryPi/BeagleBoard;
        we can simply use Kinect Windows libraries to track skeleton and send
        the directions that user choose to our RaspberryPi/BeagleBoard. This can
        be done by XML-RPC.</span></li>
   </ul>
-  <p style='margin-top:11.25pt;margin-right:0in;margin-bottom:11.25pt;
+  <p align="justify" style='margin-top:11.25pt;margin-right:0in;margin-bottom:11.25pt;
   margin-left:0in;line-height:19.15pt;background:white'><span style='color:
   black'>I googled about the first option and found some websites that gives
   information about how to set up Kinect in RaspberryPi/BeagleBoard. Also I
@@ -571,78 +530,48 @@ ul
   margin-left:0in;line-height:19.15pt;background:white;box-sizing: border-box;
   orphans: auto;text-align:start;widows: auto;-webkit-text-stroke-width: 0px;
   word-spacing:0px'><span style='color:black'>Here is what I found:</span></p>
-  <p style='margin-top:11.25pt;margin-right:0in;margin-bottom:11.25pt;
-  margin-left:.5in;text-indent:-.25in;line-height:19.15pt;background:white'><span
-  style='font-size:10.0pt;font-family:Symbol;color:#333333'>·<span
-  style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  </span></span><span dir=LTR></span><span style='color:#333333'><a
+   <li class=MsoNormal style='color:black;line-height:19.15pt;background:white'><span
+  style='font:7.0pt "Times New Roman"'></span></span><span dir=LTR></span><span style='color:#333333'><a
   href="http://www.raspihub.com/go/ea15a223216ecd325587d9fb4a26f6472ae71d078a779f470d89d2c210a63b43"><span
   style='color:#4183C4;text-decoration:none'>A tutorial for making Kinect work
-  with Raspberry Pi. (without skeleton tracking)</span></a></span></p>
-  <p style='margin-top:11.25pt;margin-right:0in;margin-bottom:11.25pt;
-  margin-left:.5in;text-indent:-.25in;line-height:19.15pt;background:white;
-  box-sizing: border-box;orphans: auto;text-align:start;widows: auto;
-  -webkit-text-stroke-width: 0px;word-spacing:0px'><span style='font-size:10.0pt;
-  font-family:Symbol;color:#333333'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  </span></span><span dir=LTR></span><span style='color:#333333'><a
+  with Raspberry Pi. (without skeleton tracking)</span></a></span></li></ul>
+   <li class=MsoNormal style='color:black;line-height:19.15pt;background:white'><span style='font:7.0pt "Times New Roman"'></span></span><span dir=LTR></span><span style='color:#333333'><a
   href="http://www.kinecthesia.com/2011/04/getting-kinect-to-play-nice-with.html?m=1"><span
   style='color:#4183C4;text-decoration:none'>A tutorial about configuring
-  Kinect and OpenNI on Beagle Board</span></a></span></p>
-  <p style='margin-top:11.25pt;margin-right:0in;margin-bottom:11.25pt;
-  margin-left:.5in;text-indent:-.25in;line-height:19.15pt;background:white;
-  box-sizing: border-box;orphans: auto;text-align:start;widows: auto;
-  -webkit-text-stroke-width: 0px;word-spacing:0px'><span style='font-size:10.0pt;
-  font-family:Symbol;color:#333333'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  </span></span><span dir=LTR></span><span style='color:#333333'><a
+  Kinect and OpenNI on Beagle Board</span></a></span></li></ul>
+   <li class=MsoNormal style='color:black;line-height:19.15pt;background:white'><span style='font:7.0pt "Times New Roman"'></span></span><span dir=LTR></span><span style='color:#333333'><a
   href="http://davetaz-blog.blogspot.fr/2011/03/installing-kinect-on-ubuntu-full-guide.html?m=1"><span
   style='color:#4183C4;text-decoration:none'>A full guide for installing Kinect
-  on Ubuntu with NITE.</span></a></span></p>
-  <p style='margin-top:11.25pt;margin-right:0in;margin-bottom:11.25pt;
-  margin-left:.5in;text-indent:-.25in;line-height:19.15pt;background:white;
-  box-sizing: border-box;orphans: auto;text-align:start;widows: auto;
-  -webkit-text-stroke-width: 0px;word-spacing:0px'><span style='font-size:10.0pt;
-  font-family:Symbol;color:#333333'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  on Ubuntu with NITE.</span></a></span></li></ul>
+   <li class=MsoNormal style='color:black;line-height:19.15pt;background:white'><span style='font-size:10.0pt;
+  font-family:Symbol;color:#333333'><span style='font:7.0pt "Times New Roman"'>
   </span></span><span dir=LTR></span><span style='color:#333333'><a
   href="http://speculatrix.tumblr.com/post/23043561344/kinect-on-the-beagleboard-and-ubuntu"><span
   style='color:#4183C4;text-decoration:none'>A very detailed step-by-step
   description of Kinect with BeagleBoard and NITE with all problems that they
-  had.</span></a></span></p>
-  <p style='margin-top:11.25pt;margin-right:0in;margin-bottom:11.25pt;
-  margin-left:.5in;text-indent:-.25in;line-height:19.15pt;background:white;
-  box-sizing: border-box;orphans: auto;text-align:start;widows: auto;
-  -webkit-text-stroke-width: 0px;word-spacing:0px'><span style='font-size:10.0pt;
-  font-family:Symbol;color:#333333'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  had.</span></a></span></li></ul>
+   <li class=MsoNormal style='color:black;line-height:19.15pt;background:white'><span style='font-size:10.0pt;
+  font-family:Symbol;color:#333333'><span style='font:7.0pt "Times New Roman"'>
   </span></span><span dir=LTR></span><span style='color:#333333'><a
   href="https://www.youtube.com/watch?v=fMptC2BpZeQ&amp;feature=youtu.be"><span
   style='color:#4183C4;text-decoration:none'>A video of Kinect with BeagleBoard
-  working.</span></a></span></p>
-  <p style='margin-top:11.25pt;margin-right:0in;margin-bottom:11.25pt;
-  margin-left:.5in;text-indent:-.25in;line-height:19.15pt;background:white;
-  box-sizing: border-box;orphans: auto;text-align:start;widows: auto;
-  -webkit-text-stroke-width: 0px;word-spacing:0px'><span style='font-size:10.0pt;
-  font-family:Symbol;color:#333333'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  working.</span></a></span></li></ul>
+   <li class=MsoNormal style='color:black;line-height:19.15pt;background:white'><span style='font-size:10.0pt;font-family:Symbol;color:#333333'><span style='font:7.0pt "Times New Roman"'>
   </span></span><span dir=LTR></span><span style='color:#333333'><a
   href="http://www.keyboardmods.com/2010/12/howto-kinect-openninite-skeleton.html?m=1"><span
   style='color:#4183C4;text-decoration:none'>How to use kinect and skeleton
-  tracking in gentoo.</span></a></span></p>
-  <p style='margin-top:11.25pt;margin-right:0in;margin-bottom:11.25pt;
-  margin-left:.5in;text-indent:-.25in;line-height:19.15pt;background:white;
-  box-sizing: border-box;orphans: auto;text-align:start;widows: auto;
-  -webkit-text-stroke-width: 0px;word-spacing:0px'><span style='font-size:10.0pt;
-  font-family:Symbol;color:#333333'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  </span></span><span dir=LTR></span><span style='color:#333333'><a
+  tracking in gentoo.</span></a></span></li></ul>
+   <li class=MsoNormal style='color:black;line-height:19.15pt;background:white'><span style='font-size:10.0pt;
+  font-family:Symbol;color:#333333'><span style='font:7.0pt "Times New Roman"'></span></span><span dir=LTR></span><span style='color:#333333'><a
   href="http://youngindiafellowship.academia.edu/JatinSharma/Posts/323707/OpenNI_on_Beagle_Board-XM"><span
   style='color:#4183C4;text-decoration:none'>Another very detailed tutorial of
-  how to use OpenNI on BeagleBoard</span></a></span></p>
-  <p style='margin-top:11.25pt;margin-right:0in;margin-bottom:11.25pt;
-  margin-left:.5in;text-indent:-.25in;line-height:19.15pt;background:white;
-  box-sizing: border-box;orphans: auto;text-align:start;widows: auto;
-  -webkit-text-stroke-width: 0px;word-spacing:0px'><span style='font-size:10.0pt;
-  font-family:Symbol;color:#333333'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  how to use OpenNI on BeagleBoard</span></a></span></li></ul>
+  <li class=MsoNormal style='color:black;line-height:19.15pt;background:white'><span style='font-size:10.0pt;
+  font-family:Symbol;color:#333333'><span style='font:7.0pt "Times New Roman"'>
   </span></span><span dir=LTR></span><span style='color:#333333'><a
   href="http://thefuturenowblog.tumblr.com/post/38664668060/hacking-the-kinect-on-a-raspberry-pi"><span
   style='color:#4183C4;text-decoration:none'>Another RaspberryPi and Kinect
-  tutorial that also gives a clue about how to skeleton track.</span></a></span></p>
+  tutorial that also gives a clue about how to skeleton track.</span></a></span></li></ul>
   <p style='margin-top:11.25pt;margin-right:0in;margin-bottom:11.25pt;
   margin-left:0in;line-height:19.15pt;background:white;box-sizing: border-box;
   orphans: auto;text-align:start;widows: auto;-webkit-text-stroke-width: 0px;
@@ -657,28 +586,21 @@ ul
   href="http://kinepeutics.blogspot.de/2012/04/ethernet-working-installing-kinect.html?m=1"
   style='box-sizing: border-box'><span style='color:#4183C4;text-decoration:
   none'>Link3</span></a></span></p>
-  <p style='margin-top:11.25pt;margin-right:0in;margin-bottom:11.25pt;
-  margin-left:.5in;text-indent:-.25in;line-height:19.15pt;background:white;
-  box-sizing: border-box;orphans: auto;text-align:start;widows: auto;
-  -webkit-text-stroke-width: 0px;word-spacing:0px'><span style='font-size:10.0pt;
-  font-family:Symbol;color:#333333'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  </span></span><span dir=LTR></span><span style='color:#333333'><a
+   <li class=MsoNormal style='color:black;line-height:19.15pt;background:white'><span style='font-size:10.0pt;
+  font-family:Symbol;color:#333333'><span style='font:7.0pt "Times New Roman"'></span></span><span dir=LTR></span><span style='color:#333333'><a
   href="http://arstechnica.com/gadgets/2012/03/igalia-releases-open-source-kinect-skeleton-tracking-library/"
   style='box-sizing: border-box'><span style='color:#4183C4;text-decoration:
-  none'>A library for skeleton tracking which can be used in Linux.</span></a></span></p>
-  <p style='margin-top:11.25pt;margin-right:0in;margin-bottom:11.25pt;
-  margin-left:.5in;text-indent:-.25in;line-height:19.15pt;background:white;
-  box-sizing: border-box;orphans: auto;text-align:start;widows: auto;
-  -webkit-text-stroke-width: 0px;word-spacing:0px'><span style='font-size:10.0pt;
-  font-family:Symbol;color:#333333'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  none'>A library for skeleton tracking which can be used in Linux.</span></a></span></li></ul>
+   <li class=MsoNormal style='color:black;line-height:19.15pt;background:white'><span style='font-size:10.0pt;
+  font-family:Symbol;color:#333333'><span style='font:7.0pt "Times New Roman"'>
   </span></span><span dir=LTR></span><span style='color:#333333'><a
   href="http://learning.codasign.com/index.php?title=Skeleton_Tracking_with_the_Kinect"
   style='box-sizing: border-box'><span style='color:#4183C4;text-decoration:
-  none'>A tutorial for skeleton tracking using OpenNI.</span></a></span></p>
+  none'>A tutorial for skeleton tracking using OpenNI.</span></a></span></li></ul>
   <p class=MsoNormal style='margin-top:11.25pt;margin-right:0in;margin-bottom:
   11.25pt;margin-left:0in;line-height:19.15pt;background:white'><b><span
   style='font-size:12.0pt;font-family:"Times New Roman","serif";color:#333333'>Summary:</span></b><span
-  style='font-size:12.0pt;font-family:"Times New Roman","serif";color:#333333'>&nbsp;(Edited)</span></p>
+  style='font-size:12.0pt;font-family:"Times New Roman","serif";color:#333333'>&nbsp;</span></p>
   <p class=MsoNormal style='margin-top:11.25pt;margin-right:0in;margin-bottom:
   11.25pt;margin-left:0in;line-height:19.15pt;background:white'><b><span
   style='font-size:12.0pt;font-family:"Times New Roman","serif";color:#333333'>Negative
@@ -704,7 +626,7 @@ ul
        white'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>It
        is an interesting input method.</span></li>
   </ul>
-  <p class=MsoNormal style='margin-top:11.25pt;line-height:19.15pt;background:
+  <p align="justify" class=MsoNormal style='margin-top:11.25pt;line-height:19.15pt;background:
   white'><span style='font-size:12.0pt;font-family:"Times New Roman","serif";
   color:#333333'>My opinion: The best solution would be to connect a Windows Pc
   to Raspberry Pi with a simple XML-RPC connection between a Phyton and a
@@ -724,23 +646,11 @@ ul
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'><b><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>&nbsp;</span></b></p>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><b><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>&nbsp;</span></b></p>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><b><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>&nbsp;</span></b></p>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><b><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>&nbsp;</span></b></p>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><b><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>&nbsp;</span></b></p>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'><b><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>Sunny</span></b></p>
   </td>
   <td width=1000 valign=top style='width:666.35pt;border-top:none;border-left:
   none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal style='margin-top:11.25pt;margin-right:0in;margin-bottom:
-  11.25pt;margin-left:.05in;line-height:19.15pt;background:white'><b><span
-  style='font-size:12.0pt;font-family:"Times New Roman","serif";color:black'>Here's
-  my task list:</span></b></p>
   <ul type=disc>
    <li class=MsoNormal style='color:black;line-height:19.15pt;background:white'><span
        style='font-size:12.0pt;font-family:"Times New Roman","serif"'>Implement
@@ -766,16 +676,8 @@ ul
   <td width=103 valign=top style='width:77.4pt;border:solid windowtext 1.0pt;
   border-top:none;padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><b><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>&nbsp;</span></b></p>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><b><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>&nbsp;</span></b></p>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><b><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>&nbsp;</span></b></p>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><b><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>&nbsp;</span></b></p>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><b><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>&nbsp;</span></b></p>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'><b><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>&nbsp;</span></b></p><p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'><b><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>&nbsp;</span></b></p><p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'><b><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>&nbsp;</span></b></p>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'><b><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>&nbsp;</span></b></p>
@@ -785,11 +687,8 @@ ul
   <td width=1000 valign=top style='width:666.35pt;border-top:none;border-left:
   none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal style='margin-bottom:11.25pt;margin-left:.05in;line-height:
-  19.15pt;background:white'><b><span style='font-size:12.0pt;font-family:"Times New Roman","serif";
-  color:black'>My tasks for the weeks 1 &amp; 2 :</span></b></p>
   <ul type=disc>
-   <li class=MsoNormal style='color:black;line-height:19.15pt;background:white'><span
+   <li align="justify" class=MsoNormal style='color:black;line-height:19.15pt;background:white'><span
        style='font-size:12.0pt;font-family:"Times New Roman","serif"'>Learned
        about the capabilities of Raspberry Pi and LPD8806 LED Strips.</span></li>
    <li class=MsoNormal style='color:black;line-height:19.15pt;background:white'><span
@@ -798,7 +697,7 @@ ul
    <li class=MsoNormal style='color:black;line-height:19.15pt;background:white'><span
        style='font-size:12.0pt;font-family:"Times New Roman","serif"'>Using
        Libraries like time, GPIO etc. in Python.</span></li>
-   <li class=MsoNormal style='color:black;line-height:19.15pt;background:white'><span
+   <li align="justify" class=MsoNormal style='color:black;line-height:19.15pt;background:white'><span
        style='font-size:12.0pt;font-family:"Times New Roman","serif"'>Logic for
        creating the coordinate system for the LED strip in Matrix or irregular
        patterns (Using Data structures to store the next LED light in each of 4
@@ -806,7 +705,7 @@ ul
    <li class=MsoNormal style='color:black;line-height:19.15pt;background:white'><span
        style='font-size:12.0pt;font-family:"Times New Roman","serif"'>Using
        Joysticks (preferably) and/ or a keyboard for game play.</span></li>
-   <li class=MsoNormal style='color:black;line-height:19.15pt;background:white'><span
+   <li align="justify" class=MsoNormal style='color:black;line-height:19.15pt;background:white'><span
        style='font-size:12.0pt;font-family:"Times New Roman","serif"'>Learning
        about possibility of developing 4 player snake game, since few users
        were interested to play in teams(From our Personas), and also
@@ -824,82 +723,39 @@ ul
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'><b><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>&nbsp;</span></b></p>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><b><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>&nbsp;</span></b></p>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><b><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>&nbsp;</span></b></p>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'><b><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>Yibin</span></b></p>
   </td>
   <td width=1000 valign=top style='width:666.35pt;border-top:none;border-left:
   none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
-  <p style='margin-top:11.25pt;margin-right:0in;margin-bottom:11.25pt;
-  margin-left:17.1pt;line-height:19.15pt;background:white'><b><span
-  style='color:black'>Here's my task list:</span></b></p>
-  <p style='margin-top:11.25pt;margin-right:0in;margin-bottom:11.25pt;
-  margin-left:.5in;text-indent:-.25in;line-height:19.15pt;background:white;
-  box-sizing: border-box;orphans: auto;text-align:start;widows: auto;
-  -webkit-text-stroke-width: 0px;word-spacing:0px'><span style='font-size:10.0pt;
-  font-family:Symbol;color:black'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <ul type=disc>
+   <li align="justify" class=MsoNormal style='color:black;line-height:19.15pt;background:white'><span style='font-size:10.0pt;
+  font-family:Symbol;color:black'><span style='font:7.0pt "Times New Roman"'>
   </span></span><span dir=LTR></span><span style='color:black'>Implement the
-  DIA cycle with design team.</span></p>
-  <p style='margin-top:11.25pt;margin-right:0in;margin-bottom:11.25pt;
-  margin-left:.5in;text-indent:-.25in;line-height:19.15pt;background:white;
-  box-sizing: border-box;orphans: auto;text-align:start;widows: auto;
-  -webkit-text-stroke-width: 0px;word-spacing:0px'><span style='font-size:10.0pt;
-  font-family:Symbol;color:black'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  DIA cycle with design team.</span></li></ul>
+  <ul type=disc>
+   <li align="justify" class=MsoNormal style='color:black;line-height:19.15pt;background:white'><span style='font-size:10.0pt;
+  font-family:Symbol;color:black'><span style='font:7.0pt "Times New Roman"'>
   </span></span><span dir=LTR></span><span style='color:black'>Doing interview
-  and analyze the result.</span></p>
-  <p style='margin-top:11.25pt;margin-right:0in;margin-bottom:11.25pt;
-  margin-left:.5in;text-indent:-.25in;line-height:19.15pt;background:white;
-  box-sizing: border-box;orphans: auto;text-align:start;widows: auto;
-  -webkit-text-stroke-width: 0px;word-spacing:0px'><span style='font-size:10.0pt;
-  font-family:Symbol;color:black'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  and analyze the result.</span></li></ul>
+  <ul type=disc>
+   <li align="justify" class=MsoNormal style='color:black;line-height:19.15pt;background:white'><span style='font-size:10.0pt;
+  font-family:Symbol;color:black'><span style='font:7.0pt "Times New Roman"'>
   </span></span><span dir=LTR></span><span style='color:black'>Create
-  prototypes.</span></p>
-  <p style='margin-top:11.25pt;margin-right:0in;margin-bottom:11.25pt;
-  margin-left:.5in;text-indent:-.25in;line-height:19.15pt;background:white;
-  box-sizing: border-box;orphans: auto;text-align:start;widows: auto;
-  -webkit-text-stroke-width: 0px;word-spacing:0px'><span style='font-size:10.0pt;
-  font-family:Symbol;color:black'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  prototypes.</span></li></ul>
+  <ul type=disc>
+   <li align="justify" class=MsoNormal style='color:black;line-height:19.15pt;background:white'><span style='font-size:10.0pt;
+  font-family:Symbol;color:black'><span style='font:7.0pt "Times New Roman"'>
   </span></span><span dir=LTR></span><span style='color:black'>Blog updating,
-  documentation and preparing presentation with design team.</span></p>
-  <p style='margin-top:11.25pt;margin-right:0in;margin-bottom:5.0pt;margin-left:
-  .5in;text-indent:-.25in;line-height:19.15pt;background:white;box-sizing: border-box;
-  orphans: auto;text-align:start;widows: auto;-webkit-text-stroke-width: 0px;
-  word-spacing:0px'><span style='font-size:10.0pt;font-family:Symbol;
-  color:black'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  </span></span><span dir=LTR></span><span style='color:black'>Learn python.</span></p>
+  documentation and preparing presentation with design team.</span></li></ul>
+  <ul type=disc>
+   <li align="justify" class=MsoNormal style='color:black;line-height:19.15pt;background:white'><span style='font-size:10.0pt;font-family:Symbol;
+  color:black'><span style='font:7.0pt "Times New Roman"'></span></span><span dir=LTR></span><span style='color:black'>Learn python.</span></li></ul>
   <p class=MsoNormal style='margin-left:.5in;line-height:19.15pt;background:
   white'>&nbsp;</p>
   </td>
  </tr>
- <tr>
-  <td width=103 valign=top style='width:77.4pt;border:solid windowtext 1.0pt;
-  border-top:none;padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><b><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>&nbsp;</span></b></p>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><b><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>First
-  Week Presentation</span></b></p>
-  </td>
-  <td width=1000 valign=top style='width:666.35pt;border-top:none;border-left:
-  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  padding:0in 5.4pt 0in 5.4pt'>
-  <p style='margin-bottom:11.25pt;line-height:19.15pt;background:white'><span
-  style='color:#333333'>Please find the slides of the first week report
-  attached under the following link:</span></p>
-  <p style='margin-top:11.25pt;line-height:19.15pt;background:white;box-sizing: border-box;
-  orphans: auto;text-align:start;widows: auto;-webkit-text-stroke-width: 0px;
-  word-spacing:0px'><span style='color:#333333'><a
-  href="https://www.dropbox.com/s/6a5k74w2dk11yfc/Week%201%20Report.odp"
-  style='box-sizing: border-box'><span style='color:#4183C4;text-decoration:
-  none'>https://www.dropbox.com/s/6a5k74w2dk11yfc/Week%201%20Report.odp</span></a></span></p>
-  <p style='margin-top:11.25pt;margin-right:0in;margin-bottom:11.25pt;
-  margin-left:.5in;line-height:19.15pt;background:white'><span
-  style='color:black'>&nbsp;</span></p>
-  </td>
- </tr>
+ 
  <tr>
   <td width=103 valign=top style='width:77.4pt;border:solid windowtext 1.0pt;
   border-top:none;padding:0in 5.4pt 0in 5.4pt'>
@@ -1202,6 +1058,31 @@ ul
   <p style='margin-top:11.25pt;margin-right:0in;margin-bottom:11.25pt;
   margin-left:.5in;line-height:19.15pt;background:white'><span
   style='font-family:"Calibri","sans-serif"'>&nbsp;</span></p>
+  </td>
+ </tr>
+<tr>
+  <td width=103 valign=top style='width:77.4pt;border:solid windowtext 1.0pt;
+  border-top:none;padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'><b><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>&nbsp;</span></b></p>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'><b><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>Presentation</span></b></p>
+  </td>
+  <td width=1000 valign=top style='width:666.35pt;border-top:none;border-left:
+  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  padding:0in 5.4pt 0in 5.4pt'>
+  <p style='margin-bottom:11.25pt;line-height:19.15pt;background:white'><span
+  style='color:#333333'>Please find the slides of the first week report
+  attached under the following link:</span></p>
+  <p style='margin-top:11.25pt;line-height:19.15pt;background:white;box-sizing: border-box;
+  orphans: auto;text-align:start;widows: auto;-webkit-text-stroke-width: 0px;
+  word-spacing:0px'><span style='color:#333333'><a
+  href="https://www.dropbox.com/s/6a5k74w2dk11yfc/Week%201%20Report.odp"
+  style='box-sizing: border-box'><span style='color:#4183C4;text-decoration:
+  none'>https://www.dropbox.com/s/6a5k74w2dk11yfc/Week%201%20Report.odp</span></a></span></p>
+  <p style='margin-top:11.25pt;margin-right:0in;margin-bottom:11.25pt;
+  margin-left:.5in;line-height:19.15pt;background:white'><span
+  style='color:black'>&nbsp;</span></p>
   </td>
  </tr>
 </table>
