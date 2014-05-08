@@ -204,13 +204,20 @@ ul
   color:black'><span style='font:7.0pt "Times New Roman"'>
   </span></span><span dir=LTR></span><span style='font-size:12.0pt;font-family:
   "Times New Roman","serif";color:black;background:white'>Comparing different
-  layouts, their advantages, disadvantages .</span></li>
+  layouts, their advantages, disadvantages, calculating number of Leds and connection points for each layout .</span></li>
   <li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
        white'><span style='font-size:12.0pt;font-family:Symbol;
   color:black'><span style='font:7.0pt "Times New Roman"'>
   </span></span><span dir=LTR></span><span style='font-size:12.0pt;font-family:
   "Times New Roman","serif";color:black;background:white'>Preparing
-  presentation for third week.</span></li></ul>
+  presentation slides for fourth week.</span></li>
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:Symbol;
+  color:black'><span style='font:7.0pt "Times New Roman"'>
+  </span></span><span dir=LTR></span><span style='font-size:12.0pt;font-family:
+  "Times New Roman","serif";color:black;background:white'> Thinking about game features, game mechanics and colors.</span></li>
+
+</ul>
   <p class=MsoNormal style='margin-left:.5in;line-height:19.15pt;background:
   white'>&nbsp;</p>
   </td>
