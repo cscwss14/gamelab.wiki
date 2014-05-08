@@ -194,7 +194,7 @@ ul
   none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
 <a href="http://tinypic.com?ref=34nkwfk" target="_blank"><img src="http://i62.tinypic.com/34nkwfk.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
-  <p class=MsoListParagraph style='line-height:19.15pt;background:white'>&nbsp;</p>
+  <p class=MsoListParagraph style='line-height:19.15pt;background:white'>&nbsp;I am Rajkumar, studying Media Informatics in RWTH Aachen University. I belong to the technical team and my responsibilities are to code the game logic and to make some technical decisions regarding data structures. I am learning to understand Raspberry Pi, code using PyGame, and Adamhaille library for LPD8806.</p>
   </td>
  </tr>
  <tr>
