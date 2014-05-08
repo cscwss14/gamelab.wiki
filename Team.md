@@ -243,8 +243,9 @@ ul
   <td width=906 valign=top style='width:679.85pt;border-top:none;border-left:
   none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal style='margin-top:11.25pt;margin-right:0in;margin-bottom:
-  11.25pt;margin-left:0in;line-height:19.15pt;background:white'>&nbsp;</p>
+<a href="http://tinypic.com?ref=rkbq78" target="_blank"><img src="http://i62.tinypic.com/rkbq78.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
+  <p align="justify" class=MsoNormal style='margin-left:17.1pt;text-align:justify;line-height:
+  19.15pt;background:white'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>I am Selin Sepin and I am studying master of media informatics in the RWTH Aachen University. In this project currently I am in design team but I am also interested in the coding part and I will also be working on that part too.</span></p>
   </td>
  </tr>
  <tr>
