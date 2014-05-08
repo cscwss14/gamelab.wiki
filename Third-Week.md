@@ -146,7 +146,7 @@ ul
   strips. Starts flickering after that.</span></li></ul>
 <ul type=disc>  
 <li class=MsoNormal style='color:#333333;line-height:19.15pt;background:
-       white'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>https://github.com/BillTompkins/pi-spiexpansion/wiki/Python-spidev-setup</span></li></ul>
+       white'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'><a href="https://github.com/BillTompkins/pi-spiexpansion/wiki/Python-spidev-setup" style='box-sizing: border-box'><span style='color:#4183C4;text-decoration:none'>Link1</span></a></span></li></ul>
   <ul type=disc>  
 <li class=MsoNormal style='color:#333333;line-height:19.15pt;background:
        white'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>Brainstormed on deciding the data structure to use.</span></li></ul>
