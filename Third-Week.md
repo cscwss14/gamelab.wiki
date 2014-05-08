@@ -521,12 +521,12 @@ the right button will move the illuminated LED position to right. (</span><a
 <li class=MsoNormal style='color:#333333;line-height:19.15pt;background:
        white'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'><span
   style='font-family:Symbol;color:#333333'><span style='font:7.0pt "Times New Roman"'>
-  </span></span><span dir=LTR></span><span style='color:#333333'>Setup Python spidev.(https://github.com/BillTompkins/pi-spiexpansion/wiki/Python-spidev-setup)</span></li></ul>
+  </span></span><span dir=LTR></span><span style='color:#333333'><a href="https://github.com/BillTompkins/pi-spiexpansion/wiki/Python-spidev-setup" style='box-sizing: border-box'><span style='color:#4183C4;text-decoration:none'>Setup Python spidev.</span></a></span></li></ul>
   <ul type=disc>  
 <li  class=MsoNormal style='color:#333333;line-height:19.15pt;background:
        white'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'><span
   style='font-family:Symbol;color:#333333'><span style='font:7.0pt "Times New Roman"'>
-  </span></span><span dir=LTR></span><span style='color:#333333'>Explored various API's in Adamhaile Library. (https://github.com/adammhaile/RPi-LPD8806.git) </span></a><span
+  </span></span><span dir=LTR></span><span style='color:#333333'><a href="https://github.com/adammhaile/RPi-LPD8806.git" style='box-sizing: border-box'><span style='color:#4183C4;text-decoration:none'>Explored various API's in Adamhaile Library.</span></span></a><span
   style='color:#333333'>)</span></li></ul>
   <ul type=disc>  
 </ul>
