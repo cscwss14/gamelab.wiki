@@ -169,7 +169,7 @@ ul
   padding:0in 5.4pt 0in 5.4pt'>
 <a href="http://tinypic.com?ref=2cqxph0" target="_blank"><img src="http://i58.tinypic.com/2cqxph0.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
   <p align="justify" class=MsoNormal style='margin-left:17.1pt;text-align:justify;line-height:
-  19.15pt;background:white'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>I am Manas Pradhan studying Media Informatics at RWTH Aachen University. I am in the technical team fot the CSCW lab and am responsible for implementing the game logic using Python. It includes designing a data structure which will act as the configuration file and the actual game execution code. Also i am looking into the hardware setup for the game and the game design for the code to be implemented with.</span></p>
+  19.15pt;background:white'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>I am Manas Pradhan studying Media Informatics at RWTH Aachen University. I am in the technical team for the CSCW lab and am responsible for implementing the game logic using Python. It includes designing a data structure which will act as the configuration file and the actual game execution code. Also i am looking into the hardware setup for the game and the game design for the code to be implemented with.</span></p>
   </td>
  </tr>
  <tr>
