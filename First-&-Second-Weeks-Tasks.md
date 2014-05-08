@@ -372,9 +372,8 @@ ul
        white'><span style='font-size:10.0pt;
   font-family:Symbol;color:black'><span style='font:7.0pt "Times New Roman"'>
   </span></span><span dir=LTR></span><span style='color:black'>Understand the
-  working of raspberry Pi, LPD8806 and GPIO.</span></li></ul>
-<ul type=disc>
- <li class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+  working of raspberry Pi, LPD8806 and GPIO.</span></li>
+<li class=MsoNormal style='color:#333333;line-height:19.15pt;background:
        white'><span style='font-size:10.0pt;
   font-family:Symbol;color:black'><span style='font:7.0pt "Times New Roman"'>
   </span></span><span dir=LTR></span><span style='color:black'>Advantages of Joysticks as an input device:</span></li></ul>
@@ -731,23 +730,19 @@ ul
    <li align="justify" class=MsoNormal style='color:black;line-height:19.15pt;background:white'><span style='font-size:10.0pt;
   font-family:Symbol;color:black'><span style='font:7.0pt "Times New Roman"'>
   </span></span><span dir=LTR></span><span style='color:black'>Implement the
-  DIA cycle with design team.</span></li></ul>
-  <ul type=disc>
-   <li align="justify" class=MsoNormal style='color:black;line-height:19.15pt;background:white'><span style='font-size:10.0pt;
+  DIA cycle with design team.</span></li>
+  <li align="justify" class=MsoNormal style='color:black;line-height:19.15pt;background:white'><span style='font-size:10.0pt;
   font-family:Symbol;color:black'><span style='font:7.0pt "Times New Roman"'>
   </span></span><span dir=LTR></span><span style='color:black'>Doing interview
-  and analyze the result.</span></li></ul>
-  <ul type=disc>
-   <li align="justify" class=MsoNormal style='color:black;line-height:19.15pt;background:white'><span style='font-size:10.0pt;
+  and analyze the result.</span></li>
+  <li align="justify" class=MsoNormal style='color:black;line-height:19.15pt;background:white'><span style='font-size:10.0pt;
   font-family:Symbol;color:black'><span style='font:7.0pt "Times New Roman"'>
   </span></span><span dir=LTR></span><span style='color:black'>Create
-  prototypes.</span></li></ul>
-  <ul type=disc>
-   <li align="justify" class=MsoNormal style='color:black;line-height:19.15pt;background:white'><span style='font-size:10.0pt;
+  prototypes.</span></li>
+  <li align="justify" class=MsoNormal style='color:black;line-height:19.15pt;background:white'><span style='font-size:10.0pt;
   font-family:Symbol;color:black'><span style='font:7.0pt "Times New Roman"'>
   </span></span><span dir=LTR></span><span style='color:black'>Blog updating,
-  documentation and preparing presentation with design team.</span></li></ul>
-  <ul type=disc>
+  documentation and preparing presentation with design team.</span></li>
    <li align="justify" class=MsoNormal style='color:black;line-height:19.15pt;background:white'><span style='font-size:10.0pt;font-family:Symbol;
   color:black'><span style='font:7.0pt "Times New Roman"'></span></span><span dir=LTR></span><span style='color:black'>Learn python.</span></li></ul>
   <p class=MsoNormal style='margin-left:.5in;line-height:19.15pt;background:
@@ -846,34 +841,27 @@ ul
        12.0pt;font-family:"Times New Roman","serif"'>Coming with a design idea
        of connecting and positioning the LED lights for the game.</span></li>
   </ul>
-  <div style='border:none;border-bottom:solid #EEEEEE 1.0pt;padding:0in 0in 0in 0in;
-  background:white'>
-  <h2 style='margin-top:12.0pt;margin-right:0in;margin-bottom:11.25pt;
-  margin-left:0in;background:white;border:none;padding:0in;box-sizing: border-box;
-  orphans: auto;text-align:start;widows: auto;-webkit-text-stroke-width: 0px;
-  cursor:text;word-spacing:0px'><a name=user-content-my-views-and-findings
-  style='box-sizing: border-box;cursor:pointer;bottom: 0px'></a><span
-  style='font-size:12.0pt;color:#333333'>My views and findings:</span></h2>
-  </div>
-  <p style='margin-top:11.25pt;margin-right:0in;margin-bottom:11.25pt;
-  margin-left:.5in;text-indent:-.25in;line-height:19.15pt;background:white;
-  box-sizing: border-box'><span style='font-family:Symbol;color:#333333'>·<span
-  style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <p class=MsoNormal style='margin-top:11.25pt;margin-right:0in;margin-bottom:
+  11.25pt;margin-left:0in;line-height:19.15pt;background:white'><b><span
+  style='font-size:12.0pt;font-family:"Times New Roman","serif";color:black'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;My views and findings:</span></b></p></span></p>
+  <ul type=disc>
+   <li class=MsoNormal style='color:#333333;text-align:justify;line-height:
+       19.15pt;background:white'><span style='font-family:Symbol;color:#333333'><span
+  style='font:7.0pt "Times New Roman"'>
   </span></span><span dir=LTR></span><span style='color:#333333'>A sample demo
   explaining how LED lights can be controlled over the WiFi network using the
   Smartphone<span class=apple-converted-space>&nbsp;</span><a
   href="https://www.youtube.com/watch?v=n6u-H1sza-w" style='box-sizing: border-box'><span
-  style='color:#4183C4;text-decoration:none'>https://www.youtube.com/watch?v=n6u-H1sza-w</span></a></span></p>
-  <p style='margin-top:11.25pt;margin-right:0in;margin-bottom:11.25pt;
-  margin-left:.5in;text-indent:-.25in;line-height:19.15pt;background:white;
-  box-sizing: border-box'><span style='font-family:Symbol;color:#333333'>·<span
-  style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  style='color:#4183C4;text-decoration:none'>https://www.youtube.com/watch?v=n6u-H1sza-w</span></a></span></li>
+ <li class=MsoNormal style='color:#333333;text-align:justify;line-height:
+       19.15pt;background:white'><span style='font-family:Symbol;color:#333333'><span
+  style='font:7.0pt "Times New Roman"'>
   </span></span><span dir=LTR></span><span style='color:#333333'>Enabling and
   reading values from a gyroscope and an accelerometer<a
   href="http://ozzmaker.com/2013/04/29/guide-to-interfacing-a-gyro-and-accelerometer-with-a-raspberry-pi/"
   style='box-sizing: border-box'><span style='color:#4183C4;text-decoration:
-  none'>http://ozzmaker.com/2013/04/29/guide-to-interfacing-a-gyro-and-accelerometer-with-a-raspberry-pi/</span></a></span></p>
-  <p style='margin-top:11.25pt;margin-right:0in;margin-bottom:11.25pt;
+  none'>http://ozzmaker.com/2013/04/29/guide-to-interfacing-a-gyro-and-accelerometer-with-a-raspberry-pi/</span></a></span></li></ul>
+  <p align="justify" style='margin-top:11.25pt;margin-right:0in;margin-bottom:11.25pt;
   margin-left:0in;text-align:justify;line-height:19.15pt;background:white;
   box-sizing: border-box;orphans: auto;text-align:start;widows: auto;
   -webkit-text-stroke-width: 0px;word-spacing:0px'><span style='color:#333333'>The
@@ -889,17 +877,9 @@ ul
        19.15pt;background:white;box-sizing: border-box'><span style='font-size:
        12.0pt;font-family:"Times New Roman","serif"'>Another example of using a
        gyroscope and accelerometer but with specialized sensors. (MinIMU-9 v2
-       Gyro, Accelerometer, and Compass (L3GD20 and LSM303DLHC)).</span></li>
-  </ul>
-  <p style='margin-top:11.25pt;margin-right:0in;margin-bottom:11.25pt;
-  margin-left:0in;line-height:19.15pt;background:white;box-sizing: border-box;
-  orphans: auto;text-align:start;widows: auto;-webkit-text-stroke-width: 0px;
-  word-spacing:0px'><span style='color:#333333'>            <a
-  href="http://ozzmaker.com/2013/04/18/success-with-a-balancing-robot-using-a-raspberry-pi/"><span
-  style='color:#4183C4;text-decoration:none'>http://ozzmaker.com/2013/04/18/success-with-a-balancing-robot-using-a-raspberry-pi/</span></a></span></p>
-  <ul type=disc style='box-sizing: border-box;orphans: auto;text-align:start;
-   widows: auto;-webkit-text-stroke-width: 0px;word-spacing:0px'>
-   <li class=MsoNormal style='color:#333333;text-align:justify;line-height:
+       Gyro, Accelerometer, and Compass (L3GD20 and LSM303DLHC)).</span><a
+  href="http://ozzmaker.com/2013/04/18/success-with-a-balancing-robot-using-a-raspberry-pi/" style='box-sizing: border-box'><span style='color:#4183C4;text-decoration:none'>http://ozzmaker.com/2013/04/18/success-with-a-balancing-robot-using-a-raspberry-pi/</span></a></span></li>
+    <li align="justify" class=MsoNormal style='color:#333333;text-align:justify;line-height:
        19.15pt;background:white;box-sizing: border-box'><span style='font-size:
        12.0pt;font-family:"Times New Roman","serif"'>The below video shows a
        robot car that can be controlled by the gyroscope and the accelerometer
@@ -911,24 +891,25 @@ ul
        href="https://www.youtube.com/watch?v=a6_O2T5SPBQ" style='box-sizing: border-box'><span
        style='color:#4183C4;text-decoration:none'>https://www.youtube.com/watch?v=a6_O2T5SPBQ</span></a></span></li>
   </ul>
-  <p style='margin-top:11.25pt;margin-right:0in;margin-bottom:11.25pt;
+  <p align="justify" style='margin-top:11.25pt;margin-right:0in;margin-bottom:11.25pt;
   margin-left:0in;line-height:19.15pt;background:white;box-sizing: border-box;
   orphans: auto;text-align:start;widows: auto;-webkit-text-stroke-width: 0px;
-  word-spacing:0px'><span style='color:#333333'>But it requires a servo
-  controller board which is a specialized device.<a
+  word-spacing:0px'><span style='color:#333333'>&nbsp;&nbsp;&nbsp;&nbsp;But it requires a servo
+  controller board which is a specialized<br>&nbsp;&nbsp;&nbsp;&nbsp;device.<a
   href="http://electronics.chroma.se/rpisb.php" style='box-sizing: border-box'><span
-  style='color:#4183C4;text-decoration:none'>http://electronics.chroma.se/rpisb.php</span></a></span></p>
-  <p style='margin-top:11.25pt;margin-right:0in;margin-bottom:11.25pt;
-  margin-left:.5in;text-align:justify;text-indent:-.25in;line-height:19.15pt;
-  background:white;box-sizing: border-box'><span style='font-size:10.0pt;
-  font-family:Symbol;color:#333333'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  style='color:#4183C4;text-decoration:none'>&nbsp;http://electronics.chroma.se/rpisb.php</span></a></span></p>
+   <ul type=disc style='box-sizing: border-box;orphans: auto;text-align:start;
+   widows: auto;-webkit-text-stroke-width: 0px;word-spacing:0px'>
+   <li align="justify" class=MsoNormal style='color:#333333;text-align:justify;line-height:
+       19.15pt;background:white;box-sizing: border-box'><span style='font-size:10.0pt;
+  font-family:Symbol;color:#333333'><span style='font:7.0pt "Times New Roman"'>
   </span></span><span dir=LTR></span><span style='color:#333333'>There is an android
   app called PhoneGap which sends gyroscope data to Raspberry Pi through
-  websocket. Node.js with socket.io module.</span></p>
-  <p style='margin-top:11.25pt;margin-right:0in;margin-bottom:11.25pt;
-  margin-left:.5in;text-align:justify;text-indent:-.25in;line-height:19.15pt;
-  background:white;box-sizing: border-box'><span style='font-size:10.0pt;
-  font-family:Symbol;color:#333333'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  websocket. Node.js with socket.io module.</span></li>
+  <li align="justify" class=MsoNormal style='color:#333333;text-align:justify;line-height:
+       19.15pt;background:white;box-sizing: border-box'><span style='font-size:10.0pt;
+  font-family:Symbol;color:#333333'><span style='font-size:10.0pt;
+  font-family:Symbol;color:#333333'><span style='font:7.0pt "Times New Roman"'>
   </span></span><span dir=LTR></span><span style='color:#333333'>For the
   prebuilt modules of raspberry_pi, XBMC supports a remote control feature that
   can be controlled using an android phone. The XBMC module needs to be
@@ -938,23 +919,16 @@ ul
   class=apple-converted-space>&nbsp;</span><a
   href="https://www.youtube.com/watch?v=WrACZN6qoDw" style='box-sizing: border-box'><span
   style='color:#4183C4;text-decoration:none'>https://www.youtube.com/watch?v=WrACZN6qoDw</span></a>
-  </span></p>
-  <p style='margin-top:11.25pt;margin-right:0in;margin-bottom:11.25pt;
-  margin-left:.5in;text-indent:-.25in;line-height:19.15pt;background:white;
-  box-sizing: border-box'><span style='font-size:10.0pt;font-family:Symbol;
-  color:#333333'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  </span></li>
+  <li align="justify" class=MsoNormal style='color:#333333;text-align:justify;line-height:
+       19.15pt;background:white;box-sizing: border-box'><span style='font-size:10.0pt;
+  font-family:Symbol;color:#333333'><span style='font-size:10.0pt;font-family:Symbol;
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>
   </span></span><span dir=LTR></span><span style='color:#333333'>There are
   other options available where Python and an application needs to be installed
   on the phone to use the data from the gyroscope and accelerometer sensors of
-  the Android phone. </span></p>
-  <p style='margin-top:11.25pt;margin-right:0in;margin-bottom:11.25pt;
-  margin-left:0in;line-height:19.15pt;background:white;box-sizing: border-box;
-  orphans: auto;text-align:start;widows: auto;-webkit-text-stroke-width: 0px;
-  word-spacing:0px'><span style='color:#333333'>            <a
-  href="http://raspberrypi.stackexchange.com/questions/7838/using-android-phones-sensors-on-raspberry-pi"><span
-  style='color:#4183C4;text-decoration:none'>http://raspberrypi.stackexchange.com/questions/7838/using-android-phones-sensors-on-raspberry-pi</span></a></span></p>
-  <ul type=disc style='box-sizing: border-box;orphans: auto;text-align:start;
-   widows: auto;-webkit-text-stroke-width: 0px;word-spacing:0px'>
+  the Android phone. </span></li><a
+  href="http://raspberrypi.stackexchange.com/questions/7838/using-android-phones-sensors-on-raspberry-pi"><span  style='color:#4183C4;text-decoration:none'>http://raspberrypi.stackexchange.com/questions/7838/using-android-phones-sensors-on-raspberry-pi</span></a></span></li>
    <li class=MsoNormal style='color:#333333;line-height:19.15pt;background:
        white;box-sizing: border-box'><span style='font-size:12.0pt;font-family:
        "Times New Roman","serif"'>Another option is to use NetIo which lets
@@ -982,20 +956,12 @@ ul
        raspberry_pi interface via the web browser on the phone and connecting
        to a website.</span></li>
   </ul>
-  <div style='border:none;border-bottom:solid #EEEEEE 1.0pt;padding:0in 0in 0in 0in;
-  background:white'>
-  <h2 style='margin-top:12.0pt;margin-right:0in;margin-bottom:11.25pt;
-  margin-left:0in;background:white;border:none;padding:0in;box-sizing: border-box;
-  orphans: auto;text-align:start;widows: auto;-webkit-text-stroke-width: 0px;
-  cursor:text;word-spacing:0px'><a name=user-content-conclusion
-  style='box-sizing: border-box;cursor:pointer;bottom: 0px'></a><span
-  style='font-size:12.0pt;color:#333333'>Conclusion:</span></h2>
-  </div>
-  <h3 style='margin-top:12.0pt;margin-right:0in;margin-bottom:11.25pt;
-  margin-left:0in;background:white;box-sizing: border-box;orphans: auto;
-  text-align:start;widows: auto;-webkit-text-stroke-width: 0px;cursor:text;
-  word-spacing:0px'><a name=user-content-advantages style='box-sizing: border-box;
-  cursor:pointer;bottom: 0px'></a><span style='font-size:12.0pt;color:#333333'>Advantages:</span></h3>
+  <p class=MsoNormal style='margin-top:11.25pt;margin-right:0in;margin-bottom:
+  11.25pt;margin-left:0in;line-height:19.15pt;background:white'><b><span
+  style='font-size:12.0pt;font-family:"Times New Roman","serif";color:black'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Conclusion:</span></p>
+  <p class=MsoNormal style='margin-top:11.25pt;margin-right:0in;margin-bottom:
+  11.25pt;margin-left:0in;line-height:19.15pt;background:white'><b><span
+  style='font-size:12.0pt;font-family:"Times New Roman","serif";color:black'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Advantages:</span></p>
   <ul type=disc>
    <li class=MsoNormal style='color:#333333;line-height:19.15pt;background:
        white;box-sizing: border-box'><span style='font-size:12.0pt;font-family:
@@ -1008,11 +974,9 @@ ul
        easily used and adds to the fun factor while playing multiplayer snake
        games.</span></li>
   </ul>
-  <h3 style='margin-top:12.0pt;margin-right:0in;margin-bottom:11.25pt;
-  margin-left:0in;background:white;box-sizing: border-box;orphans: auto;
-  text-align:start;widows: auto;-webkit-text-stroke-width: 0px;cursor:text;
-  word-spacing:0px'><a name=user-content-disadvantages style='box-sizing: border-box;
-  cursor:pointer;bottom: 0px'></a><span style='font-size:12.0pt;color:#333333'>Disadvantages:</span></h3>
+  <p class=MsoNormal style='margin-top:11.25pt;margin-right:0in;margin-bottom:
+  11.25pt;margin-left:0in;line-height:19.15pt;background:white'><b><span
+  style='font-size:12.0pt;font-family:"Times New Roman","serif";color:black'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Disadvantages:</span></p>
   <ul type=disc>
    <li class=MsoNormal style='color:#333333;text-align:justify;line-height:
        19.15pt;background:white;box-sizing: border-box'><span style='font-size:
@@ -1053,10 +1017,48 @@ ul
   text-align:start;widows: auto;-webkit-text-stroke-width: 0px;word-spacing:
   0px'><span style='color:#333333'><a
   href="https://www.dropbox.com/s/8fufk1yo54jspot/pygame.zip" style='box-sizing: border-box'><span
-  style='color:#4183C4;text-decoration:none'>https://www.dropbox.com/s/8fufk1yo54jspot/pygame.zip</span></a></span></p>
+  style='color:#4183C4;text-decoration:none'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;https://www.dropbox.com/s/8fufk1yo54jspot/pygame.zip</span></a></span></p>
   <p style='margin-top:11.25pt;margin-right:0in;margin-bottom:11.25pt;
   margin-left:.5in;line-height:19.15pt;background:white'><span
   style='font-family:"Calibri","sans-serif"'>&nbsp;</span></p>
+  </td>
+ </tr>
+<tr>
+  <td width=103 valign=top style='width:77.4pt;border:solid windowtext 1.0pt;
+  border-top:none;padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'><b><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>&nbsp;</span></b></p>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'><b><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>&nbsp;</span></b></p>
+ <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'><b><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>Hasan</span></b></p>
+  </td>
+  <td width=1000 valign=top style='width:666.35pt;border-top:none;border-left:
+  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  padding:0in 5.4pt 0in 5.4pt'>
+  <ul type=disc>
+   <li class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>Learned about the capabilities of Raspberry Pi and LPD8806 LED Strips.</span></li>
+   <li class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>Explore the fundamentals of Raspberry Pi.<a href="http://www.raspberrypi.org"
+       style='box-sizing: border-box'><span style='color:#4183C4;text-decoration:
+       none'>(http://www.raspberrypi.org)</a></span></li>
+   <li class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>Getting Familiar with the DigitalLEDStrip.<a href="http://www.ladyada.net/wiki/tutorials/products/digitalrgbledstrip/index.html"
+       style='box-sizing: border-box'><span style='color:#4183C4;text-decoration:
+       none'>(http://www.ladyada.net/wiki/tutorials)</a></span></li>
+   <li class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>Learn about the capabilities of BeagleBoard.<a
+       href="http://beagleboard.org/Products/BeagleBone+Black"
+       style='box-sizing: border-box'><span style='color:#4183C4;text-decoration:
+       none'>(http://beagleboard.org/Products/BeagleBone+Black)</a></span></li>
+<li class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>Learning Python using Pygame.<a href="http://www.pygame.org/tags/pygame"
+       style='box-sizing: border-box'><span style='color:#4183C4;text-decoration:
+       none'>(http://www.pygame.org/tags/pygame)</a></span></li>
+  </ul>
+  <p class=MsoNormal style='margin-left:.5in;line-height:19.15pt;background:
+  white'>&nbsp;</p>
   </td>
  </tr>
 <tr>
