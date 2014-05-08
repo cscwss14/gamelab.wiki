@@ -518,8 +518,7 @@ ul
        make a connection between a Windows machine and RaspberryPi/BeagleBoard;
        we can simply use Kinect Windows libraries to track skeleton and send
        the directions that user choose to our RaspberryPi/BeagleBoard. This can
-       be done by XML-RPC.</span></li>
-  </ul>
+       be done by XML-RPC.</span></li></ul>
   <p align="justify" style='margin-top:11.25pt;margin-right:0in;margin-bottom:11.25pt;
   margin-left:0in;line-height:19.15pt;background:white'><span style='color:
   black'>I googled about the first option and found some websites that gives
