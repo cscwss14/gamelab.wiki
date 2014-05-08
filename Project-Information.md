@@ -7,3 +7,4 @@
 * [Project goal](https://github.com/cscwss14/gamelab/wiki/Project-goals)
 * [Game layout design](https://github.com/cscwss14/gamelab/wiki/Designing-game-layout)  
 * [Game Mechanics](https://github.com/cscwss14/gamelab/wiki/Game-mechanics)
+* [Data Structure Decision](https://github.com/cscwss14/gamelab/wiki/Data-Structure-Decision)
