@@ -143,8 +143,8 @@ ul
   none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
 <a href="http://tinypic.com?ref=25ow8xg" target="_blank"><img src="http://i58.tinypic.com/25ow8xg.png" border="0" alt="Image and video hosting by TinyPic"></a>
-  <p class=MsoNormal style='margin-left:.5in;line-height:19.15pt;background:
-  white'>&nbsp;</p>
+  <p align="justify" class=MsoNormal style='margin-left:17.1pt;text-align:justify;line-height:
+  19.15pt;background:white'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>My name is Eliza. I am doing Master's degree at RWTH Aachen University in the program Media Informatics. In CSCW Lab I am working in a design group and will take such responsibilities like doing iteration through DIA cycle(design, implementation, analysis), documentation, presentations... Since I have taken the CSCW course previous semester I have a good understanding about collaboration and coordination which I would like to put into practice during this lab. I am also very good in mathematics and can help the team when it comes to logical or algorithmic part of the game.</span></p>
   </td>
  </tr>
  <tr>
