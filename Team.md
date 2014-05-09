@@ -303,7 +303,7 @@ ul
   none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
 <a href="http://tinypic.com?ref=2cftpc0" target="_blank"><img src="http://i61.tinypic.com/2cftpc0.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
-  <p style='margin-top:11.25pt;margin-right:0in;margin-bottom:5.0pt;margin-left:
+  <p align="justify" style='margin-top:11.25pt;margin-right:0in;margin-bottom:5.0pt;margin-left:
   .3in;text-align:justify;line-height:19.15pt;background:white'>&nbsp;I am Vignesh Rao doing my Masters in Media Informatics at RWTH Aachen University.I am Part of the Technical team for this CSCW Lab where I work on Game Logic, Data Structure and Implementation of the Pacman Game using Python. Interested in Working on Electrical part including Soldering and Powering. I am also Interested in Working for the Design Team when needed.</p>
   </td>
  </tr>
