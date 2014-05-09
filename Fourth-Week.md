@@ -139,8 +139,7 @@ ul
 <li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
        white'><span style='font-size:12.0pt;font-family:Symbol;
   color:#333333'><span style='font:7.0pt "Times New Roman"'>
-  </span></span><span dir=LTR></span><span style='font-size:12.0pt;font-family:
-  "Times New Roman","serif";color:#333333'>Implemented the data-structure for
+  </span></span><span dir=LTR></span>Implemented the data-structure for
   accessing the LEDs: Json format
  {&quot;1&quot;:{&quot;up&quot;:&quot;-1&quot;,&quot;down&quot;:&quot;-1&quot;,&quot;left&quot;:&quot;-1&quot;,&quot;right&quot;:&quot;2&quot;}
   } So, if the LED is at index &quot;1&quot; and at that point if the player
