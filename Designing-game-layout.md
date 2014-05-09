@@ -109,7 +109,7 @@ ul
   background:gray;padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal align=center style='text-align:center'><b><span
   style='font-size:12.0pt;line-height:115%;font-family:"Times New Roman","serif"'>We
-  have designed several game layouts&amp; after consulting with our technical
+  have designed several game layouts &amp; after consulting with our technical
   team<br> we will decide which one to use.</span></b></p>
   </td>
  </tr>
