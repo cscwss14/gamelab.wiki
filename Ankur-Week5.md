@@ -25,8 +25,12 @@ To test if the spidev is working properly we can run a loop-back test
 For /dev/spidev1.0 : Short the pins p.18 and p.21 on P9 and you will see the results as expected in the above link.
 
 PORT	CS0	DO	DI	SCLK
+
 SPI0	P9_17	P9_21	P9_18	P9_22
+
 SPI1	P9_28	P9_29	P9_30	P9_31
+
+And this is where everything stopped working !! Need to test with the other BeagleBone Board
 
 
 
