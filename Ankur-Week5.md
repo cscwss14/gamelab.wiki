@@ -10,7 +10,9 @@ Steps to boot from micro-SD.
 
 4. To work with SPI-inputs, we need to enable one of the two SPI-buses in BeagleBone black.
 5. Each bus has two ports, so total number of devices which can be used are as follows:
-   SPI0 : /dev/spidev1.0 , /dev/spidev1.1  
+
+   SPI0 : /dev/spidev1.0 , /dev/spidev1.1
+  
    SPI1 : /dev/spidev2.0 , /dev/spidev2.1
 
 NOTE: **SPI1 uses one of the pins for HDMI so it has a different process**
