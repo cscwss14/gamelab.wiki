@@ -1,7 +1,9 @@
 Research on Beaglebone black
 
 Currently using ubuntu 12.04 LTS and booting from the micro-SD card.
+
 Steps to boot from micro-SD.
+
 1. press the small black push-button just next to usb-port and connect the power source. 
 2. keep it pressed until you see the few LEDs blinking and the release.
 3. The username and password for ubuntu 12.04- "ubuntu":"ubuntu"
