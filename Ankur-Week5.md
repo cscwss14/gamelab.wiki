@@ -14,7 +14,9 @@ Steps to boot from micro-SD.
    SPI1 : /dev/spidev2.0 , /dev/spidev2.1
 
 NOTE: **SPI1 uses one of the pins for HDMI so it has a different process**
+
 Now beaglebone black uses the concept of "overlay trees" which means you can define the pins you plan to use according to your requirements.  For detailed steps see here : [Enable  SPI0 and SPI1](http://elinux.org/BeagleBone_Black_Enable_SPIDEV)
+
 To test if the spidev is working properly we can run a loop-back test
 For /dev/spidev1.0 : Short the pins p.18 and p.21 on P9 and you will see the results as expected in the above link.
 
