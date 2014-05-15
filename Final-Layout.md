@@ -16,6 +16,6 @@ We have decided about the layout details :
 * Number of required pins:
 * Number of required wire: 5.6 meters
 
-The area of this layout is 26led * 28led, 0.8125m * 0.875m
+The area of this layout is 26led * 28led, 0.8125m * 0.875m .
 
-We have decided to use the original Pacman sound effects for starting the game , winning , game over , resetting the game and all other features. 
+We have decided to use the original Pacman sound effects for starting the game , winning , game over , resetting the game and all other features . 
