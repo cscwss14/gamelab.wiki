@@ -1,0 +1,17 @@
+We have decided to use the following layout as the final layout for the following reasons.
+![Final Layout](http://i60.tinypic.com/nxnqkw.jpg)
+It is close to original Pac-man layout.
+It is symmetric.
+It is not very hard to implement with connection points since it is neat. This means that we don’t have to cut many small pieces of strips and we can construct it with long strips.
+It looks nice.
+It is challenging for player.
+It is fair for both players and doesn’t have dead ends for Pac-Man.
+It has 64 connection points and it is not an overhead for its logical representation in data structure.
+312 leds are used. Because of these reasons we decided this one to be our final layout.
+We have decided about the physical and logical connections of leds and leds indexes.
+![Physical connection of leds](http://i60.tinypic.com/fax444.jpg)
+We have decided about the layout details : 
+* Number of required leds:
+* Number of required pins:
+* Number of required wire:
+We have decided to use the original Pacman sound effects for starting the game , winning , game over , resetting the game and all other features. 
