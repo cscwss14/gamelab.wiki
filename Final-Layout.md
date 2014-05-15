@@ -13,7 +13,7 @@ We have decided about the physical and logical connections of leds and leds inde
 ![Physical connections of layout](http://i58.tinypic.com/atww76.jpg)
 We have decided about the layout details : 
 * Number of required leds: 312
-* Number of required pins:
+* Number of required pins: 208
 * Number of required wire: 5.6 meters
 
 The area of this layout is 26led * 28led, 0.8125m * 0.875m .
