@@ -15,4 +15,5 @@ We have decided about the layout details :
 * Number of required leds:
 * Number of required pins:
 * Number of required wire:
+
 We have decided to use the original Pacman sound effects for starting the game , winning , game over , resetting the game and all other features. 
