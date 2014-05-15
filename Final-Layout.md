@@ -19,3 +19,8 @@ We have decided about the layout details :
 The area of this layout is 26led * 28led, 0.8125m * 0.875m .
 
 We have decided to use the original Pacman sound effects for starting the game , winning , game over , resetting the game and all other features . 
+We have decided about the feedbacks in terms of leds and buttons as following:
+For starting: pressing start button(natural mapping).
+For restarting: press start button again.
+For terminating and setting device idle: pressing termination button next to start button.
+winner feedback: all leds become into winner's color.
