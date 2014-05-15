@@ -48,3 +48,7 @@
                  http://elinux.org/images/f/f9/Trinity_RPi_Specification.pdf 
 
          -Once we are done with the above setup, we run the python program at https://github.com/cscwss14/gamelab/blob/master/Joystick.py and see if the joystick events are captured.
+
+
+
+https://github.com/BillTompkins/pi-spiexpansion/wiki/Python-spidev-setup
