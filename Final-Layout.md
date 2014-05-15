@@ -10,10 +10,12 @@ We have decided to use the following layout as the final layout for the followin
 * 312 leds are used. 
 
 We have decided about the physical and logical connections of leds and leds indexes which is the following image.
-![Physical connection of leds](http://i60.tinypic.com/fax444.jpg)
+![Physical connections of layout](http://i58.tinypic.com/atww76.jpg)
 We have decided about the layout details : 
 * Number of required leds: 312
 * Number of required pins:
 * Number of required wire: 5.6 meters
+
+The area of this layout is 26led * 28led, 0.8125m * 0.875m
 
 We have decided to use the original Pacman sound effects for starting the game , winning , game over , resetting the game and all other features. 
