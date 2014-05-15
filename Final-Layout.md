@@ -24,4 +24,4 @@ We have decided about the feedbacks in terms of leds and buttons as following:
 * For starting: pressing start button(natural mapping).
 * For restarting: press start button again.
 * For terminating and setting device idle: pressing termination button next to start button.
-* winner feedback: all leds become into winner's color.
+* Winner feedback: all leds become into winner's color.
