@@ -8,7 +8,8 @@ We have decided to use the following layout as the final layout for the followin
 * It is fair for both players and doesn’t have dead ends for Pac-Man.
 * It has 64 connection points and it is not an overhead for its logical representation in data structure.
 * 312 leds are used. Because of these reasons we decided this one to be our final layout.
-We have decided about the physical and logical connections of leds and leds indexes.
+
+We have decided about the physical and logical connections of leds and leds indexes which is the following image.
 ![Physical connection of leds](http://i60.tinypic.com/fax444.jpg)
 We have decided about the layout details : 
 * Number of required leds:
