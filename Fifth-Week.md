@@ -245,6 +245,23 @@ ul
   <td width=888 valign=top style='width:666.35pt;border-top:none;border-left:
   none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
+<ul type=disc>  
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:Symbol;
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>
+  </span></span><span dir=LTR></span>Preparing presentation.</span></li>
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:Symbol;
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>
+  </span></span><span dir=LTR></span>Comparing our final layout to the original pacman layout</span></li>
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:Symbol;
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>
+  </span></span><span dir=LTR></span>Discussing with design team about which layout to choose as the final layout .</span></li>
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:Symbol;
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>
+  </span></span><span dir=LTR></span>Discussing with design team about the game sound and feedbacks.</span></li></ul>
   <p class=MsoNormal style='margin-left:17.1pt;line-height:19.15pt;background:
   white'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>&nbsp;</span></p>
   </td>
@@ -287,6 +304,19 @@ ul
   <td width=888 valign=top style='width:666.35pt;border-top:none;border-left:
   none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
+<ul type=disc>  
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:Symbol;
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>
+  </span></span><span dir=LTR></span>Updating wiki.</span></li>
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:Symbol;
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>
+  </span></span><span dir=LTR></span>Discussing with design team about which layout to choose as the final layout .</span></li>
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:Symbol;
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>
+  </span></span><span dir=LTR></span>Discussing with design team about the game sound and feedbacks.</span></li></ul>
   <p class=MsoListParagraphCxSpLast style='margin-left:17.1pt;text-align:justify;
   line-height:19.15pt;background:white'><b><span style='font-size:12.0pt;
   font-family:"Times New Roman","serif";color:black'>&nbsp;</span></b></p>
@@ -303,6 +333,20 @@ ul
   <td width=888 valign=top style='width:666.35pt;border-top:none;border-left:
   none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
+<ul type=disc>  
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:Symbol;
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>
+  </span></span><span dir=LTR></span>Discussing with design team about which layout to choose as the final layout.</span></li>
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:Symbol;
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>
+  </span></span><span dir=LTR></span>Discussing with design team about the game sound and feedbacks.</span></li>
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:Symbol;
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>
+  </span></span><span dir=LTR></span>
+Working on prototype, try to prepare a working prototype to test with users.</span></li></ul>
   <p class=MsoNormal style='margin-top:11.25pt;margin-right:0in;margin-bottom:
   11.25pt;margin-left:0in;line-height:19.15pt;background:white'>&nbsp;</p>
   </td>
@@ -318,6 +362,19 @@ ul
   <td width=888 valign=top style='width:666.35pt;border-top:none;border-left:
   none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
+<ul type=disc>  
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:Symbol;
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>
+  </span></span><span dir=LTR></span>Discussing and checking all the layouts to pick a final one.</span></li>
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:Symbol;
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>
+  </span></span><span dir=LTR></span>Estimating and measuring detailed information of this final layout.</span></li>
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:Symbol;
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>
+  </span></span><span dir=LTR></span>Designing physical layout's connection.</span></li></ul>
   <p class=MsoNormal style='margin-left:17.1pt;line-height:19.15pt;background:
   white'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>&nbsp;</span></p>
   </td>
@@ -361,9 +418,53 @@ ul
   <td width=888 valign=top style='width:666.35pt;border-top:none;border-left:
   none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
+<ul type=disc>  
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:Symbol;
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>
+  </span></span><span dir=LTR></span>Discussing and comparing different layouts and pick up the final layout.</span></li>
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:Symbol;
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>
+  </span></span><span dir=LTR></span>Estimating the number of pins should be used in the layout.</span></li>
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:Symbol;
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>
+  </span></span><span dir=LTR></span>Designing the indexing number of the final layout.</span></li>
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:Symbol;
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>
+  </span></span><span dir=LTR></span>Analyzing this final layout.</span></li></ul>
    <p class=MsoNormal style='margin-top:0in;margin-right:0in;margin-bottom:0in;
   margin-left:17.1pt;margin-bottom:.0001pt;line-height:12.0pt;background:white'><span
   style='color:black'>&nbsp;</span></p>
+  </td>
+ </tr>
+<tr style='height:18.6pt'>
+  <td width=103 valign=top style='width:77.4pt;border:solid windowtext 1.0pt;
+  border-top:none;padding:0in 5.4pt 0in 5.4pt;height:18.6pt'>
+<p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'><b><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>&nbsp;</span></b></p>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'><b><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>Presentation</span></b></p>
+  </td>
+  <td width=888 valign=top style='width:666.35pt;border-top:none;border-left:
+  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  padding:0in 5.4pt 0in 5.4pt;height:18.6pt'>
+  <p class=MsoNormal style='margin-top:0in;margin-right:0in;margin-bottom:0in;
+  margin-left:17.1pt;margin-bottom:.0001pt;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Times New Roman","serif";color:black;
+  background:white'>Please find the slides of the fifth week report attached
+  under the following link: </span></p>
+<p style='margin-top:11.25pt;line-height:19.15pt;background:white;box-sizing: border-box;
+  orphans: auto;text-align:start;widows: auto;-webkit-text-stroke-width: 0px;
+  word-spacing:0px'><span style='font:7.0pt "Times New Roman"'>
+  </span></span><span dir=LTR></span><span style='color:#333333'><a href="    " style='box-sizing: border-box'><span style='color:#4183C4;text-decoration:none'>Fifth Week presentation </span></a></p>
+  <p style='margin-top:11.25pt;margin-right:0in;margin-bottom:11.25pt;
+  margin-left:.5in;line-height:19.15pt;background:white'><span
+  style='color:black'>&nbsp;</span></p>
+
+
   </td>
  </tr>
   </table>
