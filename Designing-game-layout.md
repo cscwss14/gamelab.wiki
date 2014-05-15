@@ -408,6 +408,42 @@ ul
   <p class=MsoNormal><span style='line-height:115%'>&nbsp;</span></p>
   </td>
  </tr>
+<tr>
+  <td width=157 valign=top style='width:117.9pt;border:solid windowtext 1.0pt;
+  border-top:none;padding:0in 5.4pt 0in 5.4pt'>
+<p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'><b><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>&nbsp;</span></b></p><p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'><b><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>&nbsp;</span></b></p>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-size:12.0pt;line-height:115%;font-family:"Times New Roman","serif"'>Original Pacman Layout</span></b></p>
+  </td>
+  <td width=834 valign=top style='width:625.85pt;border-top:none;border-left:
+  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  padding:0in 5.4pt 0in 5.4pt'>
+<ul type=disc>
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:Symbol;
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>
+  </span></span><span dir=LTR></span><span style='font-size:12.0pt;font-family:
+  "Times New Roman","serif";color:#333333'>Number of LEDs: 244 leds (+ 30 when we consider overleppings)</span></li>
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:Symbol;
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>
+  </span></span><span dir=LTR></span><span style='font-size:12.0pt;font-family:
+  "Times New Roman","serif";color:#333333'>Number of connections: 47</span></li>
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:Symbol;
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>
+  </span></span><span dir=LTR></span><span style='font-size:12.0pt;font-family:
+  "Times New Roman","serif";color:#333333'>Good points: challenging layout, 4 ghosts , 1 pacman.</span></li>
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:Symbol;
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>
+  </span></span><span dir=LTR></span><span style='font-size:12.0pt;font-family:
+  "Times New Roman","serif";color:#333333'>Symetric layout.</span></li></ul>
+<a href="http://tinypic.com?ref=npm7x1" target="_blank"><img src="http://i60.tinypic.com/npm7x1.png" border="0" alt="Image and video hosting by TinyPic"></a>
+  <p class=MsoNormal><span style='line-height:115%'>&nbsp;</span></p>
+  </td>
  <tr>
   <td width=992 colspan=2 valign=top style='width:743.75pt;border:solid windowtext 1.0pt;
   border-top:none;background:gray;padding:0in 5.4pt 0in 5.4pt'>
