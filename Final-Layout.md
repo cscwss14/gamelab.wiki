@@ -7,13 +7,13 @@ We have decided to use the following layout as the final layout for the followin
 * It is challenging for player.
 * It is fair for both players and doesn’t have dead ends for Pac-Man.
 * It has 64 connection points and it is not an overhead for its logical representation in data structure.
-* 312 leds are used. Because of these reasons we decided this one to be our final layout.
+* 312 leds are used. 
 
 We have decided about the physical and logical connections of leds and leds indexes which is the following image.
 ![Physical connection of leds](http://i60.tinypic.com/fax444.jpg)
 We have decided about the layout details : 
 * Number of required leds: 312
 * Number of required pins:
-* Number of required wire: 5.6meters
+* Number of required wire: 5.6 meters
 
 We have decided to use the original Pacman sound effects for starting the game , winning , game over , resetting the game and all other features. 
