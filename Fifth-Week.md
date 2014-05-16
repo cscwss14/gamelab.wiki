@@ -295,17 +295,16 @@ ul
 <li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
        white'><span style='font-size:12.0pt;font-family:Symbol;
   color:#333333'><span style='font:7.0pt "Times New Roman"'>
-  </span></span><span dir=LTR></span>Implemented an abstraction class to separate the game logic from the display logic.</span></li>
+  </span></span><span dir=LTR></span>Implemented an abstraction class to separate the game logic from the display logic which is available <br><a href="https://github.com/cscwss14/gamelab/commit/13cb118bfbaeda1908385322ce840fe998f661a9">here</a><br></span></li>
 <li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
        white'><span style='font-size:12.0pt;font-family:Symbol;
   color:#333333'><span style='font:7.0pt "Times New Roman"'>
-  </span></span><span dir=LTR></span>Using this abstraction class, it is possible to test the game in desktop (using PyGame Window) and LED as well.</span></li>
+  </span></span><span dir=LTR></span>Using this abstraction class, it is possible to test the game in desktop (using PyGame Window) and LED as well.<br></span></li>
 <li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
        white'><span style='font-size:12.0pt;font-family:Symbol;
   color:#333333'><span style='font:7.0pt "Times New Roman"'>
-  </span></span><span dir=LTR></span>This abstraction class :
--pushes the LED values (using function Start_Flushing()) to the desktop or LED Strips based on the environment that was set during instantiation.
-
+  </span></span><span dir=LTR></span>This abstraction class :<br>
+-pushes the LED values (using function Start_Flushing()) to the desktop or LED Strips based on the environment that was set during instantiation.<br>
 -provides interfaces to the set the state and color of the LED using the functions Set_Pixel_State() and Set_Pixel_Color().</span></li></ul>
     </p>
   </td>
