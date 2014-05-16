@@ -1,4 +1,4 @@
-[First & Second Weeks (2014/04/11 - 2014/04/25 )](https://github.com/cscwss14/gamelab/wiki/First-&-Second-Weeks-Tasks)
+[First & Second Weeks](https://github.com/cscwss14/gamelab/wiki/First-&-Second-Weeks-Tasks)(2014/04/11 - 2014/04/25 )
 
 [Third Week (2014/04/25 - 2014/05/02 )](https://github.com/cscwss14/gamelab/wiki/Third-Week)
 
