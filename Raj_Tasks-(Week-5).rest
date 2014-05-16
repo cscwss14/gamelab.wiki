@@ -3,6 +3,6 @@
 2) Using this abstraction class, it is possible to test the game in desktop (using PyGame Window) and LED as well
 
 3) This abstraction class :
-      -pushes the LED values (Start_Flushing) to the desktop or LED Strips based on the environment that was set during instantiation.
+      -pushes the LED values (using function Start_Flushing()) to the desktop or LED Strips based on the environment that was set during instantiation.
       
-      -provides interfaces to the set the state and color of the LED using the functions Set_Pixel_State() and Set-Pixel_Color()
+      -provides interfaces to the set the state and color of the LED using the functions Set_Pixel_State() and Set_Pixel_Color()
