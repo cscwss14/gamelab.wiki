@@ -456,6 +456,23 @@ Working on prototype, try to prepare a working prototype to test with users.</sp
   <td width=888 valign=top style='width:666.35pt;border-top:none;border-left:
   none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
+<ul type=disc>  
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:Symbol;
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>
+  </span></span><span dir=LTR></span>Worked on a sample desktop based pacman based game to show the game logic and the configuration layout involved.</span></li>
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:Symbol;
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>
+  </span></span><span dir=LTR></span>Using Sprites the behaviour of the pacman, the actual LED layout and the scoring system was implemented.</span></li>
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:Symbol;
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>
+  </span></span><span dir=LTR></span>Worked on the scoring system for the actual game layout for the LED strips to calculate the scores for the pacman.</span></li>
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:Symbol;
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>
+  </span></span><span dir=LTR></span>Worked on the game logic for the winning and loosing conditions for the pacman on LED strips.</span></li></ul>
   </td>
  </tr>
  <tr>
