@@ -1,7 +1,7 @@
-[First & Second Weeks](https://github.com/cscwss14/gamelab/wiki/First-&-Second-Weeks-Tasks)<strong>&nbsp;(2014/04/11 - 2014/04/25)
+[First & Second Weeks](https://github.com/cscwss14/gamelab/wiki/First-&-Second-Weeks-Tasks)<strong>&nbsp;&nbsp;(2014/04/11 - 2014/04/25)
 
-[Third Week](https://github.com/cscwss14/gamelab/wiki/Third-Week)(2014/04/25 - 2014/05/02)
+[Third Week](https://github.com/cscwss14/gamelab/wiki/Third-Week)<strong>&nbsp;&nbsp;(2014/04/25 - 2014/05/02)
 
-[Fourth Week](https://github.com/cscwss14/gamelab/wiki/Fourth-Week)(2014/05/02 - 2014/05/09)
+[Fourth Week](https://github.com/cscwss14/gamelab/wiki/Fourth-Week)<strong>&nbsp;&nbsp;(2014/05/02 - 2014/05/09)
 
-[Fifth Week](https://github.com/cscwss14/gamelab/wiki/Fifth-Week) (2014/05/09 - 2014/05/16)
+[Fifth Week](https://github.com/cscwss14/gamelab/wiki/Fifth-Week)<strong>&nbsp;&nbsp;(2014/05/09 - 2014/05/16)
