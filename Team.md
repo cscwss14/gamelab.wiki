@@ -225,7 +225,7 @@ ul
   12.0pt;color:black;background:white;font-weight:normal'>This semseter, I have
   got the cscw lab which I think will be a great experience for me. In this
   project I will be working with two great supervisors and 10 other guys in a
-  team to implement a multiplayer snake game using leds, raspberry pi board
+  team to implement a multiplayer Pacman game using leds, raspberry pi board
   &amp; python.</span></strong><span class=apple-converted-space><b><span
   style='font-size:12.0pt;font-family:"Times New Roman","serif";color:black;
   background:white'>&nbsp;</span></b></span><span align="justify" style='font-size:
@@ -234,8 +234,7 @@ ul
   and one for designing part such as storyboard,interviews &amp; so on.</span></strong><span
   class=apple-converted-space><b><span style='font-size:12.0pt;font-family:
   "Times New Roman","serif";color:black;background:white'>&nbsp;</span></b></span><span align="justify"style='font-size:12.0pt;color:black;background:white;font-weight:normal'>I
-  have decided to work in the design team as well as to have some hands on the
-  technical part.</span></strong></p>
+  have decided to work in the design team as well as technical team.</span></strong></p>
   </td>
  </tr>
  <tr>
