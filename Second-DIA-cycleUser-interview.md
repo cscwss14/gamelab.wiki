@@ -2,11 +2,11 @@ We have implemented our game prototype by using "Unity - Game Engine" and also d
 
 According to the DIA cycle with each iteration:
 
-![Second DIA Cycle](http://i61.tinypic.com/29xswm9.jpg)
+![Second DIA Cycle](http://i58.tinypic.com/14mcfnb.jpg)
 
-• Design becomes more concrete & precise
-• Implementation (prototype) gets more detailed and technically complex
-• Analysis and user feedback focuses on smaller and smaller problems.
+* Design becomes more concrete & precise
+* Implementation (prototype) gets more detailed and technically complex
+* Analysis and user feedback focuses on smaller and smaller problems.
 According to second iteration, we got the following suggestions:
 * To use screen layouts for showing feedbakcs to users such as "Start", "Stop", "Reset", "Pause"and "Score".
 * Start Pacman and Ghost in different levels(lines) in the layout.
