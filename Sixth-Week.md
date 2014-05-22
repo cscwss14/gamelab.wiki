@@ -310,11 +310,11 @@ ul
 <li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
        white'><span style='font-size:12.0pt;font-family:Symbol;
   color:#333333'><span style='font:7.0pt "Times New Roman"'>
-  </span></span><span dir=LTR></span> Worked on the LED strip design and numbering.</li>
+  </span></span><span dir=LTR></span>Worked on the LED strip design and numbering.</li>
 <li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
        white'><span style='font-size:12.0pt;font-family:Symbol;
   color:#333333'><span style='font:7.0pt "Times New Roman"'>
-  </span></span><span dir=LTR></span> Worked on the JASON file for the data structures defining the movements for the LEDs( PACMAN and GHOST).</li>
+  </span></span><span dir=LTR></span>Worked on the JASON file for the data structures defining the movements for the LEDs( PACMAN and GHOST).</li>
 <li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
        white'><span style='font-size:12.0pt;font-family:Symbol;
   color:#333333'><span style='font:7.0pt "Times New Roman"'>
