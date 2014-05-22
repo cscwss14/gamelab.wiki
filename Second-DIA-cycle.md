@@ -13,7 +13,7 @@ According to the DIA cycle with each iteration:
 
 * Start Pacman and Ghost in different levels(lines) in the layout.
 
-* To use yellow led for Pacman, red for ghost, and choosing a different color for beans according to our background so that beans can be obvious and distinguishable or to let users choose the color as we may have color blind users. 
+* <p align="justify"> To use yellow led for Pacman, red for ghost, and choosing a different color for beans according to our background so that beans can be obvious and distinguishable or to let users choose the color as we may have color blind users.</p>
 
 * To connect the left and right ends in the middle line like original Pacman, so that when user reaches the last led in left, it must automatically appear in the right.
    
