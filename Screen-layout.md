@@ -7,4 +7,6 @@ We have decided to use the followings for giving feedback to users:
 <p align="justify"> And after interviewing some users, we got the idea that only using sound effects will not be enough as the users may turn off the sound so we decided to use leds to create a screen for showing the start, stop, reset and pause to give feedbacks to users.</p>
 We have decided about the physical, logical connections and leds indexes for screen layout which is the following image.(here, we use 75 leds.)
 ![Screen Layout](http://i62.tinypic.com/9bhus3.jpg)
+
 Here, we have the images of the physical, logical connections and leds indexes for showing the word "start", "stop", "Reset" , "Pause" : 
+
