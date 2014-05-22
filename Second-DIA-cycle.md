@@ -10,20 +10,28 @@ According to the DIA cycle with each iteration:
 
 <strong>According to the second iteration, we got the following suggestions:</strong>
 * To use screen layouts for showing feedbakcs to users such as "Start", "Stop", "Reset", "Pause"and "Score".
+
 * Start Pacman and Ghost in different levels(lines) in the layout.
+
 * To use yellow led for Pacman, red for ghost, and choosing a different color for beans according to our background so that beans can be obvious and distinguishable or to let users choose the color as we may have color blind users. 
-* To connect the left and right ends in the middle line like original Pacman, so that when user reaches the last led in left, it must automatically appear in the right.   
+
+* To connect the left and right ends in the middle line like original Pacman, so that when user reaches the last led in left, it must automatically appear in the right.
+   
 * To use original Pcman sound effects for our game.
+
 * To use the same speed for ghost and pacman.
+
 * To have a volume control to turn off or on the sound while playing.
+
 * To remove the safe home feature in the game as pacman can go and stay there for a long time and game will become boring.
+
 * To have extra features in the game to make the game more interesting and challenging such as following:
 
  &nbsp;*  Places where ghost can use to disappear.
 
  &nbsp;*  Places where pacman can have ability to eat the ghosts.
 
-&nbsp; * Fruits for increasing the pacman speed so pacman should try to collect them or places for decreasing the pacman speed so pacman should avoid them.
+&nbsp; * Fruits for increasing the pacman speed so pacman should try to collect them or places for &nbsp;decreasing the pacman speed so pacman should avoid them.
 
 
 
