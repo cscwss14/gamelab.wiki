@@ -6,7 +6,7 @@ Here are the interview questions:
 
 In the interview, first we explained our game to interviewees, then asked them to play the game, we observed them while playing the game and then asked them some questions.
 
-Here are the videos we have recorded some interviewees while playing the game:
+Here are some videos of some interviewees we have recorded while playing the game:
 
 [First Interviewee](https://www.dropbox.com/s/gksroas9qqygulf/first%20.mp4)
 
