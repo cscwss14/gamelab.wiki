@@ -18,6 +18,8 @@ Here are some voices of interviewees about their ideas :
 
 [First Voice](https://www.dropbox.com/s/tk1opshfi4nwstz/Voice%20037.m4a)
 
+[Second Voice](https://www.dropbox.com/s/scm8ywxa80p89f0/Voice%20039.m4a)
+
 Here, we have the analysis of responses we got from our interviews.
 
 
