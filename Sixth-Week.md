@@ -337,7 +337,7 @@ ul
 <li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
        white'><span style='font-size:12.0pt;font-family:Symbol;
   color:#333333'><span style='font:7.0pt "Times New Roman"'>
-  </span></span><span dir=LTR></span> Installing the development environment including python(x,y) and pygame.</li>
+  </span></span><span dir=LTR></span> Installing the development environment including python(x,y)and pygame.</li>
 <li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
        white'><span style='font-size:12.0pt;font-family:Symbol;
   color:#333333'><span style='font:7.0pt "Times New Roman"'>
