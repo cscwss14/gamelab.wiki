@@ -49,3 +49,24 @@ Places where ghost can use to disappear .		23%
 Places where pacman can eat the ghosts. 		31%
 
 ![Chart 5](http://i58.tinypic.com/2cynmh1.png)
+
+<strong>Which choice do you prefer about the color design?
+
+Blue for pacman - Red for ghost - Yellow for beans. 	        0%
+
+Green for pacman -Yellow for ghost - Purple for beans.		0%
+
+Red for pacman - Grey for ghost - Blue for beans.		20%
+
+Yellow for pacman - Red for ghost - Green for beans.		80%
+
+![Chart 6](http://i58.tinypic.com/akk8iw.png)
+
+<strong>Do you think if the sound of the game will disturb you while working ?
+
+Yes		100%
+
+No		0%
+
+![Chart 7](http://i57.tinypic.com/2v0khfr.png)
+
