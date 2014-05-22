@@ -1,6 +1,6 @@
 Here, we have the analysis of responses we got from our interviews.
 
-how would you prefer to start the game ?
+<strong>how would you prefer to start the game ?
 
 Seeing game layout.	0%
 
@@ -10,7 +10,7 @@ The word start.	        80%
 
 ![Chart 1](http://i58.tinypic.com/2n8zhid.png)
 
-how many players(ghost)do you prefer?
+<strong>how many players(ghost)do you prefer?
 
 1	60%
 
@@ -20,7 +20,7 @@ how many players(ghost)do you prefer?
 
 ![Chart 2](http://i61.tinypic.com/71n1uh.png)
 
-Do you think the ghost and pacman should have the same speed ?
+<strong>Do you think the ghost and pacman should have the same speed ?
 
 Yes	60%
 
@@ -28,7 +28,7 @@ No	40%
 
 ![Chart 3](http://i57.tinypic.com/242spl3.png)
 
-What do you think about the speed?
+<strong>What do you think about the speed?
 
 It should be increased. 	20%
 
@@ -38,7 +38,7 @@ It should be stable.		60%
 
 ![Chart 4](http://i61.tinypic.com/ipxhs3.png)
 
-What features do you prefer ?
+<strong>What features do you prefer ?
 
 Fruit ( increasing or decreasing the speed).		38%
 
