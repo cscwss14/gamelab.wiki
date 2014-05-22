@@ -1,7 +1,9 @@
 We have implemented our game prototype by using "Unity - Game Engine" and also did some user interviews and changed our system according to the users feedbacks.
 
 According to the DIA cycle with each iteration:
+
 ![Second DIA Cycle](http://i57.tinypic.com/141mhqu.jpg)
+
 • Design becomes more concrete & precise
 • Implementation (prototype) gets more detailed and technically complex
 • Analysis and user feedback focuses on smaller and smaller problems.
