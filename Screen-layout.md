@@ -1,4 +1,4 @@
-we have decided to use the followings for giving feedback to users:
+We have decided to use the followings for giving feedback to users:
 * The original Pacman sound effects for starting the game , winning , game over , resetting the game and all other features .
 * For starting: pressing start button(natural mapping).
 * For restarting: press start button again.
