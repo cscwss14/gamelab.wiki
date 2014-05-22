@@ -18,6 +18,10 @@ We have decided about the layout details :
 
 The area of this layout is 26led * 28led, 0.8125m * 0.875m .
 
+We have decided to use two led strips instead of using two and a half led strips where a large number of leds will be useless so we have changed the physical and logical connections of leds and leds indexes which is the following image.
+![Physical connections of final layout](http://i62.tinypic.com/2woxem0.jpg)
+
+
 We have decided to use the original Pacman sound effects for starting the game , winning , game over , resetting the game and all other features . 
 
 We have decided about the feedbacks in terms of leds and buttons as following:
@@ -25,3 +29,4 @@ We have decided about the feedbacks in terms of leds and buttons as following:
 * For restarting: press start button again.
 * For terminating and setting device idle: pressing termination button next to start button.
 * Winner feedback: all leds become into winner's color.
+
