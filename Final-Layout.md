@@ -18,7 +18,7 @@ We have decided about the layout details :
 
 The area of this layout is 26led * 28led, 0.8125m * 0.875m .
 
-<p align="justify"> We know that each led strip is 5 meters and in each meter we have 32 leds so in two led strips we have 320 leds in total. In the image above, we have used 312 leds plus 28 leds for overlapping which will be 340 leds in total so in this case we will use two and a half led strips where a large number of leds in the third strip will be useless so we have decided to use two led strips instead of using two and a half led strips and we have decided over the final layout after some design iterations and changed the physical and logical connections of leds and leds indexes which is </p>the following image.(here, we use 304 leds.)
+<p align="justify"> We know that each led strip is 5 meters and in each meter we have 32 leds so in two led strips we have 320 leds in total. In the image above, we have used 312 leds plus 28 leds for overlapping which will be 340 leds in total so in this case we will use two and a half led strips where a large number of leds in the third strip will be useless so we have decided to use two led strips instead of using two and a half led strips and we have decided over the final layout after some design iterations and changed the physical and logical connections of leds and leds indexes which is the following image. </p>(here, we use 304 leds.)
 ![Final layout](http://i59.tinypic.com/cqno9.jpg)
 
 
