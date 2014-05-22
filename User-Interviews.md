@@ -1,12 +1,12 @@
 We have created some interview questions and did interview with some people.
 
-Here there are the interview questions:
+Here are the interview questions:
 
 [Interview Questions](https://www.dropbox.com/s/wa5420u4m23rnoy/Interview.doc)
 
 In the interview, first we explained our game to interviewees, then asked them to play the game, we observed them while playing the game and then asked them some questions.
 
-Here there are the videos we have recorded some interviewees while playing the game:
+Here are the videos we have recorded some interviewees while playing the game:
 
 [First Interviewee](https://www.dropbox.com/s/gksroas9qqygulf/first%20.mp4)
 
