@@ -2,7 +2,7 @@ We have created some interview questions and did interview with some people.
 
 Here are the interview questions:
 
-[Interview Questions](https://www.dropbox.com/s/wa5420u4m23rnoy/Interview.doc)
+[Interview Questions](https://docs.google.com/forms/d/1lqZY4oJdA-Muz8qta8KnuatDRkO6BQWyGLW71pDKh_M/viewform?usp=send_form)
 
 In the interview, first we explained our game to interviewees, then asked them to play the game, we observed them while playing the game and then asked them some questions.
 
