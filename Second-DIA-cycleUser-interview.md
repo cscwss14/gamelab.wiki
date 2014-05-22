@@ -2,7 +2,7 @@ We have implemented our game prototype by using "Unity - Game Engine" and also d
 
 According to the DIA cycle with each iteration:
 
-![Second DIA Cycle](http://i57.tinypic.com/141mhqu.jpg)
+![Second DIA Cycle](http://i61.tinypic.com/29xswm9.jpg)
 
 • Design becomes more concrete & precise
 • Implementation (prototype) gets more detailed and technically complex
@@ -20,7 +20,6 @@ According to second iteration, we got the following suggestions:
  &nbsp;*  Places where ghost can use to disappear.
  &nbsp;*  Places where pacman can have ability to eat the ghosts.
 &nbsp; * Fruits for increasing the pacman speed so pacman should try to collect them or places for decreasing the pacman speed so pacman should avoid them.
-
 
 
 
