@@ -18,7 +18,7 @@ We have decided about the layout details :
 
 The area of this layout is 26led * 28led, 0.8125m * 0.875m .
 
-In the above image, we have used two and a half led strips where a large number of leds will be useless so we have decided to use two led strips instead of using two and a half led strips and we have changed the physical and logical connections of leds and leds indexes which is the following image.
+In the image above, we have used two and a half led strips where a large number of leds in the third strip will be useless so we have decided to use two led strips instead of using two and a half led strips and we have changed the physical and logical connections of leds and leds indexes which is the following image.
 ![Physical connections of final layout](http://i62.tinypic.com/2woxem0.jpg)
 
 
