@@ -22,6 +22,5 @@ Here are some voices of interviewees about their ideas :
 
 [Third Voice](https://www.dropbox.com/s/8ykbuusxd8otyjq/Voice%20038.m4a)
 
-Here, we have the analysis of responses we got from our interviews.
 
 
