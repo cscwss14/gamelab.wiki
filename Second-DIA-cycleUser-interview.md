@@ -14,9 +14,9 @@ According to second iteration, we got the following suggestions:
 * To have a volume control to turn off or on the sound while playing.
 * To remove the safe home feature in the game as pacman can go and stay there for a long time and game will become boring.
 * To have extra features in the game to make the game more interesting and challenging such as following:
- &nbsp;* Places where ghost can use to disappear.
- &nbsp;* Places where pacman can have ability to eat the ghosts.
-&nbsp;* Fruits for increasing the pacman speed so pacman should try to collect them or places for decreasing the pacman speed so pacman should avoid them.
+ &nbsp;*  Places where ghost can use to disappear.
+ &nbsp;*  Places where pacman can have ability to eat the ghosts.
+&nbsp; * Fruits for increasing the pacman speed so pacman should try to collect them or places for decreasing the pacman speed so pacman should avoid them.
 
 
 
