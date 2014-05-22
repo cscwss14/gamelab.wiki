@@ -10,4 +10,5 @@
 * [Game Mechanics](https://github.com/cscwss14/gamelab/wiki/Game-mechanics)
 * [Data Structure Decision](https://github.com/cscwss14/gamelab/wiki/Data-Structure-Decision)
 * [System Architecture](https://github.com/cscwss14/gamelab/wiki/System-Architecture)
+* [Screen Layout](https://github.com/cscwss14/gamelab/wiki/Screen-layout)
 * [Technical Document](https://github.com/cscwss14/gamelab/wiki/Technical-Document--(First-things-to-try-with-Raspberry-Pi))
