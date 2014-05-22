@@ -7,7 +7,8 @@ According to the DIA cycle with each iteration:
 * Design becomes more concrete & precise
 * Implementation (prototype) gets more detailed and technically complex
 * Analysis and user feedback focuses on smaller and smaller problems.
-According to second iteration, we got the following suggestions:
+
+<strong>According to second iteration, we got the following suggestions:</strong>
 * To use screen layouts for showing feedbakcs to users such as "Start", "Stop", "Reset", "Pause"and "Score".
 * Start Pacman and Ghost in different levels(lines) in the layout.
 * To use yellow led for Pacman, red for ghost, and choosing a different color for beans according to our background so that beans can be obvious and distinguishable or to let users choose the color as we may have color blind users. 
