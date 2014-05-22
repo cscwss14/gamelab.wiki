@@ -13,3 +13,4 @@
 * [System Architecture](https://github.com/cscwss14/gamelab/wiki/System-Architecture)
 * [Technical Document](https://github.com/cscwss14/gamelab/wiki/Technical-Document--(First-things-to-try-with-Raspberry-Pi))
 * [Second DIA cycle](https://github.com/cscwss14/gamelab/wiki/Second-DIA-cycle)
+* [User Interviews](https://github.com/cscwss14/gamelab/wiki/User-Interviews)
