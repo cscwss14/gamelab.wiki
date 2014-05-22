@@ -12,7 +12,7 @@ We have decided to use the following layout as the final layout for the followin
 <p align="justify">We have decided about the physical and logical connections of leds and leds indexes which is the following image. (here , yellow line is for horizontal connections and blue line is for vertical connection.)</p>
 ![Physical connections of layout](http://i58.tinypic.com/atww76.jpg)
 We have decided about the layout details : 
-* Number of required leds: 312
+* Number of required leds: 340
 * Number of required pins: 208
 * Number of required wire: 5.6 meters
 
