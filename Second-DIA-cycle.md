@@ -31,7 +31,7 @@ According to the DIA cycle with each iteration:
 
  &nbsp;*  Places where pacman can have ability to eat the ghosts.
 
-&nbsp; * Fruits for increasing the pacman speed so pacman should try to collect them or places for &nbsp;&nbsp;&nbsp;decreasing the pacman speed so pacman should avoid them.
+ &nbsp;* Fruits for increasing the pacman speed so pacman should try to collect them or places for &nbsp;&nbsp;&nbsp;decreasing the pacman speed so pacman should avoid them.
 
 
 
