@@ -14,7 +14,7 @@ Here are the videos we have recorded some interviewees while playing the game:
 
 [Third Interviewee](https://www.dropbox.com/s/kw8omsgkamwnzuz/Third.mp4)
 
-Here are the some voices of interviewees about their ideas :
+Here are some voices of interviewees about their ideas :
 
 [First Voice](https://www.dropbox.com/s/tk1opshfi4nwstz/Voice%20037.m4a)
 
