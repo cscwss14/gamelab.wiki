@@ -12,6 +12,8 @@ Here, we have recorded some interviewees while playing the game:
 
 [Second Interviewee](https://www.dropbox.com/s/jwl4g6lsfls5dsf/Second%20.mp4)
 
+[Third Interviewee](https://www.dropbox.com/s/kw8omsgkamwnzuz/Third.mp4)
+
 Here, we have the analysis of responses we got from our interviews.
 
 
