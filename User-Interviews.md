@@ -6,6 +6,8 @@ Here, we have the interview questions:
 
 In the interview, first we explained our game to interviewees, then asked them to play the game, we observed them while playing the game and then asked them some questions.
 
+Here, we have recorded some interviewees while playing the game:
+
 Here, we have the analysis of responses we got from our interviews.
 
 
