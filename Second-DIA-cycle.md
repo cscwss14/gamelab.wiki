@@ -4,8 +4,8 @@ According to the DIA cycle with each iteration:
 
 ![Second DIA Cycle](http://i58.tinypic.com/14mcfnb.jpg)
 
-* Design becomes more concrete & precise
-* Implementation (prototype) gets more detailed and technically complex
+* Design becomes more concrete & precise.
+* Implementation (prototype) gets more detailed and technically complex.
 * Analysis and user feedback focuses on smaller and smaller problems.
 
 <strong>According to second iteration, we got the following suggestions:</strong>
