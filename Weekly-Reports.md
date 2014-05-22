@@ -5,3 +5,5 @@
 [Fourth Week](https://github.com/cscwss14/gamelab/wiki/Fourth-Week)<strong>&nbsp;&nbsp;(2014/05/02 - 2014/05/09)
 
 [Fifth Week](https://github.com/cscwss14/gamelab/wiki/Fifth-Week)<strong>&nbsp;&nbsp;(2014/05/09 - 2014/05/16)
+
+[Sixth Week](https://github.com/cscwss14/gamelab/wiki/Sixth-Week)<strong>&nbsp;&nbsp;(2014/05/16 - 2014/05/23)
