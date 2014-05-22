@@ -8,5 +8,5 @@ We have decided to use the followings for giving feedback to users:
 We have decided about the physical, logical connections and leds indexes for screen layout which is the following image.(here, we use 75 leds.)
 ![Screen Layout](http://i62.tinypic.com/9bhus3.jpg)
 
-Here, we have the images of the physical, logical connections and leds indexes for showing the word "start", "stop", "Reset" , "Pause" : 
+Here, we have the images of the physical, logical connections and leds indexes for showing the word "Start", "Stop", "Reset" , "Pause" : 
 ![Screen Layout](http://i59.tinypic.com/wv7amb.jpg)
