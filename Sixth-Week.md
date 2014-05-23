@@ -210,6 +210,10 @@ ul
   border-top:none;padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'><b><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>&nbsp;</span></b></p>
+<p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'><b><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>&nbsp;</span></b></p>
+<p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'><b><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>&nbsp;</span></b></p>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'><b><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>Sahar</span></b></p>
   </td>
@@ -240,7 +244,7 @@ ul
 <li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
        white'><span style='font-size:12.0pt;font-family:Symbol;
   color:#333333'><span style='font:7.0pt "Times New Roman"'>
-  </span></span><span dir=LTR></span> Thinking about the screen layout for showing "start","stop","reset","pause" and "scores" with design team.</li>
+  </span></span><span dir=LTR></span> Thinking about the screen layout for showing some feedbacks to users with design team.</li>
 <li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
        white'><span style='font-size:12.0pt;font-family:Symbol;
   color:#333333'><span style='font:7.0pt "Times New Roman"'>
