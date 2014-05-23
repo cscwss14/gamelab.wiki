@@ -127,7 +127,7 @@ ul
 <a href="http://tinypic.com?ref=1rq06x" target="_blank"><img src="http://i60.tinypic.com/1rq06x.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
   <p class=MsoNormal style='margin-left:.5in;line-height:19.15pt;background:
   white'>&nbsp;
-<span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>I am Ankur Srivastava. Pursuing Media Informatics at RWTH-Aachen. I am working in the technical team. I love coding in C++ and Python and I am good at data structures. I have around 3 years of industry experience before I started with my masters. I belong to the technical team. We will be working on a very nice pacman multiplayer LED version with devices like Raspberry Pi and BeagleBoneBlack.</span>
+<span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>I am Ankur Srivastava. Pursuing Media Informatics at RWTH-Aachen. I am working in the technical team. I love coding in C++ and Python and I am good at data structures. I have around 3 years of industry experience before I started with my masters. We will be working on a very nice pacman multiplayer LED version with devices like Raspberry Pi and BeagleBoneBlack.</span>
 </p>
   </td>
  </tr>
