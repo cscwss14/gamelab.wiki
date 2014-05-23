@@ -131,7 +131,44 @@ ul
   padding:0in 5.4pt 0in 5.4pt'>
   
   <p class=MsoNormal style='margin-left:.5in;line-height:19.15pt;background:
-  white'></p>
+  white'>
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:Symbol;
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>
+  </span></span><span dir=LTR></span>Got the beaglebone up and working with the LPD8806. (Faster and better :dancers: )</li>
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:Symbol;
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>
+  </span></span><span dir=LTR></span>Implemented the first cut game logic, for eg. Navigation of the pacman and eventual state of the LEDs</li>
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:Symbol;
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>
+  </span></span><span dir=LTR></span>Implemented and synchronized threads for the main game loop and for LED updation
+</li>
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:Symbol;
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>
+  </span></span><span dir=LTR></span>Optimized the game code by implementing a function in the adammhaile's library ( it can directly talk to the hardware so its a bit fast)
+
+</li>
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:Symbol;
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>
+  </span></span><span dir=LTR></span>Implemented the second player handling i.e. for the other ghost
+
+</li>
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:Symbol;
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>
+  </span></span><span dir=LTR></span>> Issues : 
+
+1. No sound output on BeagleBone Black, need to work on that
+
+2. Very little space left on raspberry pi (need to install scipy library) 
+
+</li>
+
+</p>
   </td>
  </tr>
  <tr>
