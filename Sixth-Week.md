@@ -216,7 +216,35 @@ ul
   <td width=888 valign=top style='width:666.35pt;border-top:none;border-left:
   none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
-
+<ul type=disc>  
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:Symbol;
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>
+  </span></span><span dir=LTR></span>This week we have done the second DIA cycle.</li>
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:Symbol;
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>
+  </span></span><span dir=LTR></span>Creating questions for interviewing with users by google docs.</li>
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:Symbol;
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>
+  </span></span><span dir=LTR></span>Doing interviews, observing interviewees while playing the game and recording them while playing.</li>
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:Symbol;
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>
+  </span></span><span dir=LTR></span>Watching the videos to analyse their responses, analysing their responses by using google docs.</li>
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:Symbol;
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>
+  </span></span><span dir=LTR></span>after analysing, discussing new ideas with design team such as deciding to create a screen layout for the game.</li>
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:Symbol;
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>
+  </span></span><span dir=LTR></span>Uploading the videos and updating the wiki pages.</li>
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:Symbol;
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>
+  </span></span><span dir=LTR></span>Installing Canopyand and pygame,going through the codes.</li>
  <p class=MsoListParagraphCxSpLast style='margin-left:17.1pt;text-align:justify;
   line-height:19.15pt;background:white'><b><span style='font-size:12.0pt;
   font-family:"Times New Roman","serif";color:black'>&nbsp;</span></b></p>
