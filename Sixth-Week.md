@@ -239,6 +239,26 @@ ul
   none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
     <p class=MsoListParagraph style='line-height:19.15pt;background:white'>&nbsp;
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:Symbol;
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>
+  </span></span><span dir=LTR></span>Improved the abstraction layer by adding a single function that would change the state and the color at one shot.</li>
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:Symbol;
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>
+  </span></span><span dir=LTR></span>Updated the game code to easily run the game on desktop and hardware without having two versions of code for each desktop and hardware.</li>
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:Symbol;
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>
+  </span></span><span dir=LTR></span>Updated the game code to easily run the game on desktop and hardware without having two versions of code for each desktop and hardware.</li>
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:Symbol;
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>
+  </span></span><span dir=LTR></span>Created JSON entries for the final game layout.</li>
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:Symbol;
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>
+  </span></span><span dir=LTR></span>The final game layout is now running on desktop.</li>
    </p>
   </td>
  </tr>
