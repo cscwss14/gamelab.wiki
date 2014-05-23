@@ -1050,7 +1050,7 @@ ul
   <p style='margin-top:11.25pt;line-height:19.15pt;background:white;box-sizing: border-box;
   orphans: auto;text-align:start;widows: auto;-webkit-text-stroke-width: 0px;
   word-spacing:0px'><span style='color:#333333'><a
-  href="https://www.dropbox.com/s/6a5k74w2dk11yfc/Week%201%20Report.odp"
+  href="https://www.dropbox.com/s/66vywvc1bfq1jcc/First%20and%20Second%20Week.pdf"
   style='box-sizing: border-box'><span style='color:#4183C4;text-decoration:
   none'>https://www.dropbox.com/s/6a5k74w2dk11yfc/Week%201%20Report.odp</span></a></span></p>
   <p style='margin-top:11.25pt;margin-right:0in;margin-bottom:11.25pt;
