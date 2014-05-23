@@ -236,7 +236,11 @@ ul
 <li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
        white'><span style='font-size:12.0pt;font-family:Symbol;
   color:#333333'><span style='font:7.0pt "Times New Roman"'>
-  </span></span><span dir=LTR></span>after analysing, discussing new ideas with design team such as deciding to create a screen layout for the game.</li>
+  </span></span><span dir=LTR></span>After analysing, discussing new ideas with design team such as deciding to create a screen layout for the game.</li>
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:Symbol;
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>
+  </span></span><span dir=LTR></span> Thinking about the screen layout for showing "start","stop","reset","pause" and "scores" with design team.</li>
 <li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
        white'><span style='font-size:12.0pt;font-family:Symbol;
   color:#333333'><span style='font:7.0pt "Times New Roman"'>
@@ -244,7 +248,7 @@ ul
 <li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
        white'><span style='font-size:12.0pt;font-family:Symbol;
   color:#333333'><span style='font:7.0pt "Times New Roman"'>
-  </span></span><span dir=LTR></span>Installing Canopyand and pygame,going through the codes.</li>
+  </span></span><span dir=LTR></span>Installing Canopyand and pygame.</li>
  <p class=MsoListParagraphCxSpLast style='margin-left:17.1pt;text-align:justify;
   line-height:19.15pt;background:white'><b><span style='font-size:12.0pt;
   font-family:"Times New Roman","serif";color:black'>&nbsp;</span></b></p>
