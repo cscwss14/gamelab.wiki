@@ -14,5 +14,5 @@
 * [Technical Document](https://github.com/cscwss14/gamelab/wiki/Technical-Document--(First-things-to-try-with-Raspberry-Pi))
 * [Second DIA cycle](https://github.com/cscwss14/gamelab/wiki/Second-DIA-cycle)
 * [User Interviews](https://github.com/cscwss14/gamelab/wiki/User-Interviews)
-* [Buying List] (https://github.com/cscwss14/gamelab/wiki/Buying-List)
 * [Interview analysis](https://github.com/cscwss14/gamelab/wiki/Analysis-of-interview)
+* [Buying List] (https://github.com/cscwss14/gamelab/wiki/Buying-List)
