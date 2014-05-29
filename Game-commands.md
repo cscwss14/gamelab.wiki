@@ -4,10 +4,10 @@ Game commands and feedbacks are as following:
 
 if  (user presses START button)
 
-	Turn on all leds(in the same time) ;
-	Wait 2 seconds   
-	Flash the Pac-man and Ghosts 5 times 
-      Start original pac-man sound (initial state)
+	* Turn on all leds(in the same time) ;
+* 	Wait 2 seconds   
+* 	Flash the Pac-man and Ghosts 5 times 
+*       Start original pac-man sound (initial state)
         
           
     
@@ -17,14 +17,14 @@ if  (user presses START button)
 
 if (user presses Pause button )
 
-	Stop the game sound stops
-        Make everything stable (no color changes & nothing moves).
+	* Stop the game sound stops
+*         Make everything stable (no color changes & nothing moves)
 
 and  
 
 if (the user presses start button again after pause)
-        Start the game state before pause 
-        Start the game sound 
+       *  Start the game state before pause 
+*         Start the game sound 
 
 // pause mode ends
 
