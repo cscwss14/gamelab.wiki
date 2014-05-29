@@ -170,8 +170,7 @@ ul
   none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
 
-  </span></span><span dir=LTR></span>Updated the data.json the based on the final layout.</li></ul>
-    <p class=MsoListParagraph style='line-height:19.15pt;background:white'>&nbsp;
+      <p class=MsoListParagraph style='line-height:19.15pt;background:white'>&nbsp;
    
  </tr>
  <tr>
