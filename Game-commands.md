@@ -7,7 +7,8 @@ if  (user presses START button)
 	Turn on all leds(in the same time) ;
 	Wait 2 seconds   
 	Flash the Pac-man and Ghosts 5 times 
-      Start original pac-man sound (initial state)
+        Start original pac-man sound (initial state)
+        .
           
     
  //in the game mode
