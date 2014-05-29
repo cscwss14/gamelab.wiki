@@ -3,8 +3,7 @@ Game commands and feedbacks are as following:
 // in the beginning, leds are off
 
 if  (user presses START button)
-
-	* Turn on all leds(in the same time) ;
+*       Turn on all leds(in the same time) 
 * 	Wait 2 seconds   
 * 	Flash the Pac-man and Ghosts 5 times 
 *       Start original pac-man sound (initial state)
