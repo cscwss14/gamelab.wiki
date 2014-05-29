@@ -16,5 +16,5 @@
 * [User Interviews](https://github.com/cscwss14/gamelab/wiki/User-Interviews)
 * [Interview analysis](https://github.com/cscwss14/gamelab/wiki/Analysis-of-interview)
 * [Buying List] (https://github.com/cscwss14/gamelab/wiki/Buying-List)
-* [LED Colors](https://github.com/cscwss14/gamelab/wiki/Selected-LED-Colors)
+* [Game Objects](https://github.com/cscwss14/gamelab/wiki/Selected-LED-Colors)
 * [Game Commands](https://github.com/cscwss14/gamelab/wiki/Game-commands)
