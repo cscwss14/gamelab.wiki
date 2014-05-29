@@ -1,1 +1,1 @@
-We have defined the joystick buttons as following:
+We have defined the joystick manual as following:
