@@ -161,7 +161,7 @@ ul
 <li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
        white'><span style='font-size:12.0pt;font-family:Symbol;
   color:#333333'><span style='font:7.0pt "Times New Roman"'>
-  </span></span><span dir=LTR></span>Discussing game interaction in different modes, for staring, pausing, reseting and stopping the game, writing pseudocode, which tells step by step what will happen if any button is pressed.</li>
+  </span></span><span dir=LTR></span>Discussing game interaction in different modes, for staring, pausing, resetting and stopping the game, writing pseudocode, which tells step by step what will happen if any button is pressed.</li>
 <li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
        white'><span style='font-size:12.0pt;font-family:Symbol;
   color:#333333'><span style='font:7.0pt "Times New Roman"'>
@@ -228,7 +228,7 @@ ul
 <li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
        white'><span style='font-size:12.0pt;font-family:Symbol;
   color:#333333'><span style='font:7.0pt "Times New Roman"'>
-  </span></span><span dir=LTR></span>Started running the code on BeagleBone with ankur and eliza to test different colors and intensities for our game objects, we set different RGB values to see how these colors will look like on the led strip and to see whether they can distinguished from each other and finally according to our observations decided about different colors and intensities for our game objects.</li>
+  </span></span><span dir=LTR></span>Started running the code on BeagleBone with Ankur and Eliza to test different colors and intensities for our game objects, we set different RGB values to see how these colors will look like on the led strip and to see whether they can distinguished from each other and finally according to our observations decided about different colors and intensities for our game objects.</li>
 <li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
        white'><span style='font-size:12.0pt;font-family:Symbol;
   color:#333333'><span style='font:7.0pt "Times New Roman"'>
