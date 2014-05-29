@@ -8,7 +8,7 @@ if  (user presses START button)
 	Wait 2 seconds   
 	Flash the Pac-man and Ghosts 5 times 
         Start original pac-man sound (initial state)
-        .
+        end if
           
     
  //in the game mode
