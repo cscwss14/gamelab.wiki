@@ -6,7 +6,7 @@ if  (user presses START button)
 *       Turn on all leds(in the same time) 
 * 	Wait 2 seconds   
 * 	Flash the Pac-man and Ghosts 5 times 
-*       Start original pac-man sound
+*       Turn on original pac-man sound
         
           
     
@@ -16,7 +16,7 @@ if  (user presses START button)
 
 if (user presses Pause button )
 
-	* Stop the game sound stops
+*         Turn off the game sound 
 *         Make everything stable (no color changes & nothing moves)
 
 and  
