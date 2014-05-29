@@ -74,6 +74,6 @@ if ( ghost or artificial ghost wins ) in the game mode
 
      Make all leds red from down to top
 
-     Wait 5 seconds
+     Wait 1 second
 
      Turn off all leds
