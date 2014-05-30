@@ -199,6 +199,13 @@ ul
   padding:0in 5.4pt 0in 5.4pt'>
 
       <p class=MsoListParagraph style='line-height:19.15pt;background:white'>&nbsp;
+<ul type=disc>
+  <li>Implemented new function in Adamhaille library which sets the pixel based on the passed color and intensity values.</li>
+<li>Integrated the multiplayer functionality and now, the ghost and pacman are moved using joysticks.</li>
+<li>Installed pygame on Windows machine to test our game implementation on desktop. But, there are some issues regarding threading which needs to be solved to get it working in windows. Anyways, game implementation on desktop can be tested on any Linux based machines.</li></ul>
+
+   </p>
+  </td>
    
  </tr>
  <tr>
