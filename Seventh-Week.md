@@ -363,6 +363,10 @@ ul
   <td width=888 valign=top style='width:666.35pt;border-top:none;border-left:
   none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
+<ul type=disc>
+  <li>Wrote the new Jason file for the data structure which was merging the sets for the Pixel_info file and the revised Data_jason file</li>
+<li>Worked on the game dynamics i.e. the winning and loosing conditions and the new condition suggested to be implemented in the higher levels which is the introduction of obstructions and the player to move around them</li>
+<li>Worked on the code for the implementation of A-Star algorithm using Manhattan code</li></ul>
 
   </td>
  </tr>
