@@ -36,9 +36,9 @@ if (the user presses start button again after pause)
 
 //reset mode starts
 
-if ( one of the users presses Reset button and hold it for three seconds ) 
+if ( one of the users presses Reset button and hold it for two seconds ) 
  
-     Start flashing all leds for three seconds or maybe five times
+     Start flashing some leds(safe home section) five times
 
      Turn on all leds(in the same time) 
 
@@ -54,7 +54,7 @@ if ( one of the users presses Reset button and hold it for three seconds )
 
 if ( one of the users presses Stop button and hold it for one seconds )   
 
-     Start Flashing all leds for three seconds or maybe five times
+     Start Flashing some leds(safe home section) for  five times
 
      Turn off all leds (in the same time) 
 
