@@ -208,7 +208,7 @@ ul
   </span></span><span dir=LTR></span></li>
 <li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
        white'><span style='font-size:12.0pt;font-family:Symbol;
-  color:#333333'><span style='font:7.0pt "Times New Roman"'> Doing interviews, observing interviewees while playing the game, asking them about all new game commands like starting, pausing , boosts, blinking, resetting.</span></span><span dir=LTR></span></li><li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>Doing interviews, observing interviewees while playing the game, asking them about all new game commands like starting, pausing, boosts, blinking, resetting and our simulated keyboard manual.</span></span><span dir=LTR></span></li><li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
        white'><span style='font-size:12.0pt;font-family:Symbol;
   color:#333333'><span style='font:7.0pt "Times New Roman"'>Updating the wiki.
   </span></span><span dir=LTR></span></li>
@@ -236,7 +236,7 @@ ul
   </span></span><span dir=LTR></span></li>
 <li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
        white'><span style='font-size:12.0pt;font-family:Symbol;
-  color:#333333'><span style='font:7.0pt "Times New Roman"'>Thinking about ways to make prototype better according to user interviews to improve design
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>Thinking about ways to make prototype better according to user interviews to improve design.
   </span></span><span dir=LTR></span></li></ul>
 </p>
   </td>
