@@ -228,7 +228,11 @@ Helping hardware team and drawing the layout on the board.</span></span><span di
   none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
     <p class=MsoListParagraph style='line-height:19.15pt;background:white'>&nbsp;
-
+    <ul type=disc> 
+    <li> Fixed the multi-threading issue . Now, all the threads are running including AI path calculation thread. The game is functional with 1 Pac-Man, 1 Ghost and 1 AI ghost.</li>
+    <li> Basic setup for game states and conditions has been made </li>
+    <li> Implemented the game conditions for start, pause and reset buttons </li>
+    </ul>
    </p>
   </td>
  </tr>
