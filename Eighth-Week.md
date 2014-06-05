@@ -295,8 +295,12 @@ Helping hardware team and drawing the layout on the board.</span></span><span di
   white'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'><ul type=disc> 
 <li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
        white'><span style='font-size:12.0pt;font-family:Symbol;
-  color:#333333'><span style='font:7.0pt "Times New Roman"'>Helping hardware team and drawing the layout on the board and sticking the leds on the board according to the layout and indexes.
-  </span></span><span dir=LTR></span></li></ul>
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>Drawing LED layout on white board.
+  </span></span><span dir=LTR></span></li>
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:Symbol;
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>Updating layout connection according to technical group's requirement.</span></span><span dir=LTR></span></li>
+</ul>
 </p>
   </td>
  </tr>
