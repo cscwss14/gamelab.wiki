@@ -130,10 +130,11 @@ ul
   
   <p class=MsoNormal style='margin-left:.5in;line-height:19.15pt;background:
   white'>
+<ul type=disc> 
 <li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
        white'><span style='font-size:12.0pt;font-family:Symbol;
   color:#333333'><span style='font:7.0pt "Times New Roman"'>
-  </span></span><span dir=LTR></span>Install networkx using this:<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;sudo apt-get install python-networkx</li>
+  </span></span><span dir=LTR></span>Install networkx using this:<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;sudo apt-get install python-networkx</li></ul>
 </p>
   </td>
  </tr>
@@ -199,8 +200,20 @@ ul
   padding:0in 5.4pt 0in 5.4pt'>
 
  <p class=MsoListParagraphCxSpLast style='margin-left:17.1pt;text-align:justify;
-  line-height:19.15pt;background:white'><b><span style='font-size:12.0pt;
-  font-family:"Times New Roman","serif";color:black'>&nbsp;</span></b></p>
+  line-height:19.15pt;background:white'>
+<ul type=disc> 
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:Symbol;
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>I helped the hardware team to create the layout on the board and stick the leds on the board according to the layout.
+  </span></span><span dir=LTR></span></li>
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:Symbol;
+  color:#333333'><span style='font:7.0pt "Times New Roman"'> Doing interviews, observing interviewees while playing the game, asking them about the game commands.
+  </span></span><span dir=LTR></span></li><li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:Symbol;
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>Updating the wiki.
+  </span></span><span dir=LTR></span></li>
+</ul></p>
   </td>
  </tr>
  <tr>
