@@ -282,7 +282,12 @@ ul
   font-family:"Times New Roman","serif";color:black'> or <span
   class=apple-converted-space><span style='background:white'>&nbsp;</span></span><span
   style='background:white'>1 Yellow Gamepad for Pacman</span> &amp; <span
-  style='background:white'>1 Red Gamepad for Ghost player</span></span></b></p>
+  style='background:white'>1 Red Gamepad for Ghost player</span></span></b>
+<b><span style='font-size:12.0pt;line-height:115%;
+  font-family:"Times New Roman","serif";color:black'> or <span
+  class=apple-converted-space><span style='background:white'>&nbsp;</span></span><span
+  style='background:white'>2 Classic Joystick </span> 
+</p>
   <p class=MsoNormal><b><span style='font-size:12.0pt;line-height:115%;
   font-family:"Times New Roman","serif";color:black'>&nbsp;</span></b></p>
   </td>
