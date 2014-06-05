@@ -245,15 +245,15 @@ ul
   <td width=103 valign=top style='width:77.4pt;border:solid windowtext 1.0pt;
   border-top:none;padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><b><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>&nbsp;</span></b></p>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'><b><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>Sunny</span></b></p>
   </td>
   <td width=888 valign=top style='width:666.35pt;border-top:none;border-left:
   none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-left:17.1pt;line-height:19.15pt;background:
-  white'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>&nbsp;</span></p>
+  white'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>
+Helping hardware team and drawing the layout on the board and sticking the leds on the board according to the layout and indexes.
+</span></p>
   </td>
  </tr>
  <tr>
@@ -296,7 +296,9 @@ ul
   none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
    <p class=MsoNormal style='margin-top:0in;margin-right:0in;margin-bottom:0in;
-  margin-left:17.1pt;margin-bottom:.0001pt;line-height:12.0pt;background:white'><span
+  margin-left:17.1pt;margin-bottom:.0001pt;line-height:12.0pt;background:white'>
+Helping hardware team and drawing the layout on the board and sticking the leds on the board according to the layout and indexes.
+<span
   style='color:black'>&nbsp;</span></p>
   </td>
  </tr>
