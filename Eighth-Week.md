@@ -165,8 +165,21 @@ ul
  <td width=888 valign=top style='width:666.35pt;border-top:none;border-left:
   none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
-
-      <p class=MsoListParagraph style='line-height:19.15pt;background:white'>&nbsp;
+      <p class=MsoListParagraph style='line-height:19.15pt;background:white'>
+<ul type=disc> 
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:Symbol;
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>Part of our project, we need to split up our LPD8006 LED strips so we can spread out the LEDs. So I split the joints where the strips we ordered 
+were joined together according to the layout.
+  </span></span><span dir=LTR></span></li>
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:Symbol;
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>Split in total 314 LEDs. 6 LEDs remained.</span></span><span dir=LTR></span></li>
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:Symbol;
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>
+Helping hardware team and drawing the layout on the board.</span></span><span dir=LTR></span></li>
+</ul>
    </p>
   </td>
    
