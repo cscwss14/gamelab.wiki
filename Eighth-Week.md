@@ -345,8 +345,12 @@ Helping hardware team and drawing the layout on the board.</span></span><span di
   margin-left:17.1pt;margin-bottom:.0001pt;line-height:12.0pt;background:white'>
 <li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
        white'><span style='font-size:12.0pt;font-family:Symbol;
-  color:#333333'><span style='font:7.0pt "Times New Roman"'>Assisting hardware team and creating the layout on the board and sticking the leds on the board according to the layout and indexes.
-  </span></span><span dir=LTR></span></li></ul>
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>Drawing LED layout on the white board.
+  </span></span><span dir=LTR></span></li>
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:Symbol;
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>Putting the strips that are cut on the drawn white board to make sure they can be connected.</span></span><span dir=LTR></span></li>
+</ul>
 <span style='color:black'>&nbsp;</span></p>
   </td>
  </tr>
