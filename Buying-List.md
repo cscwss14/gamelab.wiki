@@ -288,8 +288,6 @@ ul
   class=apple-converted-space><span style='background:white'></span></span><span
   style='background:white'>2 Classic Joysticks</span> 
 </p>
-  <p class=MsoNormal><b><span style='font-size:12.0pt;line-height:115%;
-  font-family:"Times New Roman","serif";color:black'>&nbsp;</span></b></p>
   </td>
   <td width=331 valign=top style='width:247.95pt;border-top:none;border-left:
   none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
