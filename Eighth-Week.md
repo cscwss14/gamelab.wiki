@@ -204,12 +204,11 @@ ul
 <ul type=disc> 
 <li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
        white'><span style='font-size:12.0pt;font-family:Symbol;
-  color:#333333'><span style='font:7.0pt "Times New Roman"'>I helped the hardware team to create the layout on the board and stick the leds on the board according to the layout.
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>I helped hardware team to create the layout on the board and stick the leds on the board according to the layout.
   </span></span><span dir=LTR></span></li>
 <li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
        white'><span style='font-size:12.0pt;font-family:Symbol;
-  color:#333333'><span style='font:7.0pt "Times New Roman"'> Doing interviews, observing interviewees while playing the game, asking them about the game commands.
-  </span></span><span dir=LTR></span></li><li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+  color:#333333'><span style='font:7.0pt "Times New Roman"'> Doing interviews, observing interviewees while playing the game, asking them about all new game commands like starting, pausing , boosts, blinking, resetting.</span></span><span dir=LTR></span></li><li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
        white'><span style='font-size:12.0pt;font-family:Symbol;
   color:#333333'><span style='font:7.0pt "Times New Roman"'>Updating the wiki.
   </span></span><span dir=LTR></span></li>
@@ -229,7 +228,17 @@ ul
   padding:0in 5.4pt 0in 5.4pt'>
 
   <p class=MsoNormal style='margin-top:11.25pt;margin-right:0in;margin-bottom:
-  11.25pt;margin-left:0in;line-height:19.15pt;background:white'>&nbsp;</p>
+  11.25pt;margin-left:0in;line-height:19.15pt;background:white'>
+<ul type=disc> 
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:Symbol;
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>Implementing all new game commands like starting, terminating, boosts, blinking, resetting etc. to prototype to make it a complete game.
+  </span></span><span dir=LTR></span></li>
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:Symbol;
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>Thinking about ways to make prototype better according to user interviews to improve design
+  </span></span><span dir=LTR></span></li></ul>
+</p>
   </td>
  </tr>
  <tr>
