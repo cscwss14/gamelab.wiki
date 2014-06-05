@@ -305,6 +305,10 @@ ul
   style='font-size:12.0pt;line-height:115%;font-family:"Times New Roman","serif"'><a
   href="http://www.ebay.de/itm/N64-Nintendo-64-ORIGINAL-Controller-rot-red-Joypad-Kontroller-Game-Pad-/221424288092?%20%20pt=PC_Viedeospielzubeh%C3%B6r&amp;hash=item338dea815c">Link
   9(Red Gamepad)</a></span></p>
+ <p class=MsoNormal align=center style='text-align:center'><span
+  style='font-size:12.0pt;line-height:115%;font-family:"Times New Roman","serif"'><a
+  href="http://www.ebay.de/itm/USB-NES-Classic-Controller-Joypad-Gamepad-Joystick-fur-Nintendo-PC-Mac-neu-/191116136130?pt=PC_Viedeospielzubeh%C3%B6r&hash=item2c7f68cec2">Link
+  10(Classic Joystick)</a></span></p>
   </td>
  </tr>
  <tr>
