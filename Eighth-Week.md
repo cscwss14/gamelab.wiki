@@ -144,6 +144,12 @@ ul
   color:#333333'><span style='font:7.0pt "Times New Roman"'>
   </span></span><span dir=LTR></span>Concerns:  BeagleBoneBlack is unable to detect a joystick at run time,need to reboot if the joystick is disconnected, No such issues in Raspberry Pi. The AI ghost also works fine on raspberry pi though.  </li>
 
+
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:Symbol;
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>
+  </span></span><span dir=LTR></span>Cleaned up the code a lot, checking boundary conditions  </li>
+
 </ul>
 </p>
   </td>
