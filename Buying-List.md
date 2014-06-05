@@ -283,6 +283,10 @@ ul
   style='background:white'>1 Red Gamepad for Ghost player</span></span></b>
 <b><span style='font-size:12.0pt;line-height:115%;
   font-family:"Times New Roman","serif";color:black'> 
+<span style='font-size:12.0pt;line-height:115%;
+  font-family:"Times New Roman","serif";color:black'> <br>or <br><span
+  class=apple-converted-space><span style='background:white'></span></span><span
+  style='background:white'>2 Classic Joysticks</span> 
 </p>
   <p class=MsoNormal><b><span style='font-size:12.0pt;line-height:115%;
   font-family:"Times New Roman","serif";color:black'>&nbsp;</span></b></p>
