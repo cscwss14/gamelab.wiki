@@ -135,7 +135,7 @@ ul
 <li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
        white'><span style='font-size:12.0pt;font-family:Symbol;
   color:#333333'><span style='font:7.0pt "Times New Roman"'>
-  </span></span><span dir=LTR></span>Install networkx using this:<br>sudo apt-get install python-networkx</li>
+  </span></span><span dir=LTR></span>Install networkx using this:<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;sudo apt-get install python-networkx</li>
 </p>
   </td>
  </tr>
