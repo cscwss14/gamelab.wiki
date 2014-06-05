@@ -251,9 +251,12 @@ ul
   none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-left:17.1pt;line-height:19.15pt;background:
-  white'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>
-Helping hardware team and drawing the layout on the board and sticking the leds on the board according to the layout and indexes.
-</span></p>
+  white'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'><ul type=disc> 
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:Symbol;
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>Helping hardware team and drawing the layout on the board and sticking the leds on the board according to the layout and indexes.
+  </span></span><span dir=LTR></span></li></ul>
+</p>
   </td>
  </tr>
  <tr>
@@ -295,9 +298,11 @@ Helping hardware team and drawing the layout on the board and sticking the leds 
   padding:0in 5.4pt 0in 5.4pt'>
    <p class=MsoNormal style='margin-top:0in;margin-right:0in;margin-bottom:0in;
   margin-left:17.1pt;margin-bottom:.0001pt;line-height:12.0pt;background:white'>
-Assisting hardware team and creating the layout on the board and sticking the leds on the board according to the layout and indexes.
-<span
-  style='color:black'>&nbsp;</span></p>
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:Symbol;
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>Assisting hardware team and creating the layout on the board and sticking the leds on the board according to the layout and indexes.
+  </span></span><span dir=LTR></span></li></ul>
+<span style='color:black'>&nbsp;</span></p>
   </td>
  </tr>
 <!--
