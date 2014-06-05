@@ -134,7 +134,7 @@ ul
 <li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
        white'><span style='font-size:12.0pt;font-family:Symbol;
   color:#333333'><span style='font:7.0pt "Times New Roman"'>
-  </span></span><span dir=LTR></span>Install networkx using this:<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;sudo apt-get install python-networkx</li></ul>
+  </span></span><span dir=LTR></span>Install networkx using this:<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;sudo apt-get install python-networkx.</li></ul>
 </p>
   </td>
  </tr>
@@ -151,7 +151,19 @@ ul
   padding:0in 5.4pt 0in 5.4pt'>
 
   <p class=MsoNormal style='margin-left:17.1pt;line-height:19.15pt;background:
-  white'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>&nbsp;</span></p>
+  white'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>
+<ul type=disc> 
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:Symbol;
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>
+  </span></span><span dir=LTR></span>Working with hardware team, drawing the layout on a board and organizing the pieces of led strips in the right places.</li>
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:Symbol;
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>
+  </span></span><span dir=LTR></span>Doing some evaluation with users, getting feedback about the game commands and new changes we made after the second DIA cycle.</li>
+</ul>
+
+</span></p>
   </td>
  </tr>
  <tr>
