@@ -19,3 +19,4 @@
 * [Game Objects](https://github.com/cscwss14/gamelab/wiki/Selected-LED-Colors)
 * [Game Commands](https://github.com/cscwss14/gamelab/wiki/Game-commands)
 * [Joystick Manual](https://github.com/cscwss14/gamelab/wiki/Joystick-Manual-(User-guide))
+* [Third Evaluation](https://github.com/cscwss14/gamelab/wiki/Third-evaluation)
