@@ -3,7 +3,7 @@ We have decided on the game objects and their colors and intensities.
 In our game "Pacman", we have six game objects as following:
 * one Pacman
 * one Ghost 
-* one Artificial Ghost
+* two Artificial Ghosts
 * 304 Beans(also called pac-dots)
 * Four Special Beans( which increases the Pacman character speed.
 * Collected beans(eaten beans by pacman).
@@ -189,7 +189,7 @@ ul
   border-top:none;padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal><b><span style='font-size:12.0pt;line-height:115%;
   font-family:"Times New Roman","serif";color:black;background:white'>Artificial
-  ghost</span></b></p>
+  ghosts</span></b></p>
   </td>
   <td width=270 valign=top style='width:202.5pt;border-top:none;border-left:
   none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
@@ -199,12 +199,19 @@ ul
   href="http://www.color-hex.com/color/dd7602">Orange</a> </span></b><b><span
   style='font-size:12.0pt;line-height:115%;font-family:"Times New Roman","serif"'>with
   maximum intensity</span></b></p>
+ <p class=MsoNormal><b><span style='font-size:12.0pt;line-height:115%;
+  font-family:"Times New Roman","serif";color:black'><a
+  href="http://www.color-hex.com/color/dd7602">Pink</a> </span></b><b><span
+  style='font-size:12.0pt;line-height:115%;font-family:"Times New Roman","serif"'>with
+  maximum intensity</span></b></p>
   </td>
   <td width=576 valign=top style='width:432.35pt;border-top:none;border-left:
   none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal align=center style='text-align:center'>led.fill RGB(221, 118
   , 2) &amp;  led.SetMasterBrightness(1.0).</p>
+<p class=MsoNormal align=center style='text-align:center'>led.fill RGB(174, 13
+  , 155) &amp;  led.SetMasterBrightness(1.0).</p>
   </td>
  </tr>
  <tr>
@@ -281,5 +288,4 @@ ul
 </body>
 
 </html>
-
 
