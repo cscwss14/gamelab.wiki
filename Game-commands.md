@@ -8,7 +8,7 @@ if  (user presses START button)
 
      Wait 2 seconds   
 
-     Flash the Pac-man and Ghosts 5 times 
+     Flash the Pac-man and Ghosts 2 times 
 
      Start original pac-man sound
         
@@ -38,13 +38,13 @@ if (the user presses start button again after pause)
 
 if ( one of the users presses Reset button and hold it for two seconds ) 
  
-     Start flashing some leds(middle section of layout) five times
+     Start flashing some leds(middle section of layout) two times
 
      Turn on all leds(in the same time) 
 
      Wait 2 seconds  
 
-     Start Flashing the Pac-man and Ghosts 5 times 
+     Start Flashing the Pac-man and Ghosts 2 times 
 
      Start original pac-man sound (initial state)
 
@@ -54,7 +54,7 @@ if ( one of the users presses Reset button and hold it for two seconds )
 
 if ( one of the users presses Stop button and hold it for one seconds )   
 
-     Start Flashing some leds( middle section of layout) for  five times
+     Start Flashing some leds( middle section of layout) for  two times
 
      Turn off all leds (in the same time) 
 
