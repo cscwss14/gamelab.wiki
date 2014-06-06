@@ -187,6 +187,9 @@ ul
  <tr>
   <td width=145 valign=top style='width:108.9pt;border:solid windowtext 1.0pt;
   border-top:none;padding:0in 5.4pt 0in 5.4pt'>
+
+<p class=MsoNormal><b><span style='font-size:12.0pt;line-height:115%;
+  font-family:"Times New Roman","serif";color:black;background:white'>&nbsp;</span></b></p>
   <p class=MsoNormal><b><span style='font-size:12.0pt;line-height:115%;
   font-family:"Times New Roman","serif";color:black;background:white'>Artificial
   ghosts</span></b></p>
