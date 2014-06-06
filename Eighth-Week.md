@@ -329,7 +329,7 @@ Helping hardware team and drawing the layout on the board.</span></span><span di
 <li>Corrected the old Layout where odd numbered LED are present in some places.(This required 10 more LED's)</li>
 <li>Wrote the complete new json file for the new layout too.(Updated in the Github)</li>
 <li>Previuosly worked with cutting the LED strips to requried number.</li>
-<li>Also tried to see how the Layout looks like in the wh
+<li>Also tried to see how the Layout looks like in the white board.</li>
 
   </td>
  </tr>
