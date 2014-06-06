@@ -42,6 +42,8 @@ if ( one of the users presses Reset button )
 
      Switch off all Leds
 
+     Wait 2 seconds  
+
      Turn on all leds(in the same time) 
 
      Wait 2 seconds  
