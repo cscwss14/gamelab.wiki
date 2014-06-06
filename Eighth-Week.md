@@ -338,6 +338,11 @@ Helping hardware team and drawing the layout on the board.</span></span><span di
   <td width=888 valign=top style='width:666.35pt;border-top:none;border-left:
   none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
+<li> Cutting off the LED strips as per the layout design (even combinations of LEds and accommodating for faulty LED connections) and labelling the strips for layout to be evenly set up</li>
+    <li> Helping hardware team and drawing the layout on the board. </li>
+    <li> Implemented the A-star algorithm for the Manhattan Heuristic and found it to be working properly for the AI shost </li>
+<li> Made the time calculations for each of the testing algorithms i.e. Dijkstra's algorithm and A-star algorithm using the Euclidean and Manhattan Heuristics </li>
+<li> Looked into the issue with Beaglebone black with the disconnect of Joystick. Searched for solution using System interrupts.</li>
   </td>
  </tr>
  <tr>
