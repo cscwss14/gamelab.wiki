@@ -38,7 +38,7 @@ if (the user presses start button again after pause)
 
 if ( one of the users presses Reset button and hold it for two seconds ) 
  
-     Start flashing some leds(safe home section) five times
+     Start flashing some leds(middle section of layout) five times
 
      Turn on all leds(in the same time) 
 
@@ -54,7 +54,7 @@ if ( one of the users presses Reset button and hold it for two seconds )
 
 if ( one of the users presses Stop button and hold it for one seconds )   
 
-     Start Flashing some leds(safe home section) for  five times
+     Start Flashing some leds( middle section of layout) for  five times
 
      Turn off all leds (in the same time) 
 
