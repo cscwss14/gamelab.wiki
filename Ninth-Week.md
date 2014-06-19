@@ -6,7 +6,7 @@
 <style>r
 <!--
  /* Font Definitions */
- @font-face
+ @font-facee
 	{font-family:Wingdings;
 	panose-1:5 0 0 0 0 0 0 0 0 0;}
 @font-face
@@ -145,7 +145,7 @@ ul
   padding:0in 5.4pt 0in 5.4pt'>
 
   <p class=MsoNormal style='margin-left:17.1pt;line-height:19.15pt;background:
-  white'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>
+  white'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>Discussing with technical team about game objects and commands, making modifications during the implementation.
 </span></p>
   </td>
  </tr>
@@ -223,7 +223,8 @@ ul
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-left:17.1pt;line-height:19.15pt;background:
   white'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>
-</p>
+Implementing most of the soldering of LED connections.
+</p></span>
   </td>
  </tr>
  <tr>
