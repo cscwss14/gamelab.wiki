@@ -3,7 +3,7 @@
 <head>
 <meta http-equiv=Content-Type content="text/html; charset=windows-1252">
 <meta name=Generator content="MW 2 (filtered)">
-<style>
+<style>r
 <!--
  /* Font Definitions */
  @font-face
@@ -137,8 +137,6 @@ ul
  <tr>
   <td width=103 valign=top style='width:77.4pt;border:solid windowtext 1.0pt;
   border-top:none;padding:0in 5.4pt 0in 5.4pt'>
- <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><b><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>&nbsp;</span></b></p>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'><b><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>Eliza</span></b></p>
   </td>
@@ -169,8 +167,6 @@ ul
   <td width=103 valign=top style='width:77.4pt;border:solid windowtext 1.0pt;
   border-top:none;padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><b><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>&nbsp;</span></b></p>
- <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'><b><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>Raj</span></b></p>
   </td>
   <td width=888 valign=top style='width:666.35pt;border-top:none;border-left:
@@ -198,8 +194,7 @@ ul
 <ul type=disc> 
 <li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
        white'><span style='font-size:12.0pt;font-family:Symbol;
-  color:#333333'><span style='font:7.0pt "Times New Roman"'>I.
-  </span></span><span dir=LTR></span></li>
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>I helped hardware team in organizing the pieces of led strips according to the modified layout and sticking them on the right places , now we are looking for new board to transfer this layout on that board to see if everything works there and make small changes if needed. </span></span><span dir=LTR></span></li>
 </ul></p>
   </td>
  </tr>
