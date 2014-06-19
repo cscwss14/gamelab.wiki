@@ -130,7 +130,15 @@ ul
   
   <p class=MsoNormal style='margin-left:.5in;line-height:19.15pt;background:
   white'>
-
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:Symbol;
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>Implemented the second AI ghost, the code is committed in the repository for BeagleBone: [Here](https://github.com/cscwss14/gamelabBBB) </span></span><span dir=LTR></span></li>
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:Symbol;
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>Cleaned up the code for better handling of second player  </span></span><span dir=LTR></span></li>
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:Symbol;
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>Worked on improvement and optimization of some loops and comparisons in the game code </span></span><span dir=LTR></span></li>
 </p>
   </td>
  </tr>
