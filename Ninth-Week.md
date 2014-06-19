@@ -150,7 +150,6 @@ ul
 <li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
        white'><span style='font-size:12.0pt;font-family:Symbol;
   color:#333333'><span style='font:7.0pt "Times New Roman"'>Helping hardware team and organizing the pieces of led strips according to the modified layout and sticking them on the right places.</span></span><span dir=LTR></span></li>
-<ul type=disc> 
 <li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
        white'><span style='font-size:12.0pt;font-family:Symbol;
   color:#333333'><span style='font:7.0pt "Times New Roman"'>Discussing with technical team about game objects and commands, making modifications during the implementation.</span></span><span dir=LTR></span>
@@ -248,9 +247,11 @@ ul
   none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-left:17.1pt;line-height:19.15pt;background:
-  white'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>
-Implementing most of the soldering of LED connections.
-</p></span>
+  white'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'><ul type=disc> 
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:Symbol;
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>Implementing most of the soldering of LED connections.</span></span><span dir=LTR></span>
+</p></span></li></ul>
   </td>
  </tr>
  <tr>
