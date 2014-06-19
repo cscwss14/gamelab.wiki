@@ -145,8 +145,16 @@ ul
   padding:0in 5.4pt 0in 5.4pt'>
 
   <p class=MsoNormal style='margin-left:17.1pt;line-height:19.15pt;background:
-  white'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>Discussing with technical team about game objects and commands, making modifications during the implementation.
-</span></p>
+  white'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>
+<ul type=disc> 
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:Symbol;
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>Helping hardware team and organizing the pieces of led strips according to the modified layout and sticking them on the right places.</span></span><span dir=LTR></span></li>
+<ul type=disc> 
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:Symbol;
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>Discussing with technical team about game objects and commands, making modifications during the implementation.</span></span><span dir=LTR></span>
+</span></p></li></ul>
   </td>
  </tr>
  <tr>
@@ -192,7 +200,18 @@ ul
  <p class=MsoListParagraphCxSpLast style='margin-left:17.1pt;text-align:justify;
   line-height:19.15pt;background:white'>
 <span style='font-size:12.0pt;font-family:Symbol;
-  color:#333333'><span style='font:7.0pt "Times New Roman"'>I helped hardware team in organizing the pieces of led strips according to the modified layout and sticking them on the right places , now we are looking for new board to transfer this layout on that board to see if everything works there and make small changes if needed. </span></span><span dir=LTR></span>
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>
+<ul type=disc> 
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:Symbol;
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>I helped hardware team in organizing the pieces of led strips according to the modified layout and sticking them on the right places , now we are looking for new board to transfer this layout on that board to see if everything works there and make small changes if needed.</span></span><span dir=LTR></span></li>
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:Symbol;
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>I Discussed with technical team about game objects and commands and we made some modifications.</span></span><span dir=LTR></span></li>
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:Symbol;
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>Updating the wiki.</span></span><span dir=LTR></span></li></ul>
+ </span></span><span dir=LTR></span>
 </ul></p>
   </td>
  </tr>
@@ -208,7 +227,14 @@ ul
 
   <p class=MsoNormal style='margin-top:11.25pt;margin-right:0in;margin-bottom:
   11.25pt;margin-left:0in;line-height:19.15pt;background:white'>
-
+<ul type=disc> 
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:Symbol;
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>Improved the prototype.
+  </span></span><span dir=LTR></span></li>
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:Symbol;
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>Committed the changes to github and learned more about gitbash with this.  </span></span><span dir=LTR></span></li></ul>
 </p>
   </td>
  </tr>
