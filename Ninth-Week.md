@@ -5,7 +5,7 @@
 <meta name=Generator content="MW 2 (filtered)">
 <style>r
 <!--
- /* Font Definitions */
+ /* Font Definitions */s
  @font-facee
 	{font-family:Wingdings;
 	panose-1:5 0 0 0 0 0 0 0 0 0;}
@@ -168,6 +168,11 @@ ul
   none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
       <p class=MsoListParagraph style='line-height:19.15pt;background:white'>
+<ul type=disc> 
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:Symbol;
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>Done the soldering part.</span></span><span dir=LTR></span>
+</p></span></li></ul>
    </p>
   </td>
    
