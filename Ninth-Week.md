@@ -191,10 +191,8 @@ ul
 
  <p class=MsoListParagraphCxSpLast style='margin-left:17.1pt;text-align:justify;
   line-height:19.15pt;background:white'>
-<ul type=disc> 
-<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
-       white'><span style='font-size:12.0pt;font-family:Symbol;
-  color:#333333'><span style='font:7.0pt "Times New Roman"'>I helped hardware team in organizing the pieces of led strips according to the modified layout and sticking them on the right places , now we are looking for new board to transfer this layout on that board to see if everything works there and make small changes if needed. </span></span><span dir=LTR></span></li>
+<span style='font-size:12.0pt;font-family:Symbol;
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>I helped hardware team in organizing the pieces of led strips according to the modified layout and sticking them on the right places , now we are looking for new board to transfer this layout on that board to see if everything works there and make small changes if needed. </span></span><span dir=LTR></span>
 </ul></p>
   </td>
  </tr>
