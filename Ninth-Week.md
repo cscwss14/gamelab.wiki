@@ -195,7 +195,11 @@ ul
   none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
     <p class=MsoListParagraph style='line-height:19.15pt;background:white'>&nbsp;
-    
+    <ul type=disc>
+    <li>Implemented the stop feature</li>
+    <li>Merged the multiple-AI ghosts into the latest code</li>
+    <li>Integrated the code for varying intensities and tested it.</li>
+    </ul>
    </p>
   </td>
  </tr>
