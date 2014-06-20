@@ -302,6 +302,13 @@ ul
   none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
 
+<li>Did part of the soldering job for the LEDs.</li>
+<li>Implemented the code for the varying intensities of the LEDs for the different game components as per the game design and action plan</li>
+<li>Implemented the code for the Special Beans and the interaction of PACMAN with the beans i.e. the speed up of the PACMAN</li>
+<li>Implemented the code for the STOP button action for the joystick</li>
+<li>Implemented the code for the Winning condition and the loosing condition for the PACMAN and handling events for these conditions</li>
+<li>Worked on the code for detection and further resolution of the game action for having one player and one AI ghost or two AI ghosts in absence of second player</li>
+
   </td>
  </tr>
  <tr>
