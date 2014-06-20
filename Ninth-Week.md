@@ -11,7 +11,7 @@
 	panose-1:5 0 0 0 0 0 0 0 0 0;}
 @font-face
 	{font-family:"Cambria Math";
-	panose-1:2 4 5 3 5 4 6 3 2 4;}
+	panose-1:2 4 5 3 5 4 6 3 2 4;}sunny
 @font-face
 	{font-family:Calibri;
 	panose-1:2 15 5 2 2 2 4 3 2 4;}
@@ -284,7 +284,7 @@ ul
   white'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'><ul type=disc> 
 <li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
        white'><span style='font-size:12.0pt;font-family:Symbol;
-  color:#333333'><span style='font:7.0pt "Times New Roman"'>Implementing 75% of the soldering of LED connections with assitant of Yibin.</span></span><span dir=LTR></span>
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>Implemented soldering of most of the connections with assistance of Sunny and other connections were implemented  by Vignesh and Hasan.</span></span><span dir=LTR></span>
 </p></span></li></ul>
   </td>
  </tr>
