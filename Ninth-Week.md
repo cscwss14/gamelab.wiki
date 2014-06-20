@@ -312,6 +312,7 @@ ul
 <li>Implemented the code for the STOP button action for the joystick</li>
 <li>Implemented the code for the Winning condition and the loosing condition for the PACMAN and handling events for these conditions</li>
 <li>Worked on the code for detection and further resolution of the game action for having one player and one AI ghost or two AI ghosts in absence of second player</li>
+<li>Completed a broader review of the AI algorithms for their efficiency for 20 trials </li>
 
   </td>
  </tr>
