@@ -3,7 +3,7 @@
 <head>
 <meta http-equiv=Content-Type content="text/html; charset=windows-1252">
 <meta name=Generator content="MW 2 (filsunnytered)">
-<style>r
+<style>ryi
 <!--
  /* Font Definitions */s
  @font-faceeank
@@ -349,7 +349,7 @@ ul
 <ul type=disc> 
 <li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
        white'><span style='font-size:12.0pt;font-family:Symbol;
-  color:#333333'><span style='font:7.0pt "Times New Roman"'>Implementing 75% of the soldering of LED connections with assitant of Sunny.</span></span><span dir=LTR></span></li>
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>Implemented soldering of most of the connections with assistance of Sunny and other connections were implemented  by Vignesh and Hasan.</span></span><span dir=LTR></span></li>
 <li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
        white'><span style='font-size:12.0pt;font-family:Symbol;
   color:#333333'><span style='font:7.0pt "Times New Roman"'> Help the technical team check the connections after finishing the soldering.</span></span><span dir=LTR></span></li></ul>
