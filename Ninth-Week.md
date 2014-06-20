@@ -285,8 +285,10 @@ ul
   padding:0in 5.4pt 0in 5.4pt'>
 
 
-<li> Corrected the old Layout where odd numbered LED are present in some places.(This required 10 more LED's)</li>
-
+<li>Improvised the code for coin collections.</li>
+<li>Soldered the LEDs last week and have to stick them on the new plywood.</li>
+<li>It was tested upto 105 LEDs were working fine with power and got to test furthur this week.</li>
+<li>Should also work on some soldering joints to prevent short circuit and also may reduce the length of wires used.</li>
   </td>
  </tr>
  <tr>
