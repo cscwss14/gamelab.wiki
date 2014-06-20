@@ -284,6 +284,9 @@ ul
   none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
 
+
+<li> Corrected the old Layout where odd numbered LED are present in some places.(This required 10 more LED's)</li>
+
   </td>
  </tr>
  <tr>
