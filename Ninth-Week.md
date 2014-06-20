@@ -198,9 +198,8 @@ ul
   <td width=888 valign=top style='width:666.35pt;border-top:none;border-left:
   none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
-    <p class=MsoListParagraph style='line-height:19.15pt;background:white'>&nbsp;
-    <ul type=disc>
-<ul type=disc> 
+    <p class=MsoListParagraph style='line-height:19.15pt;background:white'>
+    <ul type=disc> 
 <li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
        white'><span style='font-size:12.0pt;font-family:Symbol;
   color:#333333'><span style='font:7.0pt "Times New Roman"'>Implemented the stop feature.</span></span><span dir=LTR></span></li>
