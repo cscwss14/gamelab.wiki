@@ -284,7 +284,7 @@ ul
   white'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'><ul type=disc> 
 <li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
        white'><span style='font-size:12.0pt;font-family:Symbol;
-  color:#333333'><span style='font:7.0pt "Times New Roman"'>Implemented soldering of most of the connections with assistance of Sunny and other connections were implemented  by Vignesh and Hasan.</span></span><span dir=LTR></span>
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>Implemented soldering of most of the connections with assistance of Yibin and other connections were implemented  by Vignesh and Hasan.</span></span><span dir=LTR></span>
 </p></span></li></ul>
   </td>
  </tr>
