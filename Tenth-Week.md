@@ -186,6 +186,11 @@ ul
   none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
     <p class=MsoListParagraph style='line-height:19.15pt;background:white'>
+    <ul type=disc>
+    <li>Implemented the Mulitplayer /Single player mode detection </li>
+    <li> When the second joystick is not present or the second player has not pressed 'Start' after the first player is ready, then the game will be played with a single player (Pacman) and three AI Ghosts.</li>
+    <li> When the second joystick is present and the second player has pressed 'Start' after the first player has pressed 'Start' within 3 seconds, then the game will be played by two players (Pacman and Ghost) and two AI Ghosts.
+    </ul>
     </p>
   </td>
  </tr>
