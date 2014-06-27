@@ -232,8 +232,6 @@ ul
  <tr>
   <td width=103 valign=top style='width:77.4pt;border:solid windowtext 1.0pt;
   border-top:none;padding:0in 5.4pt 0in 5.4pt'>
-<p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><b><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>&nbsp;</span></b></p>
     <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'><b><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>Selin</span></b></p>
   </td>
@@ -246,8 +244,7 @@ ul
 <ul type=disc> 
 <li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
        white'><span style='font-size:12.0pt;font-family:Symbol;
-  color:#333333'><span style='font:7.0pt "Times New Roman"'>Discussed with others about the structure of project report.</span></span><span dir=LTR></span></li></ul>
-</p>
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>Discussed with others about the structure of project report.</span></span></li></ul></p>
   </td>
  </tr>
  <tr>
@@ -316,7 +313,7 @@ ul
 <ul type=disc> 
 <li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
        white'><span style='font-size:12.0pt;font-family:Symbol;
-  color:#333333'><span style='font:7.0pt "Times New Roman"'>Thinking about the main structure of project report.</span></span><span dir=LTR></span></li>
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>Thinking about the main structure of report.</span></span><span dir=LTR></span></li>
 </p>
   </td>
  </tr>
