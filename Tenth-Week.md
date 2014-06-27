@@ -156,7 +156,13 @@ ul
 
   <p class=MsoNormal style='margin-left:17.1pt;line-height:19.15pt;background:
   white'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>
-
+<ul type=disc> 
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:Symbol;
+  color:#333333'><span style='font:7.0pt "Times New Roman"'> Discussing about the project report structure and working on the report.</span></span><span dir=LTR></span></li></ul>
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:Symbol;
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>Discussing about the final evaluation.</span></span><span dir=LTR></span></li>
   </td>
  </tr>
  <tr>
@@ -210,6 +216,16 @@ ul
   line-height:19.15pt;background:white'>
 <span style='font-size:12.0pt;font-family:Symbol;
   color:#333333'><span style='font:7.0pt "Times New Roman"'>
+<ul type=disc> 
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:Symbol;
+  color:#333333'><span style='font:7.0pt "Times New Roman"'> We talked about the main structure of project report and worked on design cycle section of the report.</span></span><span dir=LTR></span></li>
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:Symbol;
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>Discussing about the final evaluation to make a user study between team members and some other users.</span></span><span dir=LTR></span></li>
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:Symbol;
+  color:#333333'><span style='font:7.0pt "Times New Roman"'> Updating the wiki.</span></span><span dir=LTR></ul></span></li>
 </p>
   </td>
  </tr>
@@ -227,7 +243,10 @@ ul
 
   <p class=MsoNormal style='margin-top:11.25pt;margin-right:0in;margin-bottom:
   11.25pt;margin-left:0in;line-height:19.15pt;background:white'>
-
+<ul type=disc> 
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:Symbol;
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>Discussed with others about the structure of project report.</span></span><span dir=LTR></span></li></ul>
 </p>
   </td>
  </tr>
@@ -242,6 +261,10 @@ ul
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-left:17.1pt;line-height:19.15pt;background:
   white'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'> 
+<ul type=disc> 
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:Symbol;
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>Thinking about the main structure of project report.</span></span><span dir=LTR></span></li></ul>
 </p>
 
   </td>
@@ -290,7 +313,10 @@ ul
   padding:0in 5.4pt 0in 5.4pt'>
    <p class=MsoNormal style='margin-top:0in;margin-right:0in;margin-bottom:0in;
   margin-left:17.1pt;margin-bottom:.0001pt;line-height:12.0pt;background:white'>
-
+<ul type=disc> 
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:Symbol;
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>Thinking about the main structure of project report.</span></span><span dir=LTR></span></li>
 </p>
   </td>
  </tr>
