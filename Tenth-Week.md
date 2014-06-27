@@ -293,6 +293,10 @@ ul
   <td width=888 valign=top style='width:666.35pt;border-top:none;border-left:
   none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
+<li>Worked on the event detection of the second joystick and the activation/deactivation of the second player depending on the second joystick activation i.e. the second player </li>
+    <li> Measured and marked the alignment and layout of the actual layout of the circuit for LED on Plyboard</li>
+    <li> Drilled holes at the respective places for the wire insertion and work at about 60% is done. Rest will be completed today along with the final wiring.</li>
+<li>Tested out the layout on the sample board to see the activation of lights using the different power sources of beagle board and the external SMPS</li>
 
   </td>
  </tr>
