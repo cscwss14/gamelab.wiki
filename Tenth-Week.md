@@ -314,14 +314,13 @@ ul
 </p>
   </td>
  </tr>
-<!--
 <tr style='height:18.6pt'>
   <td width=103 valign=top style='width:77.4pt;border:solid windowtext 1.0pt;
   border-top:none;padding:0in 5.4pt 0in 5.4pt;height:18.6pt'>
 <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'><b><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>&nbsp;</span></b></p>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><b><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>Presentation</span></b></p>
+  normal'><b><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>Final Report</span></b></p>
   </td>
   <td width=888 valign=top style='width:666.35pt;border-top:none;border-left:
   none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
@@ -329,12 +328,12 @@ ul
   <p class=MsoNormal style='margin-top:0in;margin-right:0in;margin-bottom:0in;
   margin-left:17.1pt;margin-bottom:.0001pt;line-height:normal'><span
   style='font-size:12.0pt;font-family:"Times New Roman","serif";color:black;
-  background:white'>Please find the slides of the tenth week report attached
+  background:white'>Please find the first half of the final project report attached
   under the following link: </span></p>
 <p style='margin-top:11.25pt;line-height:19.15pt;background:white;box-sizing: border-box;
   orphans: auto;text-align:start;widows: auto;-webkit-text-stroke-width: 0px;
   word-spacing:0px'><span style='font:7.0pt "Times New Roman"'>
-  </span></span><span dir=LTR></span><span style='color:#333333'><a href="" style='box-sizing: border-box'><span style='color:#4183C4;text-decoration:none'>Tenth Week presentation </span></a></p>
+  </span></span><span dir=LTR></span><span style='color:#333333'><a href="https://www.dropbox.com/s/q0ryv91zaiiuza3/PacMan%20report%20v1%20.pdf" style='box-sizing: border-box'><span style='color:#4183C4;text-decoration:none'>Final Report </span></a></p>
   <p style='margin-top:11.25pt;margin-right:0in;margin-bottom:11.25pt;
   margin-left:.5in;line-height:19.15pt;background:white'><span
   style='color:black'>&nbsp;</span></p>
