@@ -172,7 +172,20 @@ ul
   none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
       <p class=MsoListParagraph style='line-height:19.15pt;background:white'>
-
+<ul type=disc> 
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:Symbol;
+  color:#333333'><span style='font:7.0pt "Times New Roman"'> Did the drilling on the plywood already </span></span><span dir=LTR></span></li>
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:Symbol;
+  color:#333333'><span style='font:7.0pt "Times New Roman"'>Tried to test the layout with a  power supply.</span></span><span dir=LTR></span></li>
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:Symbol;
+  color:#333333'><span style='font:7.0pt "Times New Roman"'> Test the game logic on the layout </span></span><span dir=LTR></span></li>
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:Symbol;
+  color:#333333'><span style='font:7.0pt "Times New Roman"'> Resoldering on some connection </span></span><span dir=LTR></span></li>
+</ul>
    </p>
   </td>
    
