@@ -2,8 +2,8 @@
 
 <head>
 <meta http-equiv=Content-Type content="text/html; charset=windows-1252">
-<meta name=Generator content="MW 2 (filsunnytered)">eliz
-<style>ryi
+<meta name=Generator content="MW 2 (filsunnytered)">
+<style>
 <!--
  /* Font Definitions */s
  @font-faceeanks
