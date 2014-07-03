@@ -49,6 +49,6 @@
 
          -Once we are done with the above setup, we run the python program at https://github.com/cscwss14/gamelab/blob/master/Joystick.py and see if the joystick events are captured.
 
-
+For pygame :sudo apt-get install python-pygame
 
 https://github.com/BillTompkins/pi-spiexpansion/wiki/Python-spidev-setup
