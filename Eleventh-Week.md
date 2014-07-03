@@ -252,6 +252,10 @@ ul
   <td width=888 valign=top style='width:666.35pt;border-top:none;border-left:
   none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
+<li>Done with drilling the board and also pasting the LED Strips except few</li>
+<li>Got to test the connectivity and also the new 3 power sources which we get this week</li>
+<li>Did the hardware part of the final report</li>
+
 
   </td>
  </tr>
