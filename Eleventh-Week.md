@@ -185,8 +185,6 @@ ul
  <tr>
   <td width=103 valign=top style='width:77.4pt;border:solid windowtext 1.0pt;
   border-top:none;padding:0in 5.4pt 0in 5.4pt'>
-<p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><b><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>&nbsp;</span></b></p>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'><b><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>Sahar</span></b></p>
   </td>
@@ -239,7 +237,7 @@ ul
 <ul type=disc> 
 <li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
        white'><span style='font-size:12.0pt;font-family:Symbol;
-  color:#333333'><span style='font:7.0pt "Times New Roman"'> Discussing and writing the third DIA cycle section to the report.</span></span><span dir=LTR></span></li></ul>
+  color:#333333'><span style='font:7.0pt "Times New Roman"'> Writing the third DIA cycle section to the report.</span></span><span dir=LTR></span></li></ul>
 </p>
   </td>
  </tr>
