@@ -191,6 +191,11 @@ ul
   padding:0in 5.4pt 0in 5.4pt'>
     <p class=MsoListParagraph style='line-height:19.15pt;background:white'>
   
+    <ul type="disc">
+    <li>Integrated the code into the master branch that changes the color of the coins when consumed.</li>
+    <li>Implemented Special beans feature. When special beans are consumed by the pacman, the speed of the pacman is increased for a period of 10s</li>
+    <li>More classic pacman sounds have been included. For eg: for pausing the game, when special bean is consumed, and when pacman dies. </li>
+    </ul>
     </p>
   </td>
  </tr>
