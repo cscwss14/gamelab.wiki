@@ -130,6 +130,15 @@ ul
   
   <p class=MsoNormal style='margin-left:.5in;line-height:19.15pt;background:
   white'>
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:Symbol;
+  color:#333333'><span style='font:7.0pt "Times New Roman"'> Working on final report.</span></span><span dir=LTR></span></li>
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:Symbol;
+  color:#333333'><span style='font:7.0pt "Times New Roman"'> Relaxed the artificial ghosts a bit</span></span><span dir=LTR></span></li>
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:Symbol;
+  color:#333333'><span style='font:7.0pt "Times New Roman"'> Fixing a few bugs</span></span><span dir=LTR></span></li>
 </p>
   </td>
  </tr>
@@ -148,9 +157,8 @@ ul
 <li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
        white'><span style='font-size:12.0pt;font-family:Symbol;
   color:#333333'><span style='font:7.0pt "Times New Roman"'> Creating final presentation.</span></span><span dir=LTR></span></li>
-<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
-       white'><span style='font-size:12.0pt;font-family:Symbol;
-  color:#333333'><span style='font:7.0pt "Times New Roman"'> Working on final report.</span></span><span dir=LTR></span></li></ul>
+
+</ul>
   </td>
  </tr>
  <tr>
