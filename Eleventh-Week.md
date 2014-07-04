@@ -286,6 +286,10 @@ ul
   <td width=888 valign=top style='width:666.35pt;border-top:none;border-left:
   none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
+<li>Worked on the preparation of the report</li>
+    <li>Finished drilling the entire section and cleanup of the board</li>
+    <li>Resoldered many connections which were broken</li>
+<li>Pasted the strips on the board and covered around 80% of the strips</li>
 
   </td>
  </tr>
