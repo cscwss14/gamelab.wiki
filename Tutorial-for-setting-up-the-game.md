@@ -36,4 +36,5 @@ Short the pins p.18 and p.21 on P9 and you will see the results as expected in [
     `sudo python setup.py install`
 5. Now install python pygame.
     `sudo apt-get install python-pygame`
+6. If you followed the above steps properly, your environment has been set up. After this you can test your LPD8806 with the beaglebone. Download this repo from github `git clone https://github.com/adammhaile/RPi-LPD8806`
    
