@@ -1,6 +1,6 @@
 <html>
 
-<head>s
+<head>
 <meta http-equiv=Content-Type content="text/html; charset=windows-1252">
 <meta name=Generator content="MW 2 (filsunnytered)">
 <style>
@@ -132,6 +132,10 @@ ul
   
   <p class=MsoNormal style='margin-left:.5in;line-height:19.15pt;background:
   white'>
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>Created a detailed tutorial on installing and running the game
+
+https://github.com/cscwss14/gamelab/wiki/Tutorial-for-setting-up-the-game</span></li>
 
 </p>
   </td>
