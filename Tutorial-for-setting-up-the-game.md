@@ -47,5 +47,5 @@ Short the pins p.18 and p.21 on P9 and you will see the results as expected in [
     * Execute Xming server and execute putty
     * Go to putty > Connection > SSH > X11 , enable X11 forwarding, and in "x display location" write this : `localhost:0`
     * Click on the "Session" tab now and enter 192.168.7.2 to ssh into your beaglebone. 
-    * Navigate to your "gamelab" directory and now execute `sudo python game.py -d` which will run the desktop ver
+    * Navigate to your "gamelab" directory and now execute `sudo python game.py -d` which will run the desktop version of the game.
    
