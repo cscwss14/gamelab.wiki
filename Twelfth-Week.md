@@ -150,6 +150,9 @@ https://github.com/cscwss14/gamelab/wiki/Tutorial-for-setting-up-the-game</span>
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-left:17.1pt;line-height:19.15pt;background:
   white'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>
+<ul type=disk>
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>Creating the final presentation by Prezi.</li></ul>
   </td>
  </tr>
  <tr>
@@ -199,6 +202,14 @@ https://github.com/cscwss14/gamelab/wiki/Tutorial-for-setting-up-the-game</span>
   line-height:19.15pt;background:white'>
 <span style='font-size:12.0pt;font-family:Symbol;
   color:#333333'><span style='font:7.0pt "Times New Roman"'>
+<ul type=disk>
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>Working on the report, editing the previous version of report with respect to the given feedback and finally finishing the report</li>
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>Creating the Joystick Manual.</li>
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>Updating the wiki.</li>
+</ul>
 </p>
   </td>
  </tr>
@@ -213,7 +224,9 @@ https://github.com/cscwss14/gamelab/wiki/Tutorial-for-setting-up-the-game</span>
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-top:11.25pt;margin-right:0in;margin-bottom:
   11.25pt;margin-left:0in;line-height:19.15pt;background:white'>
-
+<ul type=disk>
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>Writing about prototype section of report in more details.</li></ul>
   </td>
  </tr>
  <tr>
