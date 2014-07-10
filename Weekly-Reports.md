@@ -17,3 +17,5 @@
 [Tenth Week](https://github.com/cscwss14/gamelab/wiki/Tenth-Week)<strong>&nbsp;&nbsp;(2014/06/20 - 2014/06/27)
 
 [Eleventh Week](https://github.com/cscwss14/gamelab/wiki/Eleventh-Week)<strong>&nbsp;&nbsp;(2014/06/27 - 2014/07/04)
+
+[Tutorial to set up the game](https://github.com/cscwss14/gamelab/wiki/Tutorial-for-setting-up-the-game)
