@@ -40,4 +40,5 @@ Short the pins p.18 and p.21 on P9 and you will see the results as expected in [
     * `git clone git@github.com:adammhaile/RPi-LPD8806.git`  Follow the instructions given on this page and you should be able see the animations working on your LPD8806 through beaglebone black
 7. Now simply checkout the game code from here 
     * `git@github.com:cscwss14/gamelabBBB.git`
+8. In the directory "gamelab" execute  `sudo python game.py` while your LPD8806 connected to your device and thus you will see the game begins.
    
