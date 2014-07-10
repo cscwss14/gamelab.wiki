@@ -21,3 +21,4 @@
 * [Joystick Manual](https://github.com/cscwss14/gamelab/wiki/Joystick-Manual-(User-guide))
 * [Third Evaluation](https://github.com/cscwss14/gamelab/wiki/Third-evaluation)
 * [Modified Layout](https://github.com/cscwss14/gamelab/wiki/Modified-Layout)
+* [Tutorial: How to set up the game on beaglebone-black](https://github.com/cscwss14/gamelab/wiki/Tutorial-for-setting-up-the-game)
