@@ -39,6 +39,13 @@ Short the pins p.18 and p.21 on P9 and you will see the results as expected in [
 6. If you followed the above steps properly, your environment has been set up. After this you can test your LPD8806 with the beaglebone. Download this repo from github 
     * `git clone git@github.com:adammhaile/RPi-LPD8806.git`  Follow the instructions given on this page and you should be able see the animations working on your LPD8806 through beaglebone black
 7. Now simply checkout the game code from here 
-    * `git@github.com:cscwss14/gamelabBBB.git`
+    * `git clone git@github.com:cscwss14/gamelabBBB.git`
 8. In the directory "gamelab" execute  `sudo python game.py` while your LPD8806 connected to your device and thus you will see the game begins.
+9. `sudo python game.py -d` will execute the desktop version of the game. For this follow these steps
+    * Install xming [xming installer](http://sourceforge.net/projects/xming/)
+    * Install putty : [install putty](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html)
+    * Execute Xming server and execute putty
+    * Go to putty > Connection > SSH > X11 , enable X11 forwarding, and in "x display location" write this : `localhost:0`
+    * Click on the "Session" tab now and enter 192.168.7.2 to ssh into your beaglebone. 
+    * Navigate to your "gamelab" directory and now execute `sudo python game.py -d` which will run the desktop ver
    
