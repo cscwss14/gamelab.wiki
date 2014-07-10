@@ -16,4 +16,16 @@ Here is a link how to update the device overlay, so as to use SPIs.
 
      `./dtc.sh`
 
+4. After compiling device tree overlay and following the steps properly from (3.) install py-spidev  
+    `sudo apt-get install python-dev`
+
+    `mkdir py-spidev`
+
+    `cd py-spidev`
+
+    `wget https://raw.github.com/doceme/py-spidev/master/setup.py`
+
+    `wget https://raw.github.com/doceme/py-spidev/master/spidev_module.c`
+
+    `sudo python setup.py install`
    
