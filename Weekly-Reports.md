@@ -18,4 +18,4 @@
 
 [Eleventh Week](https://github.com/cscwss14/gamelab/wiki/Eleventh-Week)<strong>&nbsp;&nbsp;(2014/06/27 - 2014/07/04)
 
-[Tutorial to set up the game](https://github.com/cscwss14/gamelab/wiki/Tutorial-for-setting-up-the-game)
+[Tutorial to set up the game on beaglebone-black](https://github.com/cscwss14/gamelab/wiki/Tutorial-for-setting-up-the-game)
