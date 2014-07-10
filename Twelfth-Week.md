@@ -269,6 +269,9 @@ https://github.com/cscwss14/gamelab/wiki/Tutorial-for-setting-up-the-game</span>
   padding:0in 5.4pt 0in 5.4pt'>
    <p class=MsoNormal style='margin-top:0in;margin-right:0in;margin-bottom:0in;
   margin-left:17.1pt;margin-bottom:.0001pt;line-height:12.0pt;background:white'>
+<ul type=disk>
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>Reading the UEQ evaluation questionnaire document provided and creating the final evaluation questions according to the document.</li></ul>
 </p>
   </td>
  </tr>
