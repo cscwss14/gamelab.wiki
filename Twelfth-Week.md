@@ -242,6 +242,9 @@ https://github.com/cscwss14/gamelab/wiki/Tutorial-for-setting-up-the-game</span>
   <td width=888 valign=top style='width:666.35pt;border-top:none;border-left:
   none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
+<li>Tested the Hardware, connections, and also power supply</li>
+<li>This week we need to properly connect the beagle bone and power supply to the board(to be connected permanently)</li>
+<li>Got to test the game sounds with respect each individual action of Pacman or Ghost</li>
   </td>
  </tr>
  <tr>
