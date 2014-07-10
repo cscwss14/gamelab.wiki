@@ -34,4 +34,6 @@ Short the pins p.18 and p.21 on P9 and you will see the results as expected in [
     `wget https://raw.github.com/doceme/py-spidev/master/spidev_module.c`
 
     `sudo python setup.py install`
+5. Now install python pygame.
+    `sudo apt-get install python-pygame`
    
