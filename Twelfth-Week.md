@@ -278,9 +278,7 @@ https://github.com/cscwss14/gamelab/wiki/Tutorial-for-setting-up-the-game</span>
   border-top:none;padding:0in 5.4pt 0in 5.4pt;height:18.6pt'>
 <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'><b><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>&nbsp;</span></b></p>
-<p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><b><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>&nbsp;</span></b></p>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+ <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'><b><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>Final Report &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;and Presentation</span></b></p><br>
  </td>
   <td width=888 valign=top style='width:666.35pt;border-top:none;border-left:
