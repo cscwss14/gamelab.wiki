@@ -183,6 +183,10 @@ https://github.com/cscwss14/gamelab/wiki/Tutorial-for-setting-up-the-game</span>
   none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
     <p class=MsoListParagraph style='line-height:19.15pt;background:white'>
+    <ul type="disc">
+    <li>Tested the game on hardware</li>
+    <li>Worked on the report by adding details for the software implementations</li>
+    </ul>
       </p>
   </td>
  </tr>
