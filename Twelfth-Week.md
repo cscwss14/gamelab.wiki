@@ -166,7 +166,15 @@ https://github.com/cscwss14/gamelab/wiki/Tutorial-for-setting-up-the-game</span>
   padding:0in 5.4pt 0in 5.4pt'>
       <p class=MsoListParagraph style='line-height:19.15pt;background:white'>
 <span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>
+<ul type=disk>
 
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>Finished pasting of LED strips and the final drilling</li>
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>Identified the faults and did the according resoldering and reconnections for the LED strips</li>
+<li align="justify" class=MsoNormal style='color:#333333;line-height:19.15pt;background:
+       white'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>Tested the Hardware, connections, and also power supply</li>
+</ul>
    </p>
   </td>
    
