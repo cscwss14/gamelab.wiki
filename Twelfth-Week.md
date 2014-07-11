@@ -272,6 +272,10 @@ https://github.com/cscwss14/gamelab/wiki/Tutorial-for-setting-up-the-game</span>
   <td width=888 valign=top style='width:666.35pt;border-top:none;border-left:
   none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
+<li>Finished the pasting of LED strips and the final drilling</li>
+<li>Tested the Hardware, connections, and also power supply</li>
+<li>Identified the faults and did the according resoldering and reconnections for the LED strips</li>
+<li>Worked on the report</li>
   </td>
  </tr>
  <tr>
