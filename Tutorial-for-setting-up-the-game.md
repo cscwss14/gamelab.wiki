@@ -1,6 +1,6 @@
 ### Setting up the project on BeagleBone Black
 
-1. Installing ubuntu on beaglebone black:[Download ubuntu from here](https://rcn-ee.net/deb/flasher/saucy/)  [Install ubuntu on beaglebone black](http://derekmolloy.ie/write-a-new-image-to-the-beaglebone-black/) and [from here](http://elinux.org/Beagleboard:Ubuntu_On_BeagleBone_Black)
+1. Installing ubuntu on beaglebone black:[Download ubuntu from here](https://rcn-ee.net/deb/flasher/saucy/) and  [Install ubuntu on beaglebone black](http://derekmolloy.ie/write-a-new-image-to-the-beaglebone-black/) and [from here](http://elinux.org/Beagleboard:Ubuntu_On_BeagleBone_Black)
 2.Once ubuntu is installed, reboot your machine and connect it to your computer using a usb-cable. You can use "192.168.7.2" to ssh to your machine over the usb itself. **username = ubuntu, password = temppwd**
 
 3. After this we need to update the device overlay. There are two set of SPI pins available in beaglebone- SPI0, SPI1. If you plan to use SPI1, you can't use your HDMI anymore, since some of the pins are reformatted.
