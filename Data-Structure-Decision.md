@@ -7,4 +7,4 @@ Since we have many leds to reach and we reach them by their physical address, we
 
 
 Below is the example of the data structure we will use for our game to store led addresses logically. Each node represents a led and in each node we store up, down, right, left node. In the nodes we hold the address information of the leds.
-![Data Structure](https://www.dropbox.com/s/go0741fge3emysw/asdsadaasdasd.jpg)
+![Data Structure](https://photos-5.dropbox.com/t/0/AAC9Y5434GJo9m8OoaVij2B4PRlO8ElucdctF8_Hw9oRKw/12/123444312/jpeg/1024x768/3/1405641600/0/2/asdsadaasdasd.jpg/zMTBawlW5aCtQrSc-BKiFaoLxl4Sq7dccdVu7PbU_XQ)
