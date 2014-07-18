@@ -4,6 +4,6 @@ Welcome to the  2014 CSCW Wiki!
 
 [Weekly Reports](https://github.com/cscwss14/gamelab/wiki/Weekly-Reports)
 
-[Tutorial to setup the game](https://github.com/cscwss14/gamelab/wiki/Tutorial-for-setting-up-the-game)
+[Tutorial on Tidlee](http://www.tildee.com/1b0jad&m=1)
 
 [Final Report](https://www.dropbox.com/s/kodu84e10ftkzc9/Final%20PacMan%20.pdf)
