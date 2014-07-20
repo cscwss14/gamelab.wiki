@@ -40,6 +40,7 @@ Short the pins p.18 and p.21 on P9 and you will see the results as expected in [
     * `sudo apt-get install python-pygame`
     * `sudo apt-get install python-networkx`
     * `sudo apt-get install alsa-base alsa-utils`
+    * [setting up audio on beagle bone black](http://andicelabs.com/2014/03/usb-audio-beaglebone/)
 6. If you followed the above steps properly, your environment has been set up. After this you can test your LPD8806 with the beaglebone. Download this repo from github 
     * `git clone git@github.com:adammhaile/RPi-LPD8806.git`  Follow the instructions given on this page and you should be able see the animations working on your LPD8806 through beaglebone black
 7. Now simply checkout the game code from here 
