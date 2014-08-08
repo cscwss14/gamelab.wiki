@@ -20,9 +20,9 @@ Here is a link how to update the device overlay, so as to use SPIs. (I prefer SP
     * To check if the SPI has been enabled or not, check for this `sudo ls /dev/spi*`. This will give outputs     like /dev/spidev1.0 , /dev/spidev1.1. This means that you have two ports enabled. I would recommend working forward with `/dev/spidev1.0`.
     * To test if the spidev is working properly we can run a loop-back test For /dev/spidev1.0 : 
 Short the pins p.18 and p.21 on P9 and you will see the results as expected in [this link](https://github.com/BillTompkins/pi-spiexpansion/wiki/Python-spidev-setup).
- * PORT  |  CS0    | DO     | DI      | SCLK
- * SPI0  |  P9_17  | P9_21  | P9_18   | P9_22
- * SPI1  |  P9_28  | P9_29  | P9_30   | P9_31
+ * PORT  |   DI      | SCLK
+ * SPI0  |   P9_18   | P9_22
+ * SPI1  |   P9_30   | P9_31
 
 4. After compiling device tree overlay and following the steps properly from (3.) install py-spidev  
     `sudo apt-get install python-dev`
