@@ -1,4 +1,5 @@
 * Always check the connections first
+SPI0 | P9_18 | P9_22
 * If the python program needs to be restarted
 * Prerequisites:  Need any ssh client to connect to the beaglebone over USB
 * Connect your usb cable to beaglebone and the other end to the laptop
