@@ -216,7 +216,7 @@ ul
   <td width=906 valign=top style='width:679.85pt;border-top:none;border-left:
   none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
-<a href="http://tinypic.com?ref=2q1xshk" target="_blank"><img src="http://i61.tinypic.com/2q1xshk.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
+<a href="http://tinypic.com?ref=2q1xshk" target="_blank"><img src="" border="0" alt="Image and video hosting by TinyPic"></a>
   <p align="justify" class=MsoListParagraph style='margin-left:17.1pt;text-align:justify;
   line-height:19.15pt;background:white'><span style='font-size:12.0pt;
   color:black;background:white;font-weight:normal'>I am sahar pourkarimi
